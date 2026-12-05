@@ -93,6 +93,14 @@ class ToolTest(unittest.TestCase):
             self.assertEqual((a["K1"], a["K2"]), (b["K2"], b["K1"]))
             self.assertEqual(len({b["T"], b["K1"], b["K2"]}), 3)
 
+    def test_prelabel_cost_counts_frames_left_empty(self):
+        # f1's only prelabel was deleted, f2's was kept: the deletion must still cost 0.3
+        pre, fin = self.tmp / "pre.csv", self.tmp / "fin.csv"
+        write(pre, [car(1, 10), dict(car(2, 20), frame="s01f01")])
+        write(fin, [dict(car(2, 20), frame="s01f01")])
+        total = json.loads(run(SCRIPTS / "prelabel.py", "cost", pre, fin).stdout)
+        self.assertEqual((total["deleted"], total["kept"], total["chi_phi_sua"]), (1, 1, 0.3))
+
     def test_bev_viz(self):
         try:
             import matplotlib  # noqa: F401

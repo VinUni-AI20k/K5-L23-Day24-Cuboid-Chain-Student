@@ -127,7 +127,8 @@ def cmd_push(args):
         if task.get_annotations().shapes:
             raise ValueError("Task đã có hộp. Pre-label chỉ đẩy vào task trống để không ghi đè bài làm.")
         meta = task.get_meta()
-        index = {Path(f.name).stem.removesuffix("_pcd"): meta.start_frame + i for i, f in enumerate(meta.frames)}
+        # annotation frame numbers are task-relative indices into meta.frames, not source numbers
+        index = {Path(f.name).stem.removesuffix("_pcd"): i for i, f in enumerate(meta.frames)}
         labels = {label.name: label.id for label in task.get_labels()}
         shapes, skipped = [], 0
         for b in boxes:
@@ -144,7 +145,8 @@ def cmd_push(args):
 
 def cmd_cost(args):
     pred, final = read_snapshot(args.prelabel), read_snapshot(args.final)
-    frames = sorted({b["frame"] for b in final})
+    # union: a frame whose prelabels were all deleted must still count those deletions
+    frames = sorted({b["frame"] for b in final} | {b["frame"] for b in pred})
     total = dict(frames=len(frames), prelabel=0, final=0, kept=0, edited=0, deleted=0, added=0)
     for f in frames:
         p = [b for b in pred if b["frame"] == f]
