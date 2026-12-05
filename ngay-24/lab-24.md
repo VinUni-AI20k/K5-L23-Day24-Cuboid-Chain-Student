@@ -26,7 +26,7 @@ python scripts/audit_report.py ket-qua/audit_log_r1.csv --schedule ket-qua/sched
 python scripts/session.py local/frames.txt TA TB TC TD --round 2 > ket-qua/schedule_r2.csv
 ```
 
-Đo recall/precision bằng `script_eval.py`, không chạy luật trên `r1_*_K2.csv`: lỗi trong nhật ký đã được sửa ở K2 nên recall gần 0. Dòng lượt 2 được chấm trên snapshot `_T`, dòng lượt 3 trên `_K1`; precision là cận dưới, mở cờ `khop_audit=0` bằng `bev_viz.py` (cần `pip install matplotlib`) trước khi kết luận cờ nhầm. Vòng 2 dùng `session.py --round 2` để đổi K1/K2. Pre-label PointPillars (`vf_cvat.py prelabel`, `pp_compare.py`) nằm ở repo Day 14 `VinUni-AI20k/K5-L23-Day14-PointPillars-Prelabel`.
+Đo recall/precision bằng `script_eval.py`, không chạy luật trên `r1_*_K2.csv`: lỗi trong nhật ký đã được sửa ở K2 nên recall gần 0. Dòng lượt 2 được chấm trên snapshot `_T`, dòng lượt 3 trên `_K1`; precision là cận dưới, mở cờ `khop_audit=0` bằng `bev_viz.py` (cần `pip install matplotlib`) trước khi kết luận cờ nhầm. Vòng 2 dùng `session.py --round 2` để đổi K1/K2. Pre-label PointPillars (`vf_cvat.py prelabel`, `pp_compare.py`) nằm ở repo Day 14 `VinUni-AI20k/K5-L23-Day14-PointPillars-Prelabel`. `scripts/prelabel.py` đọc JSON của `pp_prelabel.py`: `to-csv` ra snapshot, `push` đẩy vào task CVAT 3D trống, `cost` đo công sửa (0,3·xoá + 1·thêm + 0,5·sửa).
 
 Với `--audit` của checks.py (chỉ để thử nhanh trên một snapshot chưa sửa), cung cấp nhật ký đã đối chiếu ID với chính snapshot đang kiểm. Báo số dòng chưa nối được, chẳng hạn vật thiếu hộp. `null` biểu thị mẫu số bằng 0. Dùng [form đề xuất](../templates/cr_form.csv) và [mẫu audit v2](../templates/audit_log_r2.csv) cho vòng 2.
 
