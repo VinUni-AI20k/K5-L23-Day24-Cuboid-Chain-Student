@@ -114,6 +114,8 @@ def load_points(data_dir, frame):
 
 
 def compare_flags(flags, boxes, audit):
+    """Quick check on one snapshot. Only meaningful when the audit errors still exist in it;
+    on a K2 snapshot they were already fixed, so recall would be near zero by construction."""
     comparable = {(box["frame"], box["id"]) for frame in boxes.values() for box in frame}
     with audit.open(newline="", encoding="utf-8-sig") as handle:
         rows = csv.DictReader(handle)
@@ -132,7 +134,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("snapshot", type=Path)
     parser.add_argument("--data-vf", type=Path, required=True)
-    parser.add_argument("--audit", type=Path, help="Nhật ký đã đối chiếu ID với chính snapshot này")
+    parser.add_argument("--audit", type=Path,
+                        help="Chỉ để thử nhanh trên MỘT snapshot chưa sửa. Recall/precision cho báo cáo: "
+                             "dùng scripts/script_eval.py (chạy trên snapshot T và K1, không phải K2)")
     args = parser.parse_args()
     rules = [(f"R_{name[5:].upper()}", rule) for name, rule in globals().items()
              if name.startswith("rule_") and callable(rule)]

@@ -133,7 +133,7 @@
 
 <section class="part" id="day-chuyen"><h2><span class="n">3</span>Dây chuyền và vai trong nhóm</h2>
   <h3>Gói frame và phần việc</h3>
-  <p>Mỗi nhóm có <b>N người</b> (N = 4 hoặc 5) và nhận <b>6·N frame</b> (N = 4: 24 frame; N = 5: 30 frame), chia thành N <b>phần việc</b> A…, mỗi phần việc 6 frame. Mỗi phần việc đi qua 3 người theo thứ tự: <b>tác giả → người kiểm 1 (K1) → người kiểm 2 (K2)</b>. Phần k có tác giả là thành viên k, K1 là thành viên k+1, K2 là thành viên k+2 (vòng tròn). Ba lượt chạy song song nên ở mỗi lượt mỗi người làm đúng một phần việc khác nhau.</p>
+  <p>Mỗi nhóm có <b>N người</b> (N = 4 hoặc 5; lớp lẻ cho phép N = 3, khi đó K2 của phần k là thành viên k−1) và nhận <b>6·N frame</b> (N = 3: 18; N = 4: 24; N = 5: 30 frame), chia thành N <b>phần việc</b> L1…LN (<code>session.py</code> đặt tên sẵn), mỗi phần việc 6 frame. Mỗi phần việc đi qua 3 người theo thứ tự: <b>tác giả → người kiểm 1 (K1) → người kiểm 2 (K2)</b>. Phần k có tác giả là thành viên k, K1 là thành viên k+1, K2 là thành viên k+2 (vòng tròn). Ba lượt chạy song song nên ở mỗi lượt mỗi người làm đúng một phần việc khác nhau.</p>
   <figure class="figure">
     <svg viewBox="0 0 760 330" role="img" aria-label="Ma trận chuyền tay 4 người, 3 lượt">
       <style>
@@ -148,21 +148,21 @@
       <text x="600" y="22" class="h">Lượt 3 · 15′</text><text x="600" y="40" class="s">K2 kiểm cả hai lần trước</text>
       <g>
         <text x="20" y="94" class="n">1 · An</text><text x="20" y="164" class="n">2 · Bình</text><text x="20" y="234" class="n">3 · Chi</text><text x="20" y="304" class="n">4 · Dũng</text>
-        <rect x="190" y="60" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="92" class="c">Phần A · Tác giả</text>
-        <rect x="390" y="60" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="92" class="c">Phần D · K1</text>
-        <rect x="590" y="60" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="92" class="c">Phần C · K2</text>
-        <rect x="190" y="130" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="162" class="c">Phần B · Tác giả</text>
-        <rect x="390" y="130" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="162" class="c">Phần A · K1</text>
-        <rect x="590" y="130" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="162" class="c">Phần D · K2</text>
-        <rect x="190" y="200" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="232" class="c">Phần C · Tác giả</text>
-        <rect x="390" y="200" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="232" class="c">Phần B · K1</text>
-        <rect x="590" y="200" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="232" class="c">Phần A · K2</text>
-        <rect x="190" y="270" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="302" class="c">Phần D · Tác giả</text>
-        <rect x="390" y="270" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="302" class="c">Phần C · K1</text>
-        <rect x="590" y="270" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="302" class="c">Phần B · K2</text>
+        <rect x="190" y="60" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="92" class="c">Phần L1 · Tác giả</text>
+        <rect x="390" y="60" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="92" class="c">Phần L4 · K1</text>
+        <rect x="590" y="60" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="92" class="c">Phần L3 · K2</text>
+        <rect x="190" y="130" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="162" class="c">Phần L2 · Tác giả</text>
+        <rect x="390" y="130" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="162" class="c">Phần L1 · K1</text>
+        <rect x="590" y="130" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="162" class="c">Phần L4 · K2</text>
+        <rect x="190" y="200" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="232" class="c">Phần L3 · Tác giả</text>
+        <rect x="390" y="200" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="232" class="c">Phần L2 · K1</text>
+        <rect x="590" y="200" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="232" class="c">Phần L1 · K2</text>
+        <rect x="190" y="270" width="170" height="54" rx="8" fill="#2e548a"/><text x="205" y="302" class="c">Phần L4 · Tác giả</text>
+        <rect x="390" y="270" width="170" height="54" rx="8" fill="#d98a1c"/><text x="405" y="302" class="c">Phần L3 · K1</text>
+        <rect x="590" y="270" width="160" height="54" rx="8" fill="#c83538"/><text x="605" y="302" class="c">Phần L2 · K2</text>
       </g>
     </svg>
-    <figcaption>Ví dụ N = 4. Mỗi phần việc đi qua An (tác giả), Bình (K1), Chi (K2). Nhóm 5 người thêm phần E và Thành viên 5 theo cùng quy tắc vòng tròn.</figcaption>
+    <figcaption>Ví dụ N = 4. Mỗi phần việc đi qua An (tác giả), Bình (K1), Chi (K2). Nhóm 5 người thêm phần L5 và Thành viên 5 theo cùng quy tắc vòng tròn.</figcaption>
   </figure>
   <div class="box"><b>Sau mỗi lượt, lưu một bản chụp (snapshot)</b>Cuối mỗi lượt từng người xuất phần việc của mình thành CSV Bảng A (xem mục 13.1), đặt tên <code>r1_L1_T.csv</code> (vòng 1, phần việc 1, sau lượt tác giả), <code>r1_L1_K1.csv</code>, <code>r1_L1_K2.csv</code>. Ba bản chụp này là dữ liệu để tính "người kiểm bắt được bao nhiêu lỗi thật và gây thêm bao nhiêu lỗi" ở phút 200.</div>
   <h3>Vai phụ trách cố định cả buổi</h3>
@@ -237,7 +237,7 @@
     <dt>Xong khi</dt><dd>Cả 3 lượt xong cho mọi phần việc, mỗi dòng nhật ký đủ cột, không dòng nào thiếu mã lỗi hay phần việc.</dd></dl></div></div>
 
   <div class="task"><div class="task-h"><b>T4 · Sprint script</b><span class="min">35 phút (90–125)</span></div><div class="c"><dl>
-    <dt>Việc</dt><dd>Script lead nhận <code>checks_starter.py</code> trong <code>scripts/</code> có sẵn 3 luật mẫu: <code>R_DAY</code> (khoảng hở đáy với mặt đường), <code>R_SIZE</code> (kích thước ngoài khoảng Bảng 4.3 ± dung sai), <code>R_PTS</code> (số điểm LiDAR trong hộp quá ít). Cả nhóm chia nhau viết thêm <b>≥ 3 luật mới</b> bắt các mã lỗi hay gặp trong nhật ký (ví dụ E1 ngược đầu: hướng ngược chiều di chuyển của hộp cùng nhóm; E6 hộp ma: ít điểm và trùng đất; E7 hai hộp chồng nhau quá 0,3 IoU). Chạy script trên <code>r1_*_K2.csv</code>, so với nhật ký của người, tính <b>recall</b> (script bắt được bao nhiêu % lỗi người đã ghi) và <b>precision</b> (bao nhiêu % cờ của script là lỗi thật theo nhật ký).</dd>
+    <dt>Việc</dt><dd>Script lead nhận <code>checks_starter.py</code> trong <code>scripts/</code> có sẵn 3 luật mẫu: <code>R_DAY</code> (khoảng hở đáy với mặt đường), <code>R_SIZE</code> (kích thước ngoài khoảng Bảng 4.3 ± dung sai), <code>R_PTS</code> (số điểm LiDAR trong hộp quá ít). Cả nhóm chia nhau viết thêm <b>≥ 3 luật mới</b> bắt các mã lỗi hay gặp trong nhật ký (ví dụ E1 ngược đầu: hướng ngược chiều di chuyển của hộp cùng nhóm; E6 hộp ma: ít điểm và trùng đất; E6 hai hộp chồng nhau quá 0,3 IoU là hộp trùng; E1 lệch hướng so với trục điểm). Đo bằng <code>scripts/script_eval.py</code>: script chạy trên snapshot <b>trước khi lỗi được sửa</b> (dòng lượt 2 → <code>r1_L&lt;n&gt;_T.csv</code>, dòng lượt 3 → <code>r1_L&lt;n&gt;_K1.csv</code>). Không đo trên <code>r1_*_K2.csv</code>: lỗi trong nhật ký đã được sửa ở đó nên recall gần 0 bất kể luật tốt hay dở. So với nhật ký của người, tính <b>recall</b> (script bắt được bao nhiêu % lỗi người đã ghi) và <b>precision</b> (bao nhiêu % cờ của script là lỗi thật theo nhật ký; đây là cận dưới vì người cũng bỏ sót, nên mở cờ không khớp bằng <code>scripts/bev_viz.py</code> trước khi kết luận cờ nhầm).</dd>
     <dt>Vào</dt><dd>Snapshot vòng 1, nhật ký vòng 1, <code>checks_starter.py</code>.</dd>
     <dt>Ra</dt><dd><code>checks.py</code> (≥ 6 luật), <code>script_report.md</code>: bảng luật × mã lỗi × recall × precision, 3 ví dụ cờ đúng và 2 ví dụ cờ nhầm.</dd>
     <dt>Xong khi</dt><dd>Script chạy hết bộ vòng 1 không lỗi, mỗi luật mới có ít nhất một ví dụ bắt đúng. Recall và precision có số cụ thể (kể cả khi thấp).</dd></dl>
@@ -281,13 +281,13 @@
 <section class="part" id="khuon"><h2><span class="n">8</span>Khuôn biểu mẫu</h2>
   <h3 id="khuon-ma-loi">8.1 Mã lỗi chung</h3>
   <div class="scroll"><table class="t"><thead><tr><th>Mã</th><th>Lỗi</th><th>Cách nhận ra</th><th>Mức mặc định</th></tr></thead><tbody>
-    <tr><td><code>E1</code></td><td>Ngược đầu</td><td>Yaw lệch quá 90° so với hướng đúng (nhìn ảnh camera để biết đầu/đuôi)</td><td><span class="pill red">nặng</span></td></tr>
+    <tr><td><code>E1</code></td><td>Sai hướng</td><td>Yaw lệch quá 90° so với hướng đúng = <b>ngược đầu</b>, mức nặng (nhìn ảnh camera để biết đầu/đuôi). Lệch 30°–90° = <b>lệch hướng</b>, ghi E1 mức chính (khớp ngưỡng "hộp đúng" d ≤ 30°)</td><td><span class="pill red">nặng</span> / <span class="pill">chính</span></td></tr>
     <tr><td><code>E2</code></td><td>Sai đáy z</td><td>Đáy hộp lơ lửng hoặc chìm quá 0,3 m so với mặt đường</td><td><span class="pill">chính</span></td></tr>
     <tr><td><code>E3</code></td><td>Sai kích thước</td><td>Dài, rộng hoặc cao lệch quá 15% so với vật, hoặc ngoài khoảng Bảng 4.3</td><td><span class="pill">chính</span></td></tr>
     <tr><td><code>E4</code></td><td>Sai lớp</td><td>Car/Truck, Pedestrian/Cyclist, Bus/Truck sai (an toàn: Pedestrian ↔ Cyclist là nặng)</td><td><span class="pill red">nặng</span> hoặc <span class="pill">chính</span></td></tr>
     <tr><td><code>E5</code></td><td>Thiếu vật</td><td>Vật có đủ điểm (hoặc thấy rõ trên camera) trong 50 m mà không có hộp</td><td><span class="pill red">nặng</span> nếu ≤ 30 m, ngược lại <span class="pill">chính</span></td></tr>
     <tr><td><code>E6</code></td><td>Hộp ma</td><td>Hộp không có vật thật (ít điểm, trùng mặt đất, tường, cây)</td><td><span class="pill">chính</span></td></tr>
-    <tr><td><code>E7</code></td><td>Lệch tâm</td><td>Tâm hộp lệch quá 0,3 m so với vật thật (BEV-IoU thường chỉ 0,5–0,7)</td><td><span class="pill">chính</span></td></tr>
+    <tr><td><code>E7</code></td><td>Lệch tâm</td><td>Khi kiểm bằng mắt: tâm hộp lệch rõ so với cụm điểm (dấu hiệu thường gặp: lệch &gt; 0,3 m). Khi chấm với gold: định nghĩa chính thức là cặp đã ghép có BEV-IoU trong [0,5; 0,7)</td><td><span class="pill">chính</span></td></tr>
     <tr><td><code>E8</code></td><td>Sai thuộc tính che khuất</td><td><code>occluded</code> bật/tắt sai so với quy tắc 15–20% của Day 13</td><td><span class="pill ok">nhẹ</span></td></tr>
   </tbody></table></div>
   <p>Nhóm được thêm tối đa 2 mã riêng (E9, E10) khi chốt ở T1. Mã riêng phải có tiêu chí nhận ra và mức, ghi trong guideline v0.</p>
@@ -297,11 +297,11 @@
   <pre><code>round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu</code></pre>
   <p>Giá trị: <code>round</code> 1 hoặc 2; <code>lat</code> L1…L5 theo lịch chuyền; <code>frame</code> dạng <code>s03f17</code> (sequence 03, frame chỉ số 17, như Day 13); <code>luot</code> 2 hoặc 3; <code>muc</code> nang/chinh/nhe; <code>da_sua</code> co/khong; <code>nguon_loi</code> T (do tác giả), K1 (do người kiểm 1 làm hỏng), PL (từ pre-label, chưa ai sửa). Ví dụ nhóm 4 người (An, Bình, Chi, Dũng):</p>
   <div class="scroll"><table class="t"><thead><tr><th>round</th><th>lat</th><th>frame</th><th>box_id</th><th>class</th><th>tac_gia</th><th>nguoi_kiem</th><th>luot</th><th>ma_loi</th><th>muc</th><th>da_sua</th><th>nguon_loi</th></tr></thead><tbody>
-    <tr><td>1</td><td>A</td><td>s01f12</td><td>7</td><td>Car</td><td>An</td><td>Bình</td><td>2</td><td>E2</td><td>chinh</td><td>co</td><td>T</td></tr>
-    <tr><td>1</td><td>A</td><td>s01f12</td><td>9</td><td>Cyclist</td><td>An</td><td>Bình</td><td>2</td><td>E1</td><td>nang</td><td>co</td><td>PL</td></tr>
-    <tr><td>1</td><td>A</td><td>s01f15</td><td>3</td><td>Truck</td><td>An</td><td>Chi</td><td>3</td><td>E3</td><td>chinh</td><td>co</td><td>K1</td></tr>
-    <tr><td>1</td><td>B</td><td>s03f09</td><td>14</td><td>Pedestrian</td><td>Bình</td><td>Chi</td><td>2</td><td>E5</td><td>nang</td><td>co</td><td>T</td></tr>
-    <tr><td>1</td><td>D</td><td>s05f20</td><td>11</td><td>Car</td><td>Dũng</td><td>An</td><td>2</td><td>E6</td><td>chinh</td><td>khong</td><td>PL</td></tr>
+    <tr><td>1</td><td>L1</td><td>s01f12</td><td>7</td><td>Car</td><td>An</td><td>Bình</td><td>2</td><td>E2</td><td>chinh</td><td>co</td><td>T</td></tr>
+    <tr><td>1</td><td>L1</td><td>s01f12</td><td>9</td><td>Cyclist</td><td>An</td><td>Bình</td><td>2</td><td>E1</td><td>nang</td><td>co</td><td>PL</td></tr>
+    <tr><td>1</td><td>L1</td><td>s01f15</td><td>3</td><td>Truck</td><td>An</td><td>Chi</td><td>3</td><td>E3</td><td>chinh</td><td>co</td><td>K1</td></tr>
+    <tr><td>1</td><td>L2</td><td>s03f09</td><td>14</td><td>Pedestrian</td><td>Bình</td><td>Chi</td><td>2</td><td>E5</td><td>nang</td><td>co</td><td>T</td></tr>
+    <tr><td>1</td><td>L4</td><td>s05f20</td><td>11</td><td>Car</td><td>Dũng</td><td>An</td><td>2</td><td>E6</td><td>chinh</td><td>khong</td><td>PL</td></tr>
   </tbody></table></div>
   <p><code>ghi_chu</code> (cột cuối) ghi bằng chứng ngắn: ví dụ "đáy cao hơn mặt đường 0,45 m ở view bên". Dòng 3 (nguon_loi = K1) cho thấy K1 đã sửa Truck thành sai kích thước, K2 bắt lại: đây là loại dòng mà <code>reviewer_effect</code> đếm là "gây thêm".</p>
 
@@ -352,7 +352,7 @@ Báo cáo này là phản hồi nghề nghiệp, không dùng để xếp hạng
     <li>Quét chưa đủ danh sách hoặc còn ca chờ phân xử ở một trong hai nhật ký → <b>Hold</b>.</li>
     <li>Còn lại → <b>Release</b>.</li>
   </ol>
-  <p>Với mẫu đủ và không có lỗi nặng, 3/60 lỗi chính đạt ngưỡng 5%, còn 4/60 thì Rework. Nếu phát hiện một E5 nặng đã xác minh, cả hai trường hợp đều Rework.</p>
+  <p>Với mẫu đủ và không có lỗi nặng, 3/60 lỗi chính đạt ngưỡng 5%, còn 4/60 thì Rework. Lưu ý thống kê: với 60 mẫu, 3/60 có khoảng tin cậy Wilson 95% ≈ 1,7–13,7% và 4/60 ≈ 2,6–16,0%, nên ranh giới 3 hay 4 là quyết định theo quy ước, không phải bằng chứng chắc chắn lô ≤ 5%. Phiếu QC 5 hiện khoảng này; muốn quyết định chặt hơn cần mẫu lớn hơn hoặc kế hoạch lấy mẫu theo ISO 2859-1 (AQL). Nếu phát hiện một E5 nặng đã xác minh, cả hai trường hợp đều Rework.</p>
 </section>
 
 <section class="part" id="thach-thuc"><h2><span class="n">9</span>Thách thức thêm</h2>

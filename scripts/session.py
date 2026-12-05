@@ -1,4 +1,9 @@
-"""Build an L1…LN handoff schedule from coach-assigned frame IDs."""
+"""Build an L1…LN handoff schedule from coach-assigned frame IDs.
+
+Round 1: K1 = next member, K2 = the one after. Round 2 swaps the two reviewer roles
+(K1 = member i+2, K2 = member i+1), so each person reviews a new author first and the
+K1 miss counts of round 1 and round 2 do not come from the same author–reviewer pairs.
+"""
 
 import argparse
 import csv
@@ -11,7 +16,8 @@ import sys
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("frames", type=Path, help="Một mã sSSfII trên mỗi dòng, theo thứ tự coach cấp")
-    parser.add_argument("members", nargs="+", help="Bí danh thành viên")
+    parser.add_argument("members", nargs="+", help="Bí danh thành viên, cùng thứ tự ở cả hai vòng")
+    parser.add_argument("--round", type=int, choices=(1, 2), default=1, help="2 = lịch v2 cho vòng 2")
     args = parser.parse_args()
     frames = args.frames.read_text(encoding="utf-8").split()
     total = len(args.members)
@@ -23,10 +29,11 @@ def main():
     payload = "\n".join(frames) + "\n"
     print(f"SHA256 danh sách frame: {hashlib.sha256(payload.encode()).hexdigest()}", file=sys.stderr)
     writer = csv.writer(sys.stdout, lineterminator="\n")
+    k1_step, k2_step = (1, 2) if args.round == 1 else (2, 1)
     writer.writerow(("lat", "frames", "T", "K1", "K2"))
     for i, author in enumerate(args.members):
         writer.writerow((f"L{i+1}", " ".join(frames[6*i:6*i+6]), author,
-                         args.members[(i + 1) % total], args.members[(i + 2) % total]))
+                         args.members[(i + k1_step) % total], args.members[(i + k2_step) % total]))
 
 
 if __name__ == "__main__":

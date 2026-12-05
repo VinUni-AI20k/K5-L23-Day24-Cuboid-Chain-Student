@@ -1,2 +1,4 @@
 numpy>=1.26
 cvat-sdk>=2.83,<3
+# tùy chọn, cho scripts/bev_viz.py
+matplotlib>=3.8

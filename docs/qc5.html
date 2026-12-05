@@ -136,7 +136,15 @@ form.addEventListener('submit', (event) => {
   }
   const [status, reason] = decide(data);
   const rate = data.boxes ? new Intl.NumberFormat('vi', { maximumFractionDigits: 2 }).format(100 * data.majorBoxes / data.boxes) + '%' : 'chưa có mẫu';
-  result.textContent = `${status} · ${reason} Lỗi chính trong mẫu: ${data.majorBoxes}/${data.boxes} (${rate}). Frame có E5 xác minh: ${data.e5Frames}/${data.scanned} frame đã quét.`;
+  // Wilson 95% interval: with ~60 sampled boxes the true error rate is uncertain by several points.
+  const wilson = (k, n) => {
+    if (!n) return '';
+    const z = 1.96, p = k / n, d = 1 + z * z / n;
+    const c = (p + z * z / (2 * n)) / d, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d;
+    const f = v => new Intl.NumberFormat('vi', { maximumFractionDigits: 1 }).format(100 * v);
+    return ` (khoảng tin cậy 95%: ${f(Math.max(0, c - h))}–${f(Math.min(1, c + h))}%)`;
+  };
+  result.textContent = `${status} · ${reason} Lỗi chính trong mẫu: ${data.majorBoxes}/${data.boxes} (${rate})${wilson(data.majorBoxes, data.boxes)}. Frame có E5 xác minh: ${data.e5Frames}/${data.scanned} frame đã quét.`;
   printButton.disabled = false;
 });
 window.addEventListener('beforeprint', () => {
