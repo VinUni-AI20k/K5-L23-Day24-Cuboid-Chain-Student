@@ -3,6 +3,7 @@
 import csv
 import json
 import math
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -100,6 +101,33 @@ class ToolTest(unittest.TestCase):
         write(fin, [dict(car(2, 20), frame="s01f01")])
         total = json.loads(run(SCRIPTS / "prelabel.py", "cost", pre, fin).stdout)
         self.assertEqual((total["deleted"], total["kept"], total["chi_phi_sua"]), (1, 1, 0.3))
+
+    def fake_cvat(self, name):
+        """Env that runs a script against tests/fake_cvat: a 3D task with start_frame=2, frames s01f02..s01f04."""
+        state = self.tmp / f"{name}.json"
+        env = dict(os.environ, PYTHONPATH=str(ROOT / "tests" / "fake_cvat"), FAKE_CVAT_STATE=str(state),
+                   CVAT_PASSWORD="fake")
+        return state, env
+
+    def test_prelabel_push_uses_task_relative_frames(self):
+        state, env = self.fake_cvat("push")
+        pre = self.tmp / "push.csv"
+        write(pre, [dict(car(1, 10), frame="s01f03"), dict(car(2, 20), frame="s01f04")])
+        subprocess.run([sys.executable, SCRIPTS / "prelabel.py", "push", pre, "--host", "fake",
+                        "--user", "u", "--task", "1"], env=env, capture_output=True, text=True, check=True)
+        pushed = json.loads(state.read_text())
+        self.assertEqual([(s["frame"], s["points"][0]) for s in pushed], [(1, 10.0), (2, 20.0)])
+
+    def test_export_maps_task_relative_frames(self):
+        state, env = self.fake_cvat("export")
+        cuboid = lambda frame, x: dict(type="cuboid", frame=frame, label_id=1,
+                                       points=[x, 0, -0.95, 0, 0, 0, 4.4, 1.8, 1.5] + [0] * 7)
+        state.write_text(json.dumps([cuboid(0, 10), cuboid(2, 20)]))
+        out = self.tmp / "export.csv"
+        subprocess.run([sys.executable, SCRIPTS / "export_snapshot.py", "--host", "fake", "--user", "u",
+                        "--task", "1", "--out", out], env=env, capture_output=True, text=True, check=True)
+        rows = list(csv.DictReader(out.open()))
+        self.assertEqual([(r["frame"], float(r["x"])) for r in rows], [("s01f02", 10.0), ("s01f04", 20.0)])
 
     def test_bev_viz(self):
         try:
