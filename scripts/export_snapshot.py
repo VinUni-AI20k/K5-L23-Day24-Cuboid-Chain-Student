@@ -31,7 +31,8 @@ def main():
         labels = {label.id: label.name for label in task.get_labels()}
         rows = []
         for shape in annotation.shapes:
-            offset = shape.frame - meta.start_frame
+            # shape.frame is already a task-relative index into meta.frames, not a source frame number
+            offset = shape.frame
             if (shape.type.value != "cuboid" or len(shape.points) != 16
                     or not 0 <= offset < len(frames)):
                 parser.error("Task có hình dạng hoặc frame ngoài quy ước Day 24")
