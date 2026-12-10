@@ -33,6 +33,6 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 | Vai | Đầu vào | File đã chuẩn bị | Còn cần |
 | --- | --- | --- | --- |
 | K1 L5 | r2_L5_T.csv, Hùng xuất tại 547d4d6, 68 hộp | snapshots/r2_L5_K1.csv, giữ nguyên T | Xác nhận kết quả quan sát hoặc audit; sau đó Dũng kiểm K2 |
-| K2 L1 | Chưa có r2_L1_K1.csv của Trại | du-thao-Quang/r2_L1_K2.csv, chỉ tham chiếu bản cuối vòng 1 | Đầu vào vòng 2 để đối chiếu trước khi chốt |
+| K2 L1 | Chưa có bản K1 thực tế của Trại | du-thao-Quang/r2_L1_K1.csv và r2_L1_K2.csv, cùng 98 hộp từ bản cuối vòng 1 | Đầu vào vòng 2 để đối chiếu trước khi chốt; không ghi bản nháp là lượt Trại đã kiểm |
 
 Trạng thái và nguồn file ở quang_round2_readiness.json. Không lấy việc hai CSV giống nhau thành số lỗi bằng 0 hoặc mức cải thiện đã đạt. Nhóm cần thống nhất phiên bản guideline áp dụng; không tự đổi tiêu chuẩn đo giữa hai vòng.
