@@ -1,0 +1,76 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "Dung",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Dung",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Dung",
+      "ma_loi": "E7",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "Trai",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Trai",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "Trai",
+      "ma_loi": "E8",
+      "so_loi": 4
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "Hung",
+      "ma_loi": "E2",
+      "so_loi": 2
+    },
+    {
+      "k1": "Hung",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "k1": "Hung",
+      "ma_loi": "E6",
+      "so_loi": 2
+    },
+    {
+      "k1": "Hung",
+      "ma_loi": "E8",
+      "so_loi": 19
+    },
+    {
+      "k1": "Huong",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "Huong",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "Huong",
+      "ma_loi": "E6",
+      "so_loi": 2
+    },
+    {
+      "k1": "Quang",
+      "ma_loi": "E8",
+      "so_loi": 8
+    }
+  ]
+}
