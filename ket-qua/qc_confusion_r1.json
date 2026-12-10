@@ -20,7 +20,8 @@
     "unmatched_flags": 138,
     "FP_verified": null,
     "precision_min": 0.14285714285714285,
-    "recall_audit": 0.4107142857142857
+    "recall_audit": 0.4107142857142857,
+    "FP_verified_min": 4
   },
   "by_part": [
     {
@@ -32,7 +33,8 @@
       "unmatched_flags": 46,
       "FP_verified": null,
       "precision_min": 0.1320754716981132,
-      "recall_audit": 0.3181818181818182
+      "recall_audit": 0.3181818181818182,
+      "FP_verified_min": 2
     },
     {
       "scope": "L2",
@@ -43,7 +45,8 @@
       "unmatched_flags": 4,
       "FP_verified": null,
       "precision_min": 0.0,
-      "recall_audit": null
+      "recall_audit": null,
+      "FP_verified_min": 0
     },
     {
       "scope": "L3",
@@ -54,7 +57,8 @@
       "unmatched_flags": 21,
       "FP_verified": null,
       "precision_min": 0.125,
-      "recall_audit": 0.3
+      "recall_audit": 0.3,
+      "FP_verified_min": 2
     },
     {
       "scope": "L4",
@@ -65,7 +69,8 @@
       "unmatched_flags": 27,
       "FP_verified": null,
       "precision_min": 0.325,
-      "recall_audit": 0.5416666666666666
+      "recall_audit": 0.5416666666666666,
+      "FP_verified_min": 0
     },
     {
       "scope": "L5",
@@ -76,7 +81,8 @@
       "unmatched_flags": 40,
       "FP_verified": null,
       "precision_min": 0.0,
-      "recall_audit": null
+      "recall_audit": null,
+      "FP_verified_min": 0
     }
   ],
   "FP_definition": "A raised flag verified as incorrect by camera/LiDAR review. Unmatched audit flags have not yet been verified and must not all be called FP.",
@@ -108,5 +114,6 @@
     "audit_errors": 57,
     "coverage": 0.40350877192982454
   },
-  "review_status": "138 unmatched flags awaiting visual verification; FP_verified is unknown, not zero."
+  "review_status": "All 138 unmatched flags visually triaged in 83 scene/error cases. Four E3 flags on two targets judged FP; group sign-off pending; unresolved cases retained.",
+  "visual_review_summary": "fp_review_summary_r1.json"
 }

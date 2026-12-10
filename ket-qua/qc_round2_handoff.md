@@ -74,10 +74,12 @@ So sánh cùng profile, phạm vi và khóa lỗi giữa hai vòng. Nêu số h�
 | --- | --- |
 | Nhận audit/snapshot từ nhóm | Đã nhận audit chính thức 58 dòng từ main. Có đủ T/K1 để đo, L2 K1 dùng bản task 52 đúng lượt đã kiểm. |
 | Chạy L1–L5 | Đã chạy 10 snapshot, 30 frame, 729 lượt hộp trong 50 m. |
-| Phân tích TP/FP/FN, Precision/Recall | Đã có bảng theo phần, 33 FN và danh sách 138 cờ chưa khớp. FP thật còn chờ kiểm ảnh/LiDAR. |
+| Phân tích TP/FP/FN, Precision/Recall | Đã có bảng theo phần và 33 FN. Đã xem 138 cờ theo 83 ca: 4 FP E3, 87 cờ có cơ sở giữ, 47 chưa đủ bằng chứng; chờ nhóm ký duyệt lượt kiểm mới. |
 | Báo cáo thuật toán/hạn chế | Đã có `script_report.md`, ví dụ thật/tự tạo, ngưỡng và giới hạn từng luật. |
 | Bàn giao QC dùng ở vòng 2 | Bộ mã/hướng dẫn đã chuẩn bị trên trai; chờ nhóm review/merge và từng người chạy trên snapshot vòng 2 thật. Chưa tuyên bố nhóm đã tích hợp xong. |
 
-Bước trực tiếp: nhóm review/merge gói này, chốt một bản K1 L2 duy nhất, các thành viên dùng lệnh QC trước chuyền. Phần xác minh FP cần người kiểm mở ảnh/LiDAR và ghi bằng chứng vào `qc_unmatched_review_r1.csv`. Chưa có dữ liệu vòng 2 thì để trống kết quả vòng 2.
+Bước trực tiếp: nhóm review/merge gói này, chốt một bản K1 L2 duy nhất, các thành viên dùng lệnh QC trước chuyền. Lượt đối chiếu FP đã ghi trong `fp_review_r1.md`; nhóm kiểm lại hai ca FP và chốt các trường hợp còn mơ hồ. Không cần đổi 7 luật để merge bản hỗ trợ QC. Chưa có dữ liệu vòng 2 thì để trống kết quả vòng 2.
 
 Đã kiểm tra bộ mã bàn giao bằng 27/27 kiểm thử có sẵn, bao gồm việc chặn sai người kiểm, thiếu guideline, đầu vào đổi phiên bản và cờ chưa có giải trình. Kiểm thử không thay lượt kiểm/sửa trên dữ liệu vòng 2 thực tế.
+
+Bộ hồ sơ review và nội dung gửi nhóm trưởng xem `review_request_QC.md`. Script `review_fp_examples.py` tái hiện hai ca FP bằng dữ liệu lớp, không thay quyết định của người kiểm.

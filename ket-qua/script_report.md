@@ -16,7 +16,7 @@ Hùng (`hungcuday`) đã tổng hợp `audit_log_r1.csv` gồm **58 dòng**, com
 
 Hai dòng không nằm trong mẫu số recall của công cụ: E3 của Bus `s03f45 #5067` ở khoảng 64,8 m và E5 `s04f25 missing_Cyclist_01` chưa có cuboid. E5 nằm trong 50 m nhưng 7 luật hiện tại không tìm vật thiếu; vẫn giữ nguyên dòng này trong audit và báo riêng. Nếu tính cả E5 như một ca bỏ sót trong tập lỗi 50 m, tỷ lệ bao phủ là **23/57 = 40,35%**. Không diễn giải recall 41,07% thành tỷ lệ bắt được mọi loại lỗi.
 
-Đây là phép đối chiếu audit, chưa phải Gold. 138 cờ còn lại chưa có audit tương ứng, cần kiểm bằng camera/LiDAR trước khi gọi là cờ nhầm. `da_sua=khong` trong audit vẫn là lỗi thật để đo trên đầu vào trước lượt kiểm; lần chạy này không sửa annotation.
+Đây là phép đối chiếu audit, chưa phải Gold. 138 cờ còn lại chưa có audit tương ứng. Lượt đối chiếu camera/LiDAR bổ sung phân loại 4 cờ E3 nhầm, 87 cờ có cơ sở giữ và 47 cờ chưa đủ bằng chứng; các kết luận mới chờ nhóm ký duyệt, xem fp_review_r1.md. `da_sua=khong` trong audit vẫn là lỗi thật để đo trên đầu vào trước lượt kiểm; lần chạy này không sửa annotation.
 
 So với lần đo thử 34 dòng, số cờ vẫn là 161 vì giữ cùng code, profile và các bản T/K1 có ý nghĩa tương ứng. Audit chính thức bổ sung 13 ca khớp ở L4, nâng số khớp từ 10 lên 23. Đây là thay đổi tập audit đối chiếu, **không phải cải thiện thuật toán hoặc kết quả vòng 2**.
 
@@ -113,7 +113,7 @@ Các bảng có thể kiểm từng dòng:
 
 - `qc_metrics_by_part_r1.csv` và `qc_confusion_r1.json`: số đếm và định nghĩa.
 - `qc_missed_audit_r1.csv`: 33 FN theo audit. E5 chưa có cuboid được báo riêng; tính cả ca này trong 50 m thì có 34 ca bỏ sót trên 57 lỗi.
-- `qc_unmatched_review_r1.csv`: 138 cờ chưa khớp, khởi tạo trạng thái `cho_kiem`. Mở đúng snapshot ghi ở từng dòng, đối chiếu camera/LiDAR, điền `ket_luan` là `co_dung` hoặc `co_nham`, kèm bằng chứng và người kiểm trong ghi chú. Không lấy việc cờ vắng trong audit làm bằng chứng cờ nhầm.
+- `qc_unmatched_review_r1.csv`: đã rà 138 cờ theo 83 ca cảnh/mã lỗi, ghi 4 `co_nham`, 87 `co_co_so_giu` và 47 `chua_du_co_so`. Mỗi dòng nối với quan sát/hash nguồn trong `fp_evidence_r1.json`. Codex thực hiện đối chiếu bằng công cụ; chờ nhóm ký duyệt. Không dùng các kết luận này để tự sửa audit chính thức.
 
 Ví dụ mở các cờ chưa khớp trên đúng bản K1 L1:
 
@@ -180,4 +180,10 @@ Hồ sơ này là kết quả **vòng 1 trên audit chính thức**. Nhóm giữ
 
 Hướng dẫn dùng chung cho cả năm thành viên, cấu hình khóa `conservative`, lệnh chạy theo vai và cách ghi `co_bi_script_co` nằm trong `qc_round2_handoff.md`. `checks.py` và `qc_handoff.py` giữ nguyên. Hồ sơ đã chuẩn bị trên nhánh `trai`, cần nhóm review/merge trước khi tất cả cùng dùng. Chưa có bằng chứng cả nhóm đã chạy QC trên snapshot vòng 2 thực tế.
 
-Kiểm tra gói bàn giao bổ sung: `py -3.13 -X utf8 -m unittest discover -s tests -v` đạt **27/27** kiểm thử có sẵn. Đã đối chiếu các bảng theo phần với tổng 23 TP, 33 FN và 138 cờ chưa khớp; các dòng chờ kiểm chưa được gán kết luận FP.
+Kiểm tra gói bàn giao bổ sung: `py -3.13 -X utf8 -m unittest discover -s tests -v` đạt **27/27** kiểm thử có sẵn. Đã đối chiếu các bảng theo phần với tổng 23 TP, 33 FN và 138 cờ chưa khớp; các dòng thiếu bằng chứng không được ép thành FP. Lượt kiểm ảnh bổ sung và giới hạn số FP xem mục 9.
+
+## 9. Kết quả xác minh FP bằng dữ liệu thật
+
+Đã xem toàn bộ 138 cờ chưa khớp, theo 83 ca cảnh/mã lỗi. Kết luận kiểm bằng công cụ: **4 cờ E3 nhầm trên 2 vật**, 87 cờ có cơ sở giữ, 47 cờ còn chưa đủ bằng chứng. Nhóm review/ký duyệt các kết luận này trước khi bổ sung audit. Hai FP là s01f15 #4673 (T/K1) và s03f35 #5363 trên T / #5056 trên K1. R_SIZE lẫn điểm nền vào cụm của người.
+
+Xem `fp_review_r1.md`, `fp_verified_r1.csv`, `fp_review_summary_r1.json` và `fp_evidence_r1.json`. Chạy `review_fp_examples.py` để tái hiện ảnh chiếu cụm và thông số cục bộ. Ảnh VF/BEV không được đưa vào commit. Giữ nguyên chỉ số audit 23/56 và 23/161, không suy precision đầy đủ từ lượt phân loại này.
