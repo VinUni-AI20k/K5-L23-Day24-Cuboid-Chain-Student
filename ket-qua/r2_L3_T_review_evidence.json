@@ -1,0 +1,1545 @@
+{
+  "scope": "59 baseline cuboids within 50m and six full-frame BEV/seven-camera overviews; no Gold used",
+  "all_images_stay_local": true,
+  "independent_group_review": "pending",
+  "records": [
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3544",
+      "r2_T_id": "5433",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3544_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618327499.jpg",
+          "sha256": "cb5652497b1994a53725396f6b8cda27b913384b24618d6214b47521ba81c30b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3545",
+      "r2_T_id": "5430",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3545_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam06/1616618327499.jpg",
+          "sha256": "c5a28176549a88c825843a8e1c6afc698a1955dbb3da18b2fe438e314280d9e4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3546",
+      "r2_T_id": "5429",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3546_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618327499.jpg",
+          "sha256": "cb5652497b1994a53725396f6b8cda27b913384b24618d6214b47521ba81c30b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3547",
+      "r2_T_id": "5428",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3547_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618327499.jpg",
+          "sha256": "416ab82e06e4fd46c8d4877d92120d1dac2d50d1f6c0c8faed8aa3336b2cd89e",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3548",
+      "r2_T_id": "5438",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3548_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618327499.jpg",
+          "sha256": "416ab82e06e4fd46c8d4877d92120d1dac2d50d1f6c0c8faed8aa3336b2cd89e",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3549",
+      "r2_T_id": "5437",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3549_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam08/1616618327499.jpg",
+          "sha256": "6b5e8b529e7947aaf82e15eb2edc019af804cbce50b590be09f04eaeac98b937",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3550",
+      "r2_T_id": "5436",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3550_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam06/1616618327499.jpg",
+          "sha256": "c5a28176549a88c825843a8e1c6afc698a1955dbb3da18b2fe438e314280d9e4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3551",
+      "r2_T_id": "5431",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "class",
+        "occluded"
+      ],
+      "observation": "Van có quảng cáo chở hàng; phần thân bị xe đen phía trước che. Đổi Car thành Truck và bật occluded.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3551_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618327499.jpg",
+          "sha256": "cb5652497b1994a53725396f6b8cda27b913384b24618d6214b47521ba81c30b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3553",
+      "r2_T_id": "5435",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3553_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618327499.jpg",
+          "sha256": "416ab82e06e4fd46c8d4877d92120d1dac2d50d1f6c0c8faed8aa3336b2cd89e",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3554",
+      "r2_T_id": "5434",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe tải nhỏ phía xa bị van và xe gần hơn che một phần.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3554_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618327499.jpg",
+          "sha256": "b9dc9468c53f57284b9e789f12c41de34e943ad1422a81045d0d23ace2e6979f",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f05",
+      "r1_K2_id": "3555",
+      "r2_T_id": "5432",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Van trắng phía sau bị các xe gần hơn che một phần; giữ lớp Car của đầu vào.",
+      "local_review_card": "local/round2_L3/review_cards/s03f05_3555_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam08/1616618327499.jpg",
+          "sha256": "6b5e8b529e7947aaf82e15eb2edc019af804cbce50b590be09f04eaeac98b937",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618327499.bin",
+      "lidar_sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3556",
+      "r2_T_id": "5445",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3556_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3557",
+      "r2_T_id": "5440",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Audi trắng phía sau xe đen, bị che một phần đầu/thân.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3557_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3558",
+      "r2_T_id": "5446",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3558_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3559",
+      "r2_T_id": "5441",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe màu cam phía trước bị xe tải nhỏ gần hơn che một phần.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3559_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3560",
+      "r2_T_id": "5447",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3560_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3561",
+      "r2_T_id": "5442",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe trắng phía xa bị Audi và xe gần hơn che một phần.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3561_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3562",
+      "r2_T_id": "5448",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3562_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam06/1616618337500.jpg",
+          "sha256": "bf119aaa0dd5508a7c4153824ec625e0d9a429e02aa44079900a91e55c7203d2",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3563",
+      "r2_T_id": "5449",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3563_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3564",
+      "r2_T_id": "5450",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3564_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618337500.jpg",
+          "sha256": "ea752dae7e8ccbd78da7ea08db26485ea28328cd39bef2f28c26e45429d8f435",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3565",
+      "r2_T_id": "5451",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3565_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3566",
+      "r2_T_id": "5452",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3566_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3567",
+      "r2_T_id": "5453",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3567_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3568",
+      "r2_T_id": "5443",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Nhóm xe hai bánh sát lề; phần xe/người phía sau chồng che với người/xe gần hơn ở phía trước. Bật occluded; đề nghị K1 kiểm lại ca đông vật này.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3568_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618337500.jpg",
+          "sha256": "ea752dae7e8ccbd78da7ea08db26485ea28328cd39bef2f28c26e45429d8f435",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3569",
+      "r2_T_id": "5454",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3569_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3570",
+      "r2_T_id": "5455",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3570_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3571",
+      "r2_T_id": "5444",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "class"
+      ],
+      "observation": "Ảnh cam05/cam06 thấy rõ van quảng cáo vận chuyển hàng (货拉拉APP). Đổi Car thành Truck theo công năng quan sát được.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3571_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam06/1616618337500.jpg",
+          "sha256": "bf119aaa0dd5508a7c4153824ec625e0d9a429e02aa44079900a91e55c7203d2",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3572",
+      "r2_T_id": "5456",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3572_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3573",
+      "r2_T_id": "5439",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f15_3573_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618337500.bin",
+      "lidar_sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+    },
+    {
+      "frame": "s03f25",
+      "r1_K2_id": "3574",
+      "r2_T_id": "5460",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f25_3574_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618348500.jpg",
+          "sha256": "146ba93977b700f2075a6cb453cfb4186ce157bdb93dd086d56aa9724efd49ff",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam06/1616618348500.jpg",
+          "sha256": "41c9d9219dc5eaaa9bbb91cc21fbee302bb31068937a7adda3d20d1f5628d66c",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618348500.bin",
+      "lidar_sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c"
+    },
+    {
+      "frame": "s03f25",
+      "r1_K2_id": "3575",
+      "r2_T_id": "5461",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "yaw"
+      ],
+      "observation": "Camera trước thấy đuôi Mercedes; hướng đầu xe đi ra xa ego. Đảo yaw thêm pi, không đổi tâm/kích thước.",
+      "local_review_card": "local/round2_L3/review_cards/s03f25_3575_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618348500.jpg",
+          "sha256": "146ba93977b700f2075a6cb453cfb4186ce157bdb93dd086d56aa9724efd49ff",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618348500.jpg",
+          "sha256": "d43f8c61221873ce94f301f8d0980c9d6f0e29f339609b37ace77fce6dce7e12",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618348500.bin",
+      "lidar_sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c"
+    },
+    {
+      "frame": "s03f25",
+      "r1_K2_id": "3576",
+      "r2_T_id": "5457",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f25_3576_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618348500.jpg",
+          "sha256": "8b5f32382e5250e29f46559572fd8998cd9fb40802eb64103cd879fff88aadb9",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618348500.jpg",
+          "sha256": "3662d1d0d089e340e2590d640b2802987de84922431ed2acea2e260e6b095e68",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618348500.bin",
+      "lidar_sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c"
+    },
+    {
+      "frame": "s03f25",
+      "r1_K2_id": "3577",
+      "r2_T_id": "5459",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe sau dải cây giữa đường, phần thân dưới bị bụi cây che; bật occluded.",
+      "local_review_card": "local/round2_L3/review_cards/s03f25_3577_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618348500.jpg",
+          "sha256": "3662d1d0d089e340e2590d640b2802987de84922431ed2acea2e260e6b095e68",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618348500.jpg",
+          "sha256": "8b5f32382e5250e29f46559572fd8998cd9fb40802eb64103cd879fff88aadb9",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618348500.bin",
+      "lidar_sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c"
+    },
+    {
+      "frame": "s03f25",
+      "r1_K2_id": "3578",
+      "r2_T_id": "5458",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe sau dải cây giữa đường, phần thân dưới bị bụi cây che; bật occluded.",
+      "local_review_card": "local/round2_L3/review_cards/s03f25_3578_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618348500.jpg",
+          "sha256": "8b5f32382e5250e29f46559572fd8998cd9fb40802eb64103cd879fff88aadb9",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618348500.jpg",
+          "sha256": "3662d1d0d089e340e2590d640b2802987de84922431ed2acea2e260e6b095e68",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618348500.bin",
+      "lidar_sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c"
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3581",
+      "r2_T_id": "5463",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f35_3581_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618358500.jpg",
+          "sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618358500.jpg",
+          "sha256": "a7681f4c5dd2a459c84d32d7ab336d96b1ef3ab43b5b4dfed590afdf389f4fd6",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618358500.bin",
+      "lidar_sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3582",
+      "r2_T_id": "5462",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f35_3582_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618358500.jpg",
+          "sha256": "d7949d0b847de34ba3886961b3d6c9a680050266aed303c36334c02863796a5c",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618358500.jpg",
+          "sha256": "47aef647803449d2ed3ecd5747df93662d7630be12e228ad521b3f27ae90410a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618358500.bin",
+      "lidar_sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3583",
+      "r2_T_id": "5466",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f35_3583_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618358500.jpg",
+          "sha256": "d7949d0b847de34ba3886961b3d6c9a680050266aed303c36334c02863796a5c",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618358500.jpg",
+          "sha256": "47aef647803449d2ed3ecd5747df93662d7630be12e228ad521b3f27ae90410a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618358500.bin",
+      "lidar_sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3584",
+      "r2_T_id": "5465",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f35_3584_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam07/1616618358500.jpg",
+          "sha256": "1bb5ff2d87c0b27c220f8715bd00a5d85408b5584a16fd9557d8a912163a7b1c",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        },
+        {
+          "path": "sequence_03/cameras/cam08/1616618358500.jpg",
+          "sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618358500.bin",
+      "lidar_sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3585",
+      "r2_T_id": "5464",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Người mang túi cam bị xe trắng che theo hướng nhìn LiDAR. Bật occluded. Giữ kích thước: cụm điểm ngoài hộp thuộc nền phía sau theo ảnh chiếu điểm.",
+      "local_review_card": "local/round2_L3/review_cards/s03f35_3585_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618358500.jpg",
+          "sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618358500.jpg",
+          "sha256": "a7681f4c5dd2a459c84d32d7ab336d96b1ef3ab43b5b4dfed590afdf389f4fd6",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618358500.bin",
+      "lidar_sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3586",
+      "r2_T_id": "5468",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3586_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618368500.jpg",
+          "sha256": "b2e7a76f7700010d2335b39dbc9c6a3639b53ac4b1779dd0d54d5a0f0d743a6b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3587",
+      "r2_T_id": "5469",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3587_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618368500.jpg",
+          "sha256": "b2e7a76f7700010d2335b39dbc9c6a3639b53ac4b1779dd0d54d5a0f0d743a6b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3588",
+      "r2_T_id": "5470",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3588_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618368500.jpg",
+          "sha256": "5e7deb643bb548b562da747c8a80d892c97083ad0f604c1307fe833ee95d9478",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618368500.jpg",
+          "sha256": "391152f3fa617b500bd7ec3a82c3db4ef6ce45c0d2c57bf5fe118716410ab288",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3589",
+      "r2_T_id": "5473",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3589_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618368500.jpg",
+          "sha256": "b2e7a76f7700010d2335b39dbc9c6a3639b53ac4b1779dd0d54d5a0f0d743a6b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3590",
+      "r2_T_id": "5472",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Người và xe tay ga sau hàng rào; thanh rào che một phần bánh/thân dưới.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3590_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618368500.jpg",
+          "sha256": "953a6b288c7ddeab6544d9c28d35a5b282e1c17f918090c5b9b2ce8bead4b183",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618368500.jpg",
+          "sha256": "6e86da16a87dbc4abc02171a8e4872a539c6cbcc7281c54c980fa82de067456c",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3591",
+      "r2_T_id": "5474",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3591_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618368500.jpg",
+          "sha256": "5e7deb643bb548b562da747c8a80d892c97083ad0f604c1307fe833ee95d9478",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618368500.jpg",
+          "sha256": "391152f3fa617b500bd7ec3a82c3db4ef6ce45c0d2c57bf5fe118716410ab288",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3592",
+      "r2_T_id": "5471",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Người đi xe đạp sau hàng rào; thanh rào che một phần bánh/thân dưới.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3592_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618368500.jpg",
+          "sha256": "953a6b288c7ddeab6544d9c28d35a5b282e1c17f918090c5b9b2ce8bead4b183",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618368500.jpg",
+          "sha256": "5e7deb643bb548b562da747c8a80d892c97083ad0f604c1307fe833ee95d9478",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3593",
+      "r2_T_id": "5475",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "yaw"
+      ],
+      "observation": "Xe phía trước cùng chiều: camera thấy phần đuôi, không phải đầu xe. Đảo yaw thêm pi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3593_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam06/1616618368500.jpg",
+          "sha256": "130d40627cca9252aac4167c8409e2bb7cbc9eef22b40970822be4b03f4eeeee",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3594",
+      "r2_T_id": "5476",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3594_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618368500.jpg",
+          "sha256": "b2e7a76f7700010d2335b39dbc9c6a3639b53ac4b1779dd0d54d5a0f0d743a6b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f45",
+      "r1_K2_id": "3595",
+      "r2_T_id": "5467",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f45_3595_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618368500.jpg",
+          "sha256": "296e61879b6928e01dc410ee14f10036bbbf41e871acf874bd22539f6a09ec25",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618368500.jpg",
+          "sha256": "b2e7a76f7700010d2335b39dbc9c6a3639b53ac4b1779dd0d54d5a0f0d743a6b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618368500.bin",
+      "lidar_sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3597",
+      "r2_T_id": "5483",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3597_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618378499.jpg",
+          "sha256": "2bec4b5bd2435cbab5926d22d146e396ef149d243599db0626fe7af290850a99",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3598",
+      "r2_T_id": "5482",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3598_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618378499.jpg",
+          "sha256": "2bec4b5bd2435cbab5926d22d146e396ef149d243599db0626fe7af290850a99",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3599",
+      "r2_T_id": "5484",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3599_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618378499.jpg",
+          "sha256": "2bec4b5bd2435cbab5926d22d146e396ef149d243599db0626fe7af290850a99",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3600",
+      "r2_T_id": "5481",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3600_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618378499.jpg",
+          "sha256": "0d972a4b795147811ef9cc6b9232fdc4a42ec84de8c457aa2cda0a21333725d2",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam08/1616618378499.jpg",
+          "sha256": "33a20cd17ebd3771ad5d0ad6c53556ce06d59aebfd2f969ade76bcc340b95d29",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3601",
+      "r2_T_id": "5480",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3601_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618378499.jpg",
+          "sha256": "774cae99815e2f8bca238af41500f296f6a8a209b1c792651070709afc775660",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618378499.jpg",
+          "sha256": "0d972a4b795147811ef9cc6b9232fdc4a42ec84de8c457aa2cda0a21333725d2",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3602",
+      "r2_T_id": "5479",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3602_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618378499.jpg",
+          "sha256": "2bec4b5bd2435cbab5926d22d146e396ef149d243599db0626fe7af290850a99",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3603",
+      "r2_T_id": "5477",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Người và xe đạp sau hàng rào; thanh rào che bánh/thân dưới.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3603_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618378499.jpg",
+          "sha256": "f01ec02de6f6b4f60287c9fe8900336a89a203bcb410d5ed442b9238d864d0d8",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3604",
+      "r2_T_id": "5478",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [],
+      "observation": "Đã xem camera chiếu hộp, BEV và mặt bên. Giữ nhãn đầu vào; chưa xác nhận thêm sửa đổi.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3604_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618378499.jpg",
+          "sha256": "4bd60e6b45dcf65a3e4a86f01f4e0a63e4e482ba9b795d8c94a99f6a8a97cae2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618378499.jpg",
+          "sha256": "2bec4b5bd2435cbab5926d22d146e396ef149d243599db0626fe7af290850a99",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3605",
+      "r2_T_id": "5486",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe buýt phía sau bị Audi gần ego và cảnh vật phía trước che một phần; bật occluded.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3605_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618378499.jpg",
+          "sha256": "0d972a4b795147811ef9cc6b9232fdc4a42ec84de8c457aa2cda0a21333725d2",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618378499.jpg",
+          "sha256": "774cae99815e2f8bca238af41500f296f6a8a209b1c792651070709afc775660",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    },
+    {
+      "frame": "s03f55",
+      "r1_K2_id": "3606",
+      "r2_T_id": "5485",
+      "reviewed_by": "Codex camera/LiDAR review assisting Trai; independent K1/K2 pending",
+      "action_fields": [
+        "occluded"
+      ],
+      "observation": "Xe buýt ở làn bên kia bị dải cây giữa đường che phần thân dưới.",
+      "local_review_card": "local/round2_L3/review_cards/s03f55_3606_REVIEW.png",
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam05/1616618378499.jpg",
+          "sha256": "774cae99815e2f8bca238af41500f296f6a8a209b1c792651070709afc775660",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_03/cameras/cam06/1616618378499.jpg",
+          "sha256": "6494d1d71cbe74c6695e915a83609f1b8a5435cda6a7f7906a3ae187ea6b5a99",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "lidar": "sequence_03/lidar/1616618378499.bin",
+      "lidar_sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1"
+    }
+  ],
+  "priority_for_K1": [
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3568",
+      "r2_T_id": "5443",
+      "question": "Kiểm lại phân tách người/xe và occluded trong nhóm đông xe hai bánh."
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3567",
+      "r2_T_id": "5453",
+      "question": "Kiểm lại độ bao đủ người và xe; hộp đầu vào có L/W ngắn. Không nới bằng kích thước chuẩn khi chưa phân biệt đúng mục tiêu."
+    },
+    {
+      "frame": "s03f15",
+      "r1_K2_id": "3572",
+      "r2_T_id": "5456",
+      "question": "Kiểm lại hộp người/xe xa, thưa điểm và bị chồng hình; giữ hình học đầu vào trong lượt này."
+    },
+    {
+      "frame": "s03f35",
+      "r1_K2_id": "3585",
+      "r2_T_id": "5464",
+      "question": "Xác nhận giữ E3/R_SIZE vì cụm điểm nền; không coi quyết định của Codex là ký duyệt của nhóm."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": 53,
+  "job_id": 53,
+  "task_url": "http://localhost:8080/tasks/53/jobs/53",
+  "task_name": "day24-L3-trai-round2",
+  "source": "Actual CVAT task backup after saved author edits; all 59 full-precision shapes matched authenticated GET server-ID fingerprints",
+  "baseline": "r1_L3_K2.csv",
+  "baseline_sha256": "49afff17073d18f188200bdd50715b0b46472bf76868be6a4b01ee5fe304eaed",
+  "archive_local": "local/round2_L3/L3_task53_round2_author_final.zip",
+  "archive_sha256": "3f25dda7b7d452ec0f0abe8f92641af946d96a520ec6f5143d51e65d204c01d7",
+  "snapshot": "r2_L3_T.csv",
+  "snapshot_sha256": "7dc053a053929e048031faf2969bb3ad04ee93b0e9de7c56244f9225d285689e",
+  "cuboids": 59,
+  "frames": [
+    "s03f05",
+    "s03f15",
+    "s03f25",
+    "s03f35",
+    "s03f45",
+    "s03f55"
+  ],
+  "changes": {
+    "class": 2,
+    "occluded": 15,
+    "yaw": 2,
+    "scope_50m": 2
+  },
+  "original_task52_unchanged": true,
+  "id_note": "Round2 is a distinct task. CVAT PUT replacement required no input IDs and issued fresh final server IDs. Use r2_L3_T_id_map.csv for baseline matching.",
+  "reviewer_stage": "T author; K1 Hung and K2 Huong still required",
+  "original_task52_post_check": {
+    "shapes": 64,
+    "id_frame_occlusion_geometry_fingerprint": "1263f75c",
+    "matches_before_backup": true,
+    "source": "Authenticated CVAT GET task52 after completing all edits in task53"
+  }
+}

@@ -1,24 +1,28 @@
 # Đánh giá guideline sau audit vòng 1
 
-Quang phụ trách tổng hợp. Nguồn đánh giá: `audit_log_r1.csv` do Hùng gộp trên main tại a7740c4, cùng `guideline_v0.md`, `cr_form.csv` và `guideline_v1.md`.
+Quang phụ trách tổng hợp. Nguồn đánh giá: `audit_log_r1.csv` do Hùng gộp trên main tại 3c4502c (audit được bổ sung ở f44e1a2), cùng `guideline_v0.md`, `cr_form.csv` và `guideline_v1.md`.
 
 ## Audit đang cho thấy gì?
 
-Audit có 58 dòng, gắn với 53 mã hộp/phát hiện theo phần việc và frame. Không có dòng thiếu mã lỗi, mức hoặc nguồn; không trùng khóa vòng/phần/frame/ID/người kiểm/lượt/mã lỗi. Đây là kiểm tra hồ sơ, chưa phải kiểm chứng lại từng nhận xét trên camera.
+Audit hiện có 67 dòng, gắn với 62 mã hộp/phát hiện theo phần việc và frame. Bản 58 dòng là bản trước khi Hùng bổ sung 9 dòng L2 K2. Không có dòng thiếu mã lỗi, mức hoặc nguồn; không trùng khóa vòng/phần/frame/ID/người kiểm/lượt/mã lỗi. Đây là kiểm tra hồ sơ, chưa phải kiểm chứng lại từng nhận xét trên camera.
 
-| Mã | Nội dung | Số dòng | Tỷ trọng trong 58 dòng |
+| Mã | Nội dung | Số dòng | Tỷ trọng trong 67 dòng |
 | --- | --- | ---: | ---: |
-| E8 | Che khuất | 33 | 56,9% |
-| E6 | Hộp ma | 9 | 15,5% |
-| E3 | Kích thước | 6 | 10,3% |
-| E2 | Đáy | 4 | 6,9% |
-| E7 | Tâm | 4 | 6,9% |
-| E1 | Hướng | 1 | 1,7% |
-| E5 | Thiếu vật | 1 | 1,7% |
+| E8 | Che khuất | 33 | 49,3% |
+| E6 | Hộp ma | 9 | 13,4% |
+| E3 | Kích thước | 6 | 9,0% |
+| E2 | Đáy | 4 | 6,0% |
+| E7 | Tâm | 4 | 6,0% |
+| E1 | Hướng | 1 | 1,5% |
+| E5 | Thiếu vật | 10 | 14,9% |
 
-Tỷ lệ trên tính theo dòng audit, không phải tỷ lệ hộp sai của cả lô; một hộp có thể có nhiều lỗi. File có cả ca E3 Bus s03f45 #5067 ở ngoài 50 m, nên phải lọc phạm vi khi tính chỉ số nghiệm thu. Không cộng 58 dòng này với bảng đo thử 34 dòng vì có các ca trùng giữa hai nguồn.
+Tỷ lệ trên tính theo dòng audit, không phải tỷ lệ hộp sai của cả lô; một hộp có thể có nhiều lỗi. File có cả ca E3 Bus s03f45 #5067 ở ngoài 50 m, nên phải lọc phạm vi khi tính chỉ số nghiệm thu. Không cộng 67 dòng này với bảng đo thử 34 dòng vì có các ca trùng giữa hai nguồn.
 
-Có 34 dòng ghi đã sửa và 24 dòng ghi chưa sửa. Cả 24 dòng chưa sửa nằm ở L4: 19 E8, 2 E6, 2 E2 và 1 E5. Không thể xem các lỗi này đã được xử lý chỉ vì đã sửa guideline.
+Có 43 dòng ghi đã sửa và 24 dòng ghi chưa sửa. Cả 24 dòng chưa sửa nằm ở L4: 19 E8, 2 E6, 2 E2 và 1 E5. Không thể xem các lỗi này đã được xử lý chỉ vì đã sửa guideline.
+
+## Audit L2 K1 và K2
+
+K1 do Trại xác nhận đã kiểm 46 hộp và không phát hiện lỗi: không thêm dòng lỗi vào audit. Bằng chứng lượt không phát hiện lỗi ở review_notes_r1.md và audit_r1_Trai.md. K2 do Hương kiểm đã có 9 dòng E5 (3 nặng, 6 chính), tất cả ghi đã sửa. Chín frame/ID khớp đúng 9 hộp bổ sung trong K2 55 hộp so với K1 46 hộp. Vì vậy nhận xét thiếu audit L2 K2 chỉ đúng với bản cũ 58 dòng, không đúng với bản 67 dòng hiện tại.
 
 ## Guideline v0 cần làm rõ chỗ nào?
 

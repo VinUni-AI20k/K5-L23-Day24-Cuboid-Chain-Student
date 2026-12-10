@@ -30,6 +30,6 @@ Vòng 2 Quang kiểm K1 L5 thay vì L1, K2 là Dũng thay vì Trại. Khác ph�
 
 ## K1/K2 của L2
 
-Trại xác nhận K1 L2 gồm 46 hộp và chưa phát hiện lỗi. Đã phục hồi đúng bản được dẫn trong review_notes_r1.md: commit 9b5ec42d2a7736c20ac7120dcf8f112d65390606, SHA256 2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76. Các bản bị gộp 55/101 hộp không dùng làm bằng chứng lượt K1 này; bản trước khi sửa giữ ở local và trong lịch sử Git.
+Trại xác nhận K1 L2 gồm 46 hộp và chưa phát hiện lỗi. Đã phục hồi đúng bản được dẫn trong review_notes_r1.md: commit 9b5ec42d2a7736c20ac7120dcf8f112d65390606, SHA256 2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76. Không dùng bản K2 55 hộp hoặc tệp gộp 101 hộp thay cho bằng chứng K1; bản trước khi sửa giữ ở local và trong lịch sử Git.
 
-Đã nhận r1_L2_K2.csv từ Hương tại nhánh huong a852595: 55 hộp/6 frame. Có 46 cặp khớp hình học với K1 và 9 hộp bổ sung; đã lập bảng đối chiếu, chờ ghi chú bàn giao cho chênh lệch này. Bản xuất phát vòng 2 đã cập nhật theo K2 mới nhận.
+Đã nhận r1_L2_K2.csv từ Hương tại nhánh huong a852595: 55 hộp/6 frame. Có 46 cặp khớp hình học với K1 và 9 hộp bổ sung. Audit tổng hợp 67 dòng đã ghi 9 E5 do Hương phát hiện ở K2 (3 nặng, 6 chính), tất cả ghi đã sửa; frame/ID khớp bảng đối chiếu. Bản xuất phát vòng 2 đã cập nhật theo K2 mới nhận.
