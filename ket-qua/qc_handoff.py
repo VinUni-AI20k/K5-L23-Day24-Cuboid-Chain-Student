@@ -59,7 +59,7 @@ def run(args):
     if not math.isfinite(args.max_distance) or not 0 < args.max_distance <= 50:
         raise ValueError("--max-distance phải lớn hơn 0 và không quá 50 m")
     if args.round == 2 and args.guideline is None:
-        raise ValueError("Vòng 2 cần --guideline trỏ đến bản v1 đã được nhóm/Coach duyệt")
+        raise ValueError("Vòng 2 cần --guideline trỏ đến bản quy tắc nhóm đã chốt sử dụng; có thể giữ nguyên v0")
     guideline = args.guideline or ROOT / "ket-qua/guideline_v0.md"
     if not guideline.is_file() or not guideline.read_text(encoding="utf-8-sig").strip():
         raise ValueError(f"Chưa có guideline dùng cho lượt này: {guideline}")

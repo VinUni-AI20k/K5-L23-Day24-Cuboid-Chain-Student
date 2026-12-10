@@ -1,6 +1,6 @@
 {
   "member": "Trai",
-  "guideline_v1_status": "not_finalized_confirmed_by_user",
+  "guideline_v1_status": "unchanged_from_v0_confirmed_by_user",
   "round2_snapshots_for_Trai_roles": {
     "r2_L3_T.csv": false,
     "r2_L1_K1.csv": false,
@@ -12,14 +12,14 @@
       "author_boxes": 45,
       "rate": 0.1111111111111111,
       "target_proposal_rate": 0.05555555555555555,
-      "status": "target_proposed_pending_round2_scope"
+      "status": "reference_only_not_selected"
     },
     "50": {
       "E8_boxes": 6,
       "author_boxes": 62,
       "rate": 0.0967741935483871,
       "target_proposal_rate": 0.04838709677419355,
-      "status": "target_proposed_pending_round2_scope"
+      "status": "selected_scope_target_proposed"
     }
   },
   "baseline_snapshot": "snapshots/r1_L3_T.csv",
@@ -42,7 +42,6 @@
     "personal_improvement": null
   },
   "remaining_actions": [
-    "Finalize guideline v1 and scope with group/Coach",
     "Perform and export real r2_L3_T, r2_L1_K1, r2_L2_K2",
     "Record real audit errors and run QC gate before each handoff",
     "Evaluate round 2 on complete T/K1 snapshots and compare the same personal metric"
@@ -53,5 +52,13 @@
       "source": "ec3ff928100512b713c0c11a22282d462cf05f2d:ket-qua/snapshots/r1_L5_K2.csv",
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d"
     }
+  },
+  "round2_guideline": {
+    "status": "confirmed_unchanged_from_round1",
+    "path": "guideline_v0.md",
+    "sha256": "c1f5fe252439a1f89b1b1949f16ef74bd6dde397d29fe318995c6679a7813338",
+    "max_distance_m": 50,
+    "policy_changes": [],
+    "confirmation": "User confirmed the group keeps the same guideline for round 2."
   }
 }

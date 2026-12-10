@@ -1,6 +1,6 @@
 # Báo cáo cá nhân vòng 1 · Trại
 
-Trạng thái: số liệu vòng 1 đã có; mục tiêu vòng 2 là đề xuất, chờ nhóm chốt guideline v1 và phạm vi. Báo cáo này là phần cá nhân gửi Hùng ghép báo cáo thành viên của nhóm.
+Trạng thái: số liệu vòng 1 đã có; mục tiêu vòng 2 là đề xuất; nhóm xác nhận giữ nguyên guideline vòng 1 và phạm vi 50 m. Báo cáo này là phần cá nhân gửi Hùng ghép báo cáo thành viên của nhóm.
 
 ## Việc đã tham gia
 
@@ -20,7 +20,7 @@ Theo audit Hương, L3 có 6 E8: 4 dòng nguồn T và 2 dòng PL. Cần rà c�
 | ≤50 m | 62 | 6 | 9,68% | ≤4,84% |
 | ≤30 m | 45 | 5 | 11,11% | ≤5,56% |
 
-Chỉ dùng một hàng tương ứng với phạm vi v1 đã chốt. Giữ cùng định nghĩa và phạm vi khi đo vòng 2; không so trực tiếp 50 m vòng 1 với 30 m vòng 2. Mẫu số vòng 2 lấy từ chính bản r2_L3_T trong phạm vi đó, ghi cả tử số/mẫu số. Hùng là K1 L3 vòng 2 thay Hương; ghi rõ thay đổi người kiểm khi diễn giải kết quả.
+Dùng hàng 50 m vì nhóm giữ nguyên guideline. Hàng 30 m chỉ để tham khảo, không phải phạm vi đang áp dụng. Giữ cùng định nghĩa và phạm vi khi đo vòng 2; không so trực tiếp 50 m vòng 1 với 30 m vòng 2. Mẫu số vòng 2 lấy từ chính bản r2_L3_T trong phạm vi đó, ghi cả tử số/mẫu số. Hùng là K1 L3 vòng 2 thay Hương; ghi rõ thay đổi người kiểm khi diễn giải kết quả.
 
 ## Sáu ca E8 làm bằng chứng
 
@@ -35,7 +35,7 @@ Chỉ dùng một hàng tương ứng với phạm vi v1 đã chốt. Giữ cùn
 
 ## Hành động cho vòng 2
 
-1. Bắt đầu từ L3 đã qua K2 vòng 1 và đối chiếu đúng task/frame; dùng guideline v1 nhóm đã duyệt.
+1. Bắt đầu từ L3 đã qua K2 vòng 1 và đối chiếu đúng task/frame; dùng nguyên guideline vòng 1 theo xác nhận của nhóm.
 2. Rà từng hộp bằng camera và LiDAR: tìm vật che phía trước, kiểm trường hợp thuộc tính đang bật sai và tắt sai, kiểm phần thân/gương trong hộp.
 3. Save và xuất r2_L3_T.csv, chạy cổng QC, kiểm các cờ hoặc ghi lý do giữ lại. Cờ không khớp audit vẫn cần xác minh.
 4. Bàn giao cho Hùng kiểm K1 rồi Hương kiểm K2. Gom audit thật để đo lại chỉ số trên bản T.

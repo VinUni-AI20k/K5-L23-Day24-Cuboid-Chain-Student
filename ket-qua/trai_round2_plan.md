@@ -1,6 +1,6 @@
 # Chuẩn bị vòng 2 · Trại
 
-Nhóm đã được hỏi và xác nhận **chưa chốt guideline v1**. Các tài liệu và công cụ trong lần chuẩn bị này không xác nhận đã thực hiện gán/kiểm vòng 2.
+Người dùng đã xác nhận **vòng 2 giữ nguyên guideline đã dùng ở vòng 1**. Dùng `guideline_v0.md`, phạm vi 50 m và các quy tắc hiện có; không áp dụng các đề xuất thay đổi khác. Có thể bắt đầu các lượt vòng 2 khi có đúng đầu vào trước lượt. Việc giữ nguyên quy tắc không xác nhận đã thực hiện gán/kiểm vòng 2.
 
 ## Đầu vào và lượt làm của Trại
 
@@ -8,13 +8,13 @@ Lịch kỹ thuật `schedule_r2.csv` được sinh từ cùng danh sách 30 fra
 
 | Lượt Trại làm | Phần | Đầu vào trước lượt | Snapshot cần xuất sau lượt |
 | --- | --- | --- | --- |
-| Tác giả | L3 | Bản L3 sau K2 vòng 1 + guideline v1 | r2_L3_T.csv |
+| Tác giả | L3 | Bản L3 sau K2 vòng 1 + guideline giữ nguyên | r2_L3_T.csv |
 | K1 | Dũng/L1 | r2_L1_T.csv | r2_L1_K1.csv |
 | K2 | Quang/L2 | r2_L2_K1.csv của Hương | r2_L2_K2.csv |
 
 Mỗi lượt: mở đúng task trên máy tác giả → kiểm/sửa thật → Save → xuất CSV đúng tên → chạy cổng QC → xử lý cờ hoặc ghi lý do giữ → bàn giao. Lượt K1/K2 ghi từng lỗi thật vào audit vòng 2, có thêm co_bi_script_co. Không tạo dòng lỗi nếu không phát hiện lỗi.
 
-Phần mục tiêu cá nhân đã chuẩn bị trong `member_report_Trai_v0.md`. Khi v1 chốt 50 m hay 30 m, chọn hàng baseline đúng phạm vi trước khi bắt đầu vòng 2.
+Phần mục tiêu cá nhân đã chuẩn bị trong `member_report_Trai_v0.md`. Với guideline giữ nguyên, dùng hàng 50 m: 6/62 hộp E8 ở vòng 1, mục tiêu đề xuất giảm ít nhất 50%.
 
 ## Danh sách chuẩn bị từ L3 K2 vòng 1
 
@@ -22,15 +22,15 @@ Phần mục tiêu cá nhân đã chuẩn bị trong `member_report_Trai_v0.md`.
 
 ## Cổng QC trước bàn giao
 
-`qc_handoff.py` chỉ đọc snapshot và ghi cờ/cách xử lý; không sửa nhãn hoặc tự tạo audit lỗi. Với vòng 2 phải cung cấp đường dẫn guideline v1 đã duyệt. Công cụ kiểm tên snapshot, vai trong lịch, frame, phạm vi và ghi hash để nối đúng phiên bản.
+`qc_handoff.py` chỉ đọc snapshot và ghi cờ/cách xử lý; không sửa nhãn hoặc tự tạo audit lỗi. Với vòng 2 phải cung cấp đường dẫn guideline nhóm đã chốt sử dụng; trong trường hợp này dùng nguyên `guideline_v0.md`. Công cụ kiểm tên snapshot, vai trong lịch, frame, phạm vi và ghi hash để nối đúng phiên bản.
 
-Ví dụ sau khi đã có guideline v1 và snapshot thật r2_L3_T (đổi đường dẫn dữ liệu nếu cần):
+Ví dụ sau khi đã kiểm/sửa và xuất snapshot thật r2_L3_T (đổi đường dẫn dữ liệu nếu cần):
 
 ```powershell
-py -3.13 -X utf8 ket-qua/qc_handoff.py ket-qua/snapshots/r2_L3_T.csv --round 2 --part L3 --stage T --member Trai --guideline ket-qua/guideline_v1.md --data-vf "D:VinUni-AI in ActionLab14Data-VF" --max-distance 50 --out-dir local/qc_handoff
+py -3.13 -X utf8 ket-qua/qc_handoff.py ket-qua/snapshots/r2_L3_T.csv --round 2 --part L3 --stage T --member Trai --guideline ket-qua/guideline_v0.md --data-vf "D:VinUni-AI in ActionLab14Data-VF" --max-distance 50 --out-dir local/qc_handoff
 ```
 
-Dùng --max-distance 30 nếu v1 đã chốt phạm vi 30 m. Tham số phạm vi chỉ chọn hộp để chạy, không tự thay các ngưỡng hình học trong checks.py; nếu v1 đổi ngưỡng, nhóm cần cập nhật bản luật và đo lại theo mã mới.
+Giữ --max-distance 50 theo guideline đang áp dụng. Bản 7 luật hiện có tiếp tục dùng để hỗ trợ rà soát; tham số phạm vi không tự thay ngưỡng hình học trong checks.py.
 
 Hai lượt kiểm khác thay các tham số snapshot/part/stage tương ứng:
 
@@ -57,7 +57,7 @@ $env:QC_PROFILE = "conservative"
 py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf "D:VinUni-AI in ActionLab14Data-VF" --round 2 --flags-out ket-qua/flags_eval_r2.csv --out ket-qua/script_eval_r2.json
 ```
 
-Ghi tử số/mẫu số precision/recall, cờ đúng/nhầm đã xác minh và chỉ số E8 của Trại trước/sau cùng phạm vi. Nếu thiếu snapshot/audit hoặc guideline chưa chốt, giữ trạng thái chưa chạy; không chép số vòng 1 sang vòng 2.
+Ghi tử số/mẫu số precision/recall, cờ đúng/nhầm đã xác minh và chỉ số E8 của Trại trước/sau cùng phạm vi. Nếu thiếu snapshot/audit thật, giữ trạng thái chưa chạy; không chép số vòng 1 sang vòng 2. Phụ trách guideline của nhóm ghi nhận rõ trong hồ sơ v1 rằng quy tắc kế thừa nguyên v0, không ghi các đề xuất chưa áp dụng thành thay đổi đã thực hiện.
 
 ## Bàn giao cuối phần cá nhân
 
