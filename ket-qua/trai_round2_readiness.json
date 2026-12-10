@@ -2,9 +2,9 @@
   "member": "Trai",
   "guideline_v1_status": "unchanged_from_v0_confirmed_by_user",
   "round2_snapshots_for_Trai_roles": {
-    "r2_L3_T.csv": false,
-    "r2_L1_K1.csv": false,
-    "r2_L2_K2.csv": false
+    "r2_L3_T.csv": true,
+    "r2_L1_K1.csv": true,
+    "r2_L2_K2.csv": true
   },
   "baseline": {
     "30": {
@@ -42,9 +42,10 @@
     "personal_improvement": null
   },
   "remaining_actions": [
-    "Perform and export real r2_L3_T, r2_L1_K1, r2_L2_K2",
-    "Record real audit errors and run QC gate before each handoff",
-    "Evaluate round 2 on complete T/K1 snapshots and compare the same personal metric"
+    "Hung performs independent K1 on saved r2_L3_T; Huong then performs K2; confirm disputed vegetation/fence occlusion and priority cases",
+    "Reconcile handoff/QC records for existing r2_L1_K1 and r2_L2_K2 using the relayed confirmation documented by Quang; do not overwrite these group snapshots during L3 work",
+    "Record actual reviewer audit errors and run QC gate before each handoff",
+    "Evaluate round2 only after complete T/K1 snapshots and actual group audit; compare the same personal metric"
   ],
   "known_input_issue": "Main root L2 K1 combines two ID versions (101 boxes). Official R1 evaluation uses archived snapshots/doi-chieu/r1_L2_K1_task52.csv (46 boxes) in local measurement inputs, as documented in qc_input_manifest.json.",
   "additional_snapshot_sources": {
@@ -60,5 +61,39 @@
     "max_distance_m": 50,
     "policy_changes": [],
     "confirmation": "User confirmed the group keeps the same guideline for round 2."
+  },
+  "author_L3_round2": {
+    "task_id": 53,
+    "job_id": 53,
+    "snapshot": "snapshots/r2_L3_T.csv",
+    "snapshot_sha256": "7dc053a053929e048031faf2969bb3ad04ee93b0e9de7c56244f9225d285689e",
+    "cuboids": 59,
+    "frames": 6,
+    "source_baseline": "snapshots/r1_L3_K2.csv",
+    "qc_gate": "qc_handoff/r2_L3_T/r2_L3_T_gate.json",
+    "qc_run_sha256": "eac3d734db38f445cdcffb8c5908df291978f587e037bcd56b4c8acfa69c67ee",
+    "status": "author_saved_exported_qc_ready_pending_independent_K1_K2",
+    "handoff": "r2_L3_T_handoff.md",
+    "K1": "Hung",
+    "K2": "Huong",
+    "independent_review_complete": false,
+    "priority_cases": "r2_L3_T_review_evidence.json priority_for_K1",
+    "improvement_claim": null
+  },
+  "other_roles_remote_status": {
+    "observed_main_commit": "3c4502c0a0174e509c251093d8f6b67bd28b82a5",
+    "r2_L1_K1.csv": {
+      "rows_reported": 98,
+      "confirmation": "Quang relayed Trai confirmation of unchanged labels",
+      "source_commit": "bdf9d5e1c44fcd819177f60f0cf1e9972f73a7f8",
+      "visually_revalidated_in_this_L3_work": false
+    },
+    "r2_L2_K2.csv": {
+      "rows_reported": 55,
+      "confirmation": "Quang relayed Trai K2 confirmation of unchanged L2 labels",
+      "source": "member_report_Quang_v1.md and quang_round2_readiness.json on main",
+      "visually_revalidated_in_this_L3_work": false
+    },
+    "note": "Presence and relayed confirmation are recorded separately from direct CVAT work in this chat. Do not infer zero errors solely from identical CSVs."
   }
 }

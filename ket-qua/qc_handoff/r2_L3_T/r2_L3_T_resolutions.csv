@@ -1,0 +1,2 @@
+frame,box_id,ma_loi,luat,qc_run_sha256,trang_thai,ghi_chu
+s03f35,5464,E3,R_SIZE,eac3d734db38f445cdcffb8c5908df291978f587e037bcd56b4c8acfa69c67ee,giu,"Codex đã đối chiếu camera và chiếu cụm điểm của cùng hình học với R1 #5056/#5363 (FP-L3-5056). Phần điểm vượt hộp nằm trên nền phía sau người mang túi, không đủ căn cứ nới hộp theo toàn bộ cụm. Giữ hình học; occluded đã sửa riêng thành 1. Ảnh local/fp_review_current/s03f35_5056_E3_cluster_detail.png; bằng chứng r2_L3_T_review_evidence.json. Chờ Hùng K1 xác nhận độc lập, chưa phải Gold/Release."
