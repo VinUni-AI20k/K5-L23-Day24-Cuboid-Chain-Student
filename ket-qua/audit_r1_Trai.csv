@@ -1,0 +1,9 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f45,4731,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f45,4737,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f45,4744,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f45,4761,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f55,4776,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f55,4779,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f55,4780,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
+1,L1,s01f55,4791,Car,Dung,Trai,3,E8,nhe,co,PL,"R-NHOM-01: theo luot kiem Trai da xac nhan, can bat occluded. K1=0, K2=1; da sua. Thuoc tinh 0 co san tu r0 va T, K1 chua sua nen ghi nguon PL."
