@@ -36,3 +36,5 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 | K2 L1 | Trại: r2_L1_K1.csv | r2_L1_K2.csv |
 
 Đã rà các nhánh remote trong lần cập nhật này, chưa có hai bản đầu vào trên. Trạng thái và dấu vết ba file L2 được lưu ở quang_round2_readiness.json. Chưa tạo đầu ra K1 L5/K2 L1, chưa lấy số vòng 1 thay cho số đo vòng 2. Khi có đầu vào, giữ nguyên bản trước kiểm và ghi audit thật cho các thay đổi hoặc xác nhận giữ nguyên nhãn.
+
+Đã chuẩn bị hai bản nháp giữ nguyên dữ liệu cuối vòng 1 trong `du-thao-Quang/`: L5 có 75 hộp và L1 có 98 hộp. Bản nháp có file nguồn ghi rõ, chưa thay đầu ra vòng 2 chính thức hoặc kết quả kiểm của Quang.
