@@ -27,3 +27,12 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 - Quang là K1 L5 và K2 L1 ở vòng 2; chưa có kết quả thực tế để tự ghi đã xong.
 - Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Xác nhận giữ nguyên L2 không thay cho số đo lượt Quang kiểm K1 L5 ở vòng 2, nên chưa tính mức cải thiện cá nhân từ xác nhận này.
 - Cần Hương bàn giao ghi chú cho chênh lệch 9 hộp và nhóm thống nhất mốc áp dụng guideline. Chưa chạy QC mới theo yêu cầu không kiểm thêm của người dùng.
+
+## Hai lượt còn cần bản đầu vào vòng 2
+
+| Vai của Quang | File cần nhóm gửi | File Quang xuất sau lượt kiểm |
+| --- | --- | --- |
+| K1 L5 | Hùng: r2_L5_T.csv | r2_L5_K1.csv, rồi chuyển Dũng K2 |
+| K2 L1 | Trại: r2_L1_K1.csv | r2_L1_K2.csv |
+
+Đã rà các nhánh remote trong lần cập nhật này, chưa có hai bản đầu vào trên. Trạng thái và dấu vết ba file L2 được lưu ở quang_round2_readiness.json. Chưa tạo đầu ra K1 L5/K2 L1, chưa lấy số vòng 1 thay cho số đo vòng 2. Khi có đầu vào, giữ nguyên bản trước kiểm và ghi audit thật cho các thay đổi hoặc xác nhận giữ nguyên nhãn.
