@@ -61,3 +61,7 @@ Phần L2 của Quang vẫn giữ kết quả: Trại kiểm K1, chưa phát hi�
 - Đối chiếu được 56 lỗi, khớp 23/161 cờ: recall 41,07%, precision tối thiểu 14,29%. E3 ngoài 50 m và E5 chưa có cuboid được ghi riêng.
 - Nguồn/hash xem `audit_sources_r1.json` và `qc_input_manifest.json`; kết quả hiện hành xem `script_report.md`, `script_eval_r1.json`, `flags_eval_r1.csv`, `audit_report_r1.json`.
 - Kết quả này hoàn tất bước lấy audit nhóm và đo lại vòng 1, chưa xác nhận các lượt gán/kiểm vòng 2 đã thực hiện.
+
+## Sửa file L2 K1 sau merge
+
+Đã đồng bộ lại `snapshots/r1_L2_K1.csv` về đúng 46 hộp từ bản sửa a5421f7 của Quang, khớp file Trại gửi và đầu vào đã dùng đo QC. Main a7740c4 vẫn là bản ghép 101 hộp cho đến khi nhóm merge bản sửa. Dấu vết và kiểm tra xem `L2_K1_integrity.md`; số đo QC giữ nguyên.
