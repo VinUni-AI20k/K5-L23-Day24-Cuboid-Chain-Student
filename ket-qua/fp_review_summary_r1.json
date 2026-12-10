@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+  "audit_changed": false,
+  "qc_flags_changed": false,
+  "flags_triaged": 138,
+  "unique_scene_error_cases": 83,
+  "flag_conclusions": {
+    "co_co_so_giu": 87,
+    "co_nham": 4,
+    "chua_du_co_so": 47
+  },
+  "scene_conclusions": {
+    "co_nham": 2,
+    "chua_du_co_so": 24,
+    "co_co_so_giu": 57
+  },
+  "FP_verified_min": 4,
+  "FP_unique_targets": 2,
+  "full_FP_count": null,
+  "group_signoff": "pending",
+  "reviewer": "Codex",
+  "official_metrics_unchanged": {
+    "TP_audit": 23,
+    "FN_audit": 33,
+    "flags": 161,
+    "precision_min": 0.14285714285714285,
+    "recall_audit": 0.4107142857142857
+  },
+  "interpretation": "co_co_so_giu means evidence supports retaining the flag for a reviewer; it is not an official new audit TP. chua_du_co_so remains unresolved. Four co_nham findings are review conclusions on E3 and still await group sign-off. Do not compute whole-dataset precision from this triage as if it were Gold."
+}

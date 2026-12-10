@@ -1,0 +1,5 @@
+snapshot,frame,box_id,ma_loi,luat,evidence_id,reviewer,group_approved_by,reason
+r1_L1_K1.csv,s01f15,4673,E3,R_SIZE,FP-L1-4673,Codex,,"E3 cắm cờ do cụm điểm tràn sang mái/cột/panel nhà chờ xe buýt quanh người. Hai camera thấy người đứng, hộp bao thân người; không có cơ sở nới người theo toàn bộ cụm điểm nền. Đã xem ảnh sạch và chiếu từng điểm cụm."
+r1_L1_T.csv,s01f15,4673,E3,R_SIZE,FP-L1-4673,Codex,,"E3 cắm cờ do cụm điểm tràn sang mái/cột/panel nhà chờ xe buýt quanh người. Hai camera thấy người đứng, hộp bao thân người; không có cơ sở nới người theo toàn bộ cụm điểm nền. Đã xem ảnh sạch và chiếu từng điểm cụm."
+r1_L3_K1.csv,s03f35,5056,E3,R_SIZE,FP-L3-5056,Codex,,E3 cắm cờ do cụm điểm lẫn mép bồn/khối nền cạnh người mang túi. Camera cam08 thấy thân người/túi trong hộp; phần cụm nới rộng sang nền không phải chiều rộng người. Đã xem ảnh sạch và chiếu từng điểm cụm.
+r1_L3_T.csv,s03f35,5363,E3,R_SIZE,FP-L3-5056,Codex,,E3 cắm cờ do cụm điểm lẫn mép bồn/khối nền cạnh người mang túi. Camera cam08 thấy thân người/túi trong hộp; phần cụm nới rộng sang nền không phải chiều rộng người. Đã xem ảnh sạch và chiếu từng điểm cụm.
