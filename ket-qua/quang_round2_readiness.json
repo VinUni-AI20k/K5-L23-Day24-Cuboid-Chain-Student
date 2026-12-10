@@ -80,20 +80,44 @@
     "L1_K2": {
       "input": "r2_L1_K1.csv",
       "input_status": {
-        "exists": false
+        "exists": true,
+        "rows": 98,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
       },
       "output": "r2_L1_K2.csv",
       "output_status": {
-        "exists": false
+        "exists": true,
+        "rows": 98,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
       },
-      "previous_reviewer": "Trai"
+      "previous_reviewer": "Trai",
+      "input_confirmation_source": "Quang reported that Trai confirmed the unchanged 98-box L1 K1 result.",
+      "file_origin": "Prepared from final round 1 L1 K2; accepted as unchanged K1 following the user-relayed Trai confirmation.",
+      "output_basis": "Quang requested unchanged K2; no new geometry edits or findings supplied."
     }
   },
   "round2_personal_metrics": {
     "recall": null,
     "precision": null,
     "improvement": null,
-    "reason": "L5 K1 retains T without new recorded visual findings; missing L1 K1 round 2 input and corresponding review/audit results."
+    "reason": "Files available; no corresponding round 2 visual-audit/improvement measurements supplied for Quang L5 K1 and L1 K2."
   },
-  "all_personal_round2_roles_complete": false
+  "all_personal_round2_roles_complete": false,
+  "personal_snapshot_files_complete": true
 }

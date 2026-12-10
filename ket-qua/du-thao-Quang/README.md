@@ -1,5 +1,5 @@
-# Hai bản nháp L1 còn chờ đầu vào
+# Trạng thái các bản chuẩn bị của Quang
 
-`r2_L1_K1.csv` và `r2_L1_K2.csv` trong thư mục này đều giữ nguyên 98 hộp của `snapshots/r1_L1_K2.csv`, tạo theo yêu cầu Quang. Chưa có bản tác giả L1 vòng 2 hoặc bản K1 thực tế của Trại; hai file chưa phải bằng chứng lượt kiểm K1/K2 vòng 2. Chúng chưa được đưa vào snapshots/ hoặc dùng tính kết quả cải thiện/QC5.
+Không còn CSV ở thư mục nháp. L5 đã nhận T vòng 2 thật của Hùng (68 hộp), bản giữ nguyên được đưa vào snapshots/r2_L5_K1.csv. L1 K1 (98 hộp) đã được Quang chuyển lại xác nhận Trại giữ nguyên, nên L1 K1 và bản K2 giữ nguyên theo yêu cầu Quang đã chuyển vào snapshots/.
 
-Phần L5 đã nhận đầu vào vòng 2 thật từ Hùng: commit 547d4d6, `snapshots/r2_L5_T.csv`, 68 hộp. Bản nháp 75 hộp dựa trên vòng 1 đã được bỏ để tránh dùng nhầm. Bản giữ nguyên dữ liệu mới được chuẩn bị ở `snapshots/r2_L5_K1.csv` theo yêu cầu Quang; chưa có quan sát/audit mới được ghi nhận. Không dùng các bản sao để tự tính số lỗi bằng 0 hoặc mức cải thiện.
+Chi tiết nguồn và xác nhận ở member_report_Quang_v1.md và quang_round2_readiness.json. Chưa có số đo cải thiện cá nhân, không tự suy số lỗi bằng 0 từ các file giống nhau.
