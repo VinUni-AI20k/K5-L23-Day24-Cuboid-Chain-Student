@@ -1,0 +1,2 @@
+de_xuat_id,rule_id,clip_frame,quy_tac_hien_tai,de_nghi,bang_chung,trang_thai,nguoi_duyet
+CR-L2-01,R-RL-1,s03f01,"Không tách xe tải nhỏ có thùng: R-RL-1 chỉ dựa vào dài/cao (dài ≤ 5,3 m và cao ≤ 2,1 m = Car, dài > 5,3 m hoặc cao > 2,1 m = Truck)",Thêm dòng cho xe tải nhỏ có thùng (bán tải có thùng/cabin kép): gán Truck khi nhìn thấy thùng hàng phía sau cabin, bất kể dài/cao đo được,Hộp gốc 5635 ở s03f01: xe tải nhỏ có thùng, TB gán Truck; R-RL-1 hiện tại có thể gán Car vì dài/cao nằm trong ngưỡng,pending,TC
