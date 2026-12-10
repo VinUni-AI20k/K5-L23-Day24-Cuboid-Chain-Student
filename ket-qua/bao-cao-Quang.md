@@ -19,7 +19,7 @@
 
 ## Còn cần đầu vào thực tế
 
-1. Đã có K2 L2 vòng 1. Hương bổ sung ghi chú bàn giao cho 9 hộp chênh so với K1; các ID được nối riêng để tránh gán nhầm audit.
+1. L2 vòng 1 đã có đủ giải thích audit: K1 Trại ghi không phát hiện lỗi trong biên bản bàn giao; K2 Hương có 9 E5 (3 nặng, 6 chính), ghi đã sửa trong audit chính thức 67 dòng.
 2. Quang xác nhận dùng guideline v1, đã lưu SHA256 trong guideline_confirmation_Quang.md; Dũng đồng bộ với ghi chú v0 của Trại để cả nhóm dùng cùng bản. Mục tiêu vòng 2 của Quang cần chốt trước khi đo.
 3. L2 vòng 2 có đủ ba CSV và xác nhận giữ nguyên kết quả do Quang chuyển lại. Đã có T L5 thật và bản K1 L5 giữ nguyên T; đã nhận xác nhận Trại qua Quang cho L1 K1 98 hộp và đưa bản K2 L1 giữ nguyên vào snapshots/. Chưa có số đo audit tương ứng để báo cải thiện cá nhân.
 4. QC5 và Gold là hồ sơ chung do nhóm/Coach cung cấp; chưa suy kết quả nghiệm thu từ số dòng audit.
