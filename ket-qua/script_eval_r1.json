@@ -1,0 +1,195 @@
+{
+  "snapshot_da_chay": [
+    "r1_L1_K1.csv",
+    "r1_L1_T.csv",
+    "r1_L2_K1.csv",
+    "r1_L2_T.csv",
+    "r1_L3_K1.csv",
+    "r1_L3_T.csv",
+    "r1_L4_K1.csv",
+    "r1_L4_T.csv",
+    "r1_L5_K1.csv",
+    "r1_L5_T.csv"
+  ],
+  "audit_so_duoc": 33,
+  "audit_ngoai_mau": {
+    "E3": 1
+  },
+  "co": 161,
+  "khop": 10,
+  "recall": 0.303,
+  "precision_toi_thieu": 0.062,
+  "theo_ma_loi": {
+    "E1": {
+      "audit": 1,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    },
+    "E2": {
+      "audit": 2,
+      "co": 22,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": 0.0
+    },
+    "E3": {
+      "audit": 5,
+      "co": 6,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": 0.0
+    },
+    "E6": {
+      "audit": 7,
+      "co": 4,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": 0.0
+    },
+    "E7": {
+      "audit": 4,
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
+    },
+    "E8": {
+      "audit": 14,
+      "co": 129,
+      "khop": 10,
+      "recall": 0.714,
+      "precision_toi_thieu": 0.078
+    }
+  },
+  "theo_luat": {
+    "R_DAY": {
+      "co": 22,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_OCCLUDED": {
+      "co": 129,
+      "khop": 10,
+      "precision_toi_thieu": 0.078
+    },
+    "R_PTS": {
+      "co": 4,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_SIZE": {
+      "co": 6,
+      "khop": 0,
+      "precision_toi_thieu": 0.0
+    },
+    "R_DUP": {
+      "co": 0,
+      "khop": 0,
+      "precision_toi_thieu": null
+    },
+    "R_CENTER": {
+      "co": 0,
+      "khop": 0,
+      "precision_toi_thieu": null
+    },
+    "R_YAW": {
+      "co": 0,
+      "khop": 0,
+      "precision_toi_thieu": null
+    }
+  },
+  "round": 1,
+  "profile": "conservative",
+  "checks_source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/checks.py",
+  "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+  "hash_convention": "SHA256 of the source bytes stored in Git; runtime CSV/code verified equal after CRLF/LF normalization",
+  "audit_sha256": "5c06ab173ec5bf2942e334e31a0c523e28487a708650163d1d8d9007a5556ca5",
+  "snapshot_directory": "ket-qua/snapshots",
+  "snapshot_info": {
+    "r1_L1_K1.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_K1.csv",
+      "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
+      "cuboid_trong_50m": 97
+    },
+    "r1_L1_T.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_T.csv",
+      "sha256": "d31e438e0a623acb8025728e304cee74bf29ab3f47ce102a754eb93dc1d17353",
+      "cuboid_trong_50m": 100
+    },
+    "r1_L2_K1.csv": {
+      "source": "654171d34e20cd57729bb0c988ea39816a45b20a:ket-qua/snapshots/r1_L2_K1.csv",
+      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_trong_50m": 44
+    },
+    "r1_L2_T.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L2_T.csv",
+      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_trong_50m": 44
+    },
+    "r1_L3_K1.csv": {
+      "source": "c9d04d688952d5bd9651e06dfa77ced9c6d604b1:ket-qua/snapshots/r1_L3_K1.csv",
+      "sha256": "445913ead11a6a652327ecf5e967a2903ec913837f9b257fdd027345aa936a80",
+      "cuboid_trong_50m": 61
+    },
+    "r1_L3_T.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L3_T.csv",
+      "sha256": "d7cf59d1b2a0c16491692801d64ae5952053b55733ce79766e9c99b217bbc690",
+      "cuboid_trong_50m": 62
+    },
+    "r1_L4_K1.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_K1.csv",
+      "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
+      "cuboid_trong_50m": 85
+    },
+    "r1_L4_T.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_T.csv",
+      "sha256": "b9d08bc15526cd2123e9eb7864520fc45d7339a36ea15d4331543284b0987aa1",
+      "cuboid_trong_50m": 86
+    },
+    "r1_L5_K1.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_K1.csv",
+      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_trong_50m": 75
+    },
+    "r1_L5_T.csv": {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_T.csv",
+      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_trong_50m": 75
+    }
+  },
+  "cuboid_snapshot_trong_50m": 729,
+  "trang_thai": "complete_snapshot_coverage",
+  "audit_cho_chot_nguon": [
+    {
+      "frame": "s01f35",
+      "box_id": "4713",
+      "ma_loi": "E3",
+      "nguoi_kiem": "Quang"
+    },
+    {
+      "frame": "s01f35",
+      "box_id": "4713",
+      "ma_loi": "E2",
+      "nguoi_kiem": "Quang"
+    },
+    {
+      "frame": "s01f35",
+      "box_id": "4716",
+      "ma_loi": "E7",
+      "nguoi_kiem": "Quang"
+    },
+    {
+      "frame": "s01f45",
+      "box_id": "4761",
+      "ma_loi": "E7",
+      "nguoi_kiem": "Quang"
+    }
+  ],
+  "ghi_chu": "Seven-rule main source, conservative profile. Precision is the minimum confirmed by supplied audit. Four audit source attributions remain pending; no Gold used.",
+  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
+  "audit_status": "trial_before_Hung_official_aggregation",
+  "official_group_audit_owner": "Hung",
+  "personal_audit_file": "audit_r1_Trai.csv"
+}

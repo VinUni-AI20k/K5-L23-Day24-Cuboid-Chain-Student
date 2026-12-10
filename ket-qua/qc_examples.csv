@@ -1,0 +1,11 @@
+case_id,rule,ma_loi,source,result,evidence
+r1_L1_K1.csv:s01f45#4737,R_OCCLUDED,E8,VF_audit,matches_supplied_audit,Flag matches the supplied audit on the pre-review snapshot; K2 records occluded=1. This is not a Gold assessment.
+r1_L1_K1.csv:s01f45#4744,R_OCCLUDED,E8,VF_audit,matches_supplied_audit,Flag matches the supplied audit on the pre-review snapshot; K2 records occluded=1. This is not a Gold assessment.
+r1_L1_K1.csv:s01f45#4761,R_OCCLUDED,E8,VF_audit,matches_supplied_audit,Flag matches the supplied audit on the pre-review snapshot; K2 records occluded=1. This is not a Gold assessment.
+SYN-DUP,R_DUP,E6,synthetic,true_positive,Two boxes with 3D IoU >0.30 label the same simulated object. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_duplicate_requires_3d_overlap
+SYN-CENTER,R_CENTER,E7,synthetic,true_positive,Dense simulated object centered 1.50 m from annotation center. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_center_detects_shift_with_dense_support
+SYN-YAW,R_YAW,E1,synthetic,true_positive,Dense elongated simulated object axis rotated 50 degrees from box yaw. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_yaw_detects_axis_rotation
+SYN-OCC,R_OCCLUDED,E8,synthetic,true_positive,Opaque simulated foreground object at 10 m blocks target at 20 m with occluded=0. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_occlusion_detects_foreground_and_keeps_marked_attribute
+SYN-SPARSE,R_PTS,E6,synthetic,false_positive,A real simulated object has only four returns; few points alone do not prove a ghost. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_known_false_flag_on_sparse_real_object
+SYN-OPENFRAME,R_OCCLUDED,E8,synthetic,false_positive,Rays pass through an open frame; box-wide support wrongly suggests opaque coverage. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_known_false_flag_on_open_foreground_structure
+SYN-REVERSE,R_YAW,E1,synthetic,known_false_negative,A 180 degree flip preserves the cloud axis; camera is needed to resolve the head. Reproduce: tests/test_qc_round1.py::Round1QCTest.test_axis_yaw_cannot_resolve_front_back
