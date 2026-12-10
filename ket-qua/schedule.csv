@@ -1,0 +1,6 @@
+lat,frames,T,K1,K2
+L1,s01f05 s01f15 s01f25 s01f35 s01f45 s01f55,Dung,Quang,Trai
+L2,s02f05 s02f15 s02f25 s02f35 s02f45 s02f55,Quang,Trai,Huong
+L3,s03f05 s03f15 s03f25 s03f35 s03f45 s03f55,Trai,Huong,Hung
+L4,s04f05 s04f15 s04f25 s04f35 s04f45 s04f55,Huong,Hung,Dung
+L5,s05f05 s05f15 s05f25 s05f35 s05f45 s05f55,Hung,Dung,Quang
