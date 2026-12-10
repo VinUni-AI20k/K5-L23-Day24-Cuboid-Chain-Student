@@ -1,27 +1,20 @@
 # Bàn giao phần Quang · Day 24
 
-## Hồ sơ đã làm
+## Đã hoàn thiện hồ sơ vòng 1
 
-| Việc | Kết quả |
-| --- | --- |
-| Gán L2 vòng 1 | `r1_L2_T.csv`: 46 hộp trên 6 frame, gán thủ công. |
-| Kiểm K1 L1 | Đã có `r1_L1_K1.csv`: 98 hộp, so với bản T 101 hộp. Đối chiếu được 18 hộp chỉnh hình học và 3 ID không còn trong K1. |
-| Kiểm K2 L5 | `r1_L5_K2.csv`: giữ nguyên 75 hộp của K1 theo yêu cầu người dùng; đã kiểm cấu trúc CSV và dữ liệu số, không có lượt kiểm bằng mắt do công cụ thực hiện. |
-| Audit riêng | `audit_log_r1_Quang.csv`: 21 ca thay đổi L1, có frame/ID và số trước/sau. Mã lỗi, mức và nguồn lỗi còn trống để người kiểm xác nhận; chưa tính 21 ca này thành 21 lỗi. |
-| Guideline | v0 theo Lab 14; Quang đã xác nhận chốt 3 đề xuất trong `cr_form.csv`; guideline_v1.md đã ghi changelog và người duyệt Quang. |
+- r1_L2_T.csv: 46 hộp/6 frame, bản tác giả.
+- r1_L2_K1.csv: đúng bản 46 hộp Trại xác nhận; đã loại việc dùng bảng bị gộp nhầm.
+- r1_L1_K1.csv: 98 hộp, bản sau Quang kiểm K1 bài Dũng.
+- r1_L5_K2.csv: 75 hộp, giữ nguyên K1 theo yêu cầu người dùng.
+- audit_log_r1_Quang.csv: 14 dòng đã có mã lỗi/mức/nguồn, lọc từ audit chính thức của Hùng; không chứa audit của người khác.
+- guideline_v0.md, cr_form.csv, guideline_v1.md và danh-gia-guideline-Quang.md: hồ sơ Guideline Owner.
+- member_report_Quang_v0.md: số vòng 1, điểm cần cải thiện, mục tiêu đề xuất và hành động vòng 2.
 
-## Bản K1 L2
+## Còn cần đầu vào thực tế
 
-File trên nhánh nhóm có hai bảng nối tiếp, lặp tiêu đề ở dòng 48: bảng đầu 46 hộp, bảng sau 55 hộp. Đã bỏ bảng đầu và tiêu đề lặp, giữ bảng sau 55 hộp. Nguyên bản task 52 còn tại `snapshots/doi-chieu/r1_L2_K1_task52.csv` và trong lịch sử Git.
+1. Hương gửi r1_L2_K2.csv và kết quả kiểm K2 L2. Chưa thấy file trên Git khi cập nhật lần này.
+2. Dũng chốt guideline dùng chung; hiện ghi chú Trại giữ v0 còn Quang đã chốt 3 thay đổi trong v1. Mục tiêu vòng 2 của Quang cần chốt trước khi đo.
+3. Quang thực hiện và xuất r2_L2_T.csv, r2_L5_K1.csv, r2_L1_K2.csv theo lịch; chưa có các lượt này để báo kết quả vòng 2.
+4. QC5 và Gold là hồ sơ chung do nhóm/Coach cung cấp; chưa suy kết quả nghiệm thu từ số dòng audit.
 
-Có 46 cặp cùng frame, class và hình học giữa bản task 52 và bản 55 hộp nhưng ID thay đổi. Bảng `snapshots/doi-chieu/L2_doi_chieu_ID.csv` nối các cặp duy nhất; 9 hộp bổ sung chưa được suy thành 9 lỗi E5. Hương cần dùng đúng bản đầu vào để xuất K2 L2.
-
-## Còn cần chốt
-
-1. Người kiểm xác nhận mã lỗi, mức và nguồn cho 21 ca L1 trong audit Quang.
-2. Hương xuất `r1_L2_K2.csv`. Bản r0 L2 trước khi gán chưa được lưu, không tạo hồi tố để giả làm bản gốc.
-3. Quang đã chốt 3 đề xuất; nhóm thống nhất mốc áp dụng guideline v1 và ghi riêng đơn đổi yêu cầu A/B nếu Coach công bố.
-4. Vòng 2: Quang là T L2, K1 L5, K2 L1. Bản T L5 vòng 2 mới có trên nhánh feat/hung-r2-L5-T, chưa ghi nhận Quang đã kiểm.
-5. Hồ sơ toàn nhóm còn thiếu kết quả vòng 2, QC5, số Gold và bản trình bày cuối. Chưa thể kết luận bài nhóm đã đủ điều kiện nộp.
-
-Không dùng bảng thay đổi CSV thay cho bằng chứng quan sát. Các phần còn trống không được tính là lỗi bằng 0 hoặc lượt kiểm đã hoàn thành.
+Audit riêng và guideline đã chuẩn bị xong trong phạm vi dữ liệu hiện có. Chưa thể gọi cả bài hai vòng đã hoàn thành khi thiếu snapshot thực tế ở trên. Bản r0 L2 trước khi gán chưa được xuất; không tạo lại một file giả làm bản lưu lúc đầu.

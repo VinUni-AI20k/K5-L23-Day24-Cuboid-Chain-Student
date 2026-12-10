@@ -50,6 +50,6 @@ Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và cha
 
 ## Phần audit riêng của Quang
 
-Audit tổng hợp chính thức đã có 14 dòng người kiểm Quang: 5 E3, 4 E7, 3 E6, 1 E2 và 1 E1. Đây là nguồn có mã lỗi/mức/nguồn đã điền do Hùng gộp. File `audit_log_r1_Quang.csv` hiện là 21 ca thay đổi T/K1 còn trống mã lỗi; hai bảng có mục đích khác nhau. Không lấy 21 thay đổi hình học thành 21 lỗi, không gộp lại vào audit chính để tránh đếm hai lần.
+Audit tổng hợp chính thức có 14 dòng người kiểm Quang: 5 E3, 4 E7, 3 E6, 1 E2 và 1 E1. Đã đồng bộ đúng 14 dòng này sang `audit_log_r1_Quang.csv`, giữ nguyên mã lỗi/mức/nguồn do Hùng gộp. Bản cũ 21 ca thay đổi T/K1 đã được giữ ở local và lịch sử Git; không tính 21 thay đổi đó thành 21 lỗi, không gộp lại vào audit chính để tránh đếm hai lần.
 
 **Kết luận:** v1 đã cụ thể hơn v0 ở che khuất, hộp ma và sửa đáy. Chưa đủ căn cứ nói guideline đã có hiệu quả trước khi xử lý 24 dòng chưa sửa và đo lại vòng 2. Việc cần làm ngay là chốt đầu vào, xử lý ca E5 nặng, rà các ca E8 còn lại và thống nhất cách ghi bằng chứng cho cả nhóm.
