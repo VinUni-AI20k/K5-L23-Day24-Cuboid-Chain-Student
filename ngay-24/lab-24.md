@@ -2,6 +2,16 @@
 
 Mở `docs/lab-day24.html` bằng trình duyệt từ thư mục đã clone. Chạy các lệnh dưới đây ở thư mục gốc repo. Thay mã nhóm, tài khoản, task ID và đường dẫn bằng giá trị thật. Đặt đường dẫn có dấu cách trong dấu nháy kép.
 
+Để nhập bí danh và frame rồi tạo lịch hai vòng trực quan, mở [trang chia phần việc](../docs/lab/phan-chia-cong-viec.html). Trang tạo `schedule.csv`, `schedule_r2.csv`, `frames.txt` và SHA256; vẫn cần đối chiếu đầu vào với Coach.
+
+Nếu đã giải nén Data-VF vào repo, có thể tạo 24 frame cho nhóm bốn người bằng script. Script chọn mỗi phần việc một đoạn sáu frame liền nhau trong sequence riêng, dùng seed cố định để tái tạo kết quả, rồi ghi `local/frames.txt`, `local/frame_manifest.csv`, hai lịch và `ket-qua/session.md`.
+
+```sh
+python scripts/data_vf_schedule.py Data-VF --members T1 T2 T3 T4 --seed 24
+```
+
+Thay `T1 T2 T3 T4` bằng bí danh thật. Script chỉ đọc Data-VF đã giải nén, không tải hoặc sao chép dữ liệu; mỗi máy cần có dữ liệu cục bộ để chạy các bước CVAT/pre-label. Chỉ số frame là zero-based: `s01f00` ánh xạ tới BIN đầu tiên theo tên trong `sequence_01/lidar/`. Nếu các tệp đầu ra đã tồn tại, thêm `--force` chỉ khi muốn ghi đè. Đối chiếu manifest với dữ liệu và xác nhận frame/task với Coach trước khi gán nhãn.
+
 ## T1–T3 · Chia lượt và xuất snapshot
 
 Coach cấp danh sách mã frame. Lưu vào `local/frames.txt`, theo thứ tự Coach giao, sáu frame mỗi phần việc. Ghi SHA256 in trên terminal vào `ket-qua/session.md`. Lệnh dưới dùng nhóm ba người. Thêm bí danh nếu nhóm có bốn hoặc năm người.
