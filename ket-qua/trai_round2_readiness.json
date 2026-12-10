@@ -1,0 +1,57 @@
+{
+  "member": "Trai",
+  "guideline_v1_status": "not_finalized_confirmed_by_user",
+  "round2_snapshots_for_Trai_roles": {
+    "r2_L3_T.csv": false,
+    "r2_L1_K1.csv": false,
+    "r2_L2_K2.csv": false
+  },
+  "baseline": {
+    "30": {
+      "E8_boxes": 5,
+      "author_boxes": 45,
+      "rate": 0.1111111111111111,
+      "target_proposal_rate": 0.05555555555555555,
+      "status": "target_proposed_pending_round2_scope"
+    },
+    "50": {
+      "E8_boxes": 6,
+      "author_boxes": 62,
+      "rate": 0.0967741935483871,
+      "target_proposal_rate": 0.04838709677419355,
+      "status": "target_proposed_pending_round2_scope"
+    }
+  },
+  "baseline_snapshot": "snapshots/r1_L3_T.csv",
+  "baseline_snapshot_sha256": "5dfe72957e28d9500d6c34d6b5a9f16666ce9697769265c8e5cec06da0aaea65",
+  "preparation_qc": {
+    "snapshot": "snapshots/r1_L3_K2.csv",
+    "snapshot_sha256": "49afff17073d18f188200bdd50715b0b46472bf76868be6a4b01ee5fe304eaed",
+    "profile": "conservative",
+    "max_distance_m": 50,
+    "cuboids_in_scope": 59,
+    "flags_by_rule": 9,
+    "unique_box_error_flags": 9,
+    "status": "unreviewed_preparation_not_round2_result",
+    "flags_sha256": "bbec75f4cf0dace01187b92a331731ba73851055438b2aa206c8f60b81542cf8",
+    "checks_git_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad"
+  },
+  "round2_metrics": {
+    "recall": null,
+    "precision": null,
+    "personal_improvement": null
+  },
+  "remaining_actions": [
+    "Finalize guideline v1 and scope with group/Coach",
+    "Perform and export real r2_L3_T, r2_L1_K1, r2_L2_K2",
+    "Record real audit errors and run QC gate before each handoff",
+    "Evaluate round 2 on complete T/K1 snapshots and compare the same personal metric"
+  ],
+  "known_input_issue": "Latest main L2 K1 contains concatenated CSV tables; trai retains the user-confirmed 46-box version.",
+  "additional_snapshot_sources": {
+    "snapshots/r1_L5_K2.csv": {
+      "source": "ec3ff928100512b713c0c11a22282d462cf05f2d:ket-qua/snapshots/r1_L5_K2.csv",
+      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d"
+    }
+  }
+}
