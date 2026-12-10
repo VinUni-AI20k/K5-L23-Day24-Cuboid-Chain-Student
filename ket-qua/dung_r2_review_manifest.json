@@ -1,0 +1,56 @@
+{
+  "head": "c4adf8ea41196f76bacae2db5e8303a835f4a805",
+  "sources": {
+    "ket-qua/snapshots/r1_L1_K2.csv": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a",
+    "local/flags_r2_L1_T.csv": "a6bfdc69616554097e2f77625c5d97ee8c1d27b509d1168b388a443a7ff8ff14",
+    "ket-qua/snapshots/r2_L5_K1.csv": "45f59fe080b62aae940fefb6d1d52cdc8ae70d17438431fc7ea960b0d4290ad2",
+    "local/flags_r2_L5_K2.csv": "8cde2580293bf5dc9c72cf0307aaf93961cbcaaa23e1571ad0cd9b39799009e3",
+    "ket-qua/snapshots/r2_L4_T.csv": "0b5e7c6d19b8614f7f22d214129c7a7e937b1ce8f265e2cf7c6992463bb76927",
+    "local/flags_r2_L4_K1.csv": "6bb2efa4f24bfd7026f34ab41fecd0de33d26db7a43ec52bdb72a255ec3db9b8",
+    "ket-qua/guideline_v1.md": "5b371b1e14fb83a03f778d91e7ef40052791560e4e376a6b1063e4930cdf28b0",
+    "ket-qua/schedule_r2.csv": "f72d648dd9b3568e0cd68397494b9c4924ad32ce9af877ac7b2037a96955fe19",
+    "ket-qua/checks.py": "ffab3510ef668b7e1bf5e863948d10fcd5c4cec192db30e5d6f50a12f984ce64",
+    "ket-qua/qc_handoff/r2_L4_T/r2_L4_T_resolutions.csv": "4576ea0b8ea4b9e2be8b26d0829260e954df37e5ba2161436ac99db96eb5324e",
+    "ket-qua/qc_handoff/r2_L4_T/r2_L4_T_gate.json": "3af9be8ecefeb53588b837c9d60e2d1bf25ba5b9989c5fab190d179055498480"
+  },
+  "qc_reruns": {
+    "L1_T": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "{\"cuboid\": 97, \"co\": 19}\n"
+    },
+    "L5_K2": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "{\"cuboid\": 68, \"co\": 2}\n"
+    },
+    "L4_K1": {
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "{\"cuboid\": 82, \"co\": 8}\n"
+    }
+  },
+  "limits": [
+    "Đối chiếu CSV và nguồn bàn giao; không thực hiện review camera/CVAT hoặc xác nhận lỗi thực tế."
+  ],
+  "aggregate_audit_sha256": "f566fe619a3e10ab180bdbad84f6cc3fb38714d77e59f368000d4c6cbbb9f6ae",
+  "l5_branch_snapshot_sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+  "handoff_hash_comparison": {
+    "guideline_sha256": {
+      "handoff": "bc8553a7a91f5f60b0716946321dfd113785e8a5aac300b980f69ba0ee109bdc",
+      "current": "5b371b1e14fb83a03f778d91e7ef40052791560e4e376a6b1063e4930cdf28b0",
+      "match": false
+    },
+    "schedule_sha256": {
+      "handoff": "31a71c613617f1a262edda47861340ac09883bc1d40cc736ae852e439032077a",
+      "current": "f72d648dd9b3568e0cd68397494b9c4924ad32ce9af877ac7b2037a96955fe19",
+      "match": false
+    },
+    "checks_sha256": {
+      "handoff": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+      "current": "ffab3510ef668b7e1bf5e863948d10fcd5c4cec192db30e5d6f50a12f984ce64",
+      "match": false
+    }
+  },
+  "new_snapshot_sha256": "0b5e7c6d19b8614f7f22d214129c7a7e937b1ce8f265e2cf7c6992463bb76927"
+}
