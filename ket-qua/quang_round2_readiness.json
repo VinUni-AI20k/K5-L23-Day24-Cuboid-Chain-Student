@@ -83,7 +83,9 @@
         "flagged_box": "s05f05 #3266",
         "E2_E3_status": "pending adjudication; geometry retained",
         "E8_candidate": "not confirmed",
-        "path": "quang_L5_r2_qc_review.csv"
+        "path": "quang_L5_r2_qc_review.csv",
+        "gate": "qc_handoff/r2_L5_K1/r2_L5_K1_gate.json",
+        "handoff_status": "ready_to_handoff_with_retained_flags; Dung K2 adjudication pending"
       }
     },
     "L1_K2": {
@@ -125,7 +127,22 @@
     "recall": null,
     "precision": null,
     "improvement": null,
-    "reason": "Files available; no corresponding round 2 visual-audit/improvement measurements supplied for Quang L5 K1 and L1 K2."
+    "reason": "Files available; no corresponding round 2 visual-audit/improvement measurements supplied for Quang L5 K1 and L1 K2.",
+    "achievement_fraction_for_rubric": 0,
+    "rubric_basis": "RUBRIC.md: missing comparable measurements count as 0 achievement; measured improvement stays null.",
+    "supplementary_automated_flags": {
+      "r1_L1_K1": {
+        "flags": 26,
+        "cuboids_within_50m": 97,
+        "flags_per_100_cuboids": 26.804123711340207
+      },
+      "r2_L5_K1": {
+        "flags": 2,
+        "cuboids_within_50m": 68,
+        "flags_per_100_cuboids": 2.941176470588235
+      },
+      "not_a_substitute_for_human_E8_metric": true
+    }
   },
   "all_personal_round2_roles_complete": false,
   "personal_snapshot_files_complete": true,
@@ -146,5 +163,6 @@
     "provided_by": "Quang",
     "original_export_time_verified": false,
     "current_annotations_not_used": true
-  }
+  },
+  "personal_report_complete": true
 }

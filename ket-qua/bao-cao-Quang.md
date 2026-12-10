@@ -1,27 +1,21 @@
-# Bàn giao phần Quang · Day 24
+# Bàn giao phần Quang
 
-## Đã hoàn thiện hồ sơ vòng 1
+## File gửi Dũng
 
-- r1_L2_T.csv: 46 hộp/6 frame, bản tác giả.
-- r1_L2_K1.csv: đúng bản 46 hộp Trại xác nhận; đã loại việc dùng bảng bị gộp nhầm.
-- r1_L2_K2.csv: bản Hương xuất có 55 hộp/6 frame, đã lấy từ nhánh huong.
-- r2_L2_T.csv: giữ nguyên 55 hộp theo bản K2 mới nhận, thay bản xuất phát 46 hộp trước đó.
-- r2_L2_K1.csv và r2_L2_K2.csv: cùng 55 hộp, giữ nguyên r2_L2_T.csv. Quang đã chuyển lại xác nhận Hương kiểm K1 và Trại kiểm K2, giữ nguyên kết quả; ghi nhận theo thông báo của Quang.
-- r1_L1_K1.csv: 98 hộp, bản sau Quang kiểm K1 bài Dũng.
-- r1_L5_K2.csv: 75 hộp, giữ nguyên K1 theo yêu cầu người dùng.
-- r2_L5_T.csv: bản Hùng xuất thực tế ở nhánh feat/hung-r2-L5-T, commit 547d4d6, 68 hộp/6 frame; khác bản nháp vòng 1 75 hộp.
-- r2_L5_K1.csv: giữ nguyên T mới 68 hộp. Đã chạy QC và đối chiếu 2 cờ E2/E3 trên #3266 bằng camera/LiDAR; chưa đủ căn cứ sửa hình học, bàn giao chờ Dũng/K2 phân xử. Chi tiết ở quang_L5_r2_review.md.
-- r2_L1_K1.csv: 98 hộp; Quang chuyển lại xác nhận Trại giữ nguyên kết quả.
-- r2_L1_K2.csv: bản Quang yêu cầu giữ nguyên K1, cùng 98 hộp, đã nằm trong snapshots/.
-- audit_log_r1_Quang.csv: 14 dòng đã có mã lỗi/mức/nguồn, lọc từ audit chính thức của Hùng; không chứa audit của người khác.
-- guideline_v0.md, cr_form.csv, guideline_v1.md và danh-gia-guideline-Quang.md: hồ sơ Guideline Owner.
-- member_report_Quang_v0.md: số vòng 1, điểm cần cải thiện, mục tiêu đề xuất và hành động vòng 2.
+- `member_report_Quang_v1.md`: báo cáo cá nhân đã chốt theo số liệu hiện có.
+- `guideline_v0.md`, `cr_form.csv`, `guideline_v1.md`: hồ sơ Guideline Owner, gồm 3 đề xuất và changelog. Nhóm đã thống nhất v1 theo xác nhận Quang.
+- `danh-gia-guideline-Quang.md`: phân tích audit chính thức 67 dòng và lý do sửa quy tắc.
+- `audit_log_r1_Quang.csv`: 14 dòng của Quang, khớp audit chung.
+- `snapshots/`: đủ file các vai cá nhân, gồm L2 vòng 1 T/K1/K2 46/46/55 hộp; vòng 2 T L2 55 hộp, K1 L5 68 hộp, K2 L1 98 hộp. Nguồn và xác nhận giữ nguyên lưu trong `quang_round2_readiness.json`.
+- `snapshots/r0_L2.csv`: file Quang cung cấp, thông tin nguồn ở `r0_L2_status.md`.
+- `qc_handoff/r2_L5_K1/`: cổng QC, hai cờ và lý do giữ từng cờ.
 
-## Còn cần đầu vào thực tế
+## Audit L2
 
-1. L2 vòng 1 đã có đủ giải thích audit: K1 Trại ghi không phát hiện lỗi trong biên bản bàn giao; K2 Hương có 9 E5 (3 nặng, 6 chính), ghi đã sửa trong audit chính thức 67 dòng.
-2. Nhóm đã thống nhất dùng guideline v1 theo xác nhận Quang chuyển lại; SHA256 đã lưu trong guideline_confirmation_Quang.md. Mục tiêu vòng 2 của Quang vẫn cần có mốc chốt trước khi đo.
-3. L2 vòng 2 có đủ ba CSV và xác nhận giữ nguyên kết quả do Quang chuyển lại. Đã có T L5 thật và bản K1 L5 giữ nguyên T; đã nhận xác nhận Trại qua Quang cho L1 K1 98 hộp và đưa bản K2 L1 giữ nguyên vào snapshots/. Chưa có số đo audit tương ứng để báo cải thiện cá nhân.
-4. QC5 và Gold là hồ sơ chung do nhóm/Coach cung cấp; chưa suy kết quả nghiệm thu từ số dòng audit.
+Bản tổng hợp đã có 9 E5 của L2 K2 do Hương ghi: 3 nặng, 6 chính, đều đã sửa. L2 K1 không có dòng lỗi vì Trại ghi nhận không phát hiện lỗi. Không cần thêm dòng trùng vào audit chung.
 
-Audit riêng và guideline đã chuẩn bị xong trong phạm vi dữ liệu hiện có. Đã có đủ file cho ba vai Quang vòng 2 theo các nguồn/xác nhận ghi trong báo cáo. Quang đã bổ sung r0_L2.csv rỗng, mô tả trạng thái task trống; chưa xác nhận được thời điểm export ban đầu, nguồn ghi tại r0_L2_status.md. Chưa chốt kết quả cải thiện, QC5 hoặc Gold khi chưa có số liệu tương ứng.
+## Việc nhóm tiếp nhận
+
+Dũng K2 phân xử hai cờ E2/E3 trên s05f05 #3266. Cổng K1 đã ở trạng thái ready_to_handoff vì hai cờ có lý do giữ; hình học chưa thay đổi. Chi tiết trong `quang_L5_r2_review.md`.
+
+Chưa có audit vòng 2 cùng chỉ số để đo cải thiện. Báo cáo giữ số đo chưa có ở null và tính tỷ lệ đạt mục tiêu bằng 0 theo RUBRIC.md. QC5, Gold và trình bày cuối theo hồ sơ chung của nhóm.

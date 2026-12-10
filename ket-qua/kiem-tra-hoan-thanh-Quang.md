@@ -5,13 +5,13 @@
 | Tác giả L2 vòng 1 và các bản T/K1/K2 | Đủ file: 46/46/55 hộp. K1 không phát hiện lỗi theo Trại; K2 có 9 E5, đã có audit chính thức. |
 | K1 L1 và K2 L5 vòng 1 | Đủ file 98/75 hộp. Audit Quang có 14 dòng khớp audit chính thức. |
 | L2 vòng 2 | Đủ T/K1/K2, 55 hộp mỗi bản; xác nhận giữ nguyên được Quang chuyển lại. |
-| K1 L5 vòng 2 | Có file 68 hộp. Hai cờ E2/E3 trên s05f05 #3266 còn chờ phân xử; ứng viên E8 chưa xác nhận. |
+| K1 L5 vòng 2 | Có file 68 hộp; cổng ready_to_handoff với 2 cờ E2/E3 giữ có lý do. Dũng K2 phân xử #3266; ứng viên E8 chưa xác nhận. |
 | K2 L1 vòng 2 | Có file giữ nguyên 98 hộp từ bản K1 được Quang chuyển lại xác nhận Trại. |
 | Guideline Owner | Đủ v0, 3 CR và v1 có changelog. Quang đã chuyển lại xác nhận cả nhóm thống nhất dùng v1. |
 | r0 L2 | Có CSV rỗng do Quang cung cấp, tương ứng mô tả task ban đầu trống; thời điểm export ban đầu chưa xác nhận. |
-| Báo cáo cải thiện | Có số và mục tiêu đề xuất vòng 1; chưa có số đo vòng 2 tương ứng để tính mức đạt. |
+| Báo cáo cải thiện | Đã chốt báo cáo: số đo vòng 2 tương ứng chưa có (null); tỷ lệ đạt mục tiêu bằng 0 theo RUBRIC.md. Có số cờ tự động bổ sung, không thay chỉ số người kiểm. |
 
-Đủ tên file cá nhân, nhưng chưa thể xác nhận hoàn tất mọi yêu cầu quy trình. Còn cần Dũng/K2 phân xử hộp L5 #3266 và bổ sung số đo cải thiện. Mục thống nhất guideline đã có xác nhận dùng v1. QC5, Gold và trình bày cuối là hồ sơ chung, chưa coi là đã xong chỉ từ các file cá nhân.
+Đã hoàn thiện hồ sơ và báo cáo cá nhân theo đầu vào hiện có. Cổng bàn giao L5 có đủ lý do cho hai cờ còn giữ. Dũng/K2 tiếp nhận phân xử #3266; số đo cải thiện chưa có được xử lý theo rubric. Mục thống nhất guideline đã có xác nhận dùng v1. QC5, Gold và trình bày cuối là hồ sơ chung, chưa coi là đã xong chỉ từ các file cá nhân.
 
 ## Kiểm tra audit L2
 
