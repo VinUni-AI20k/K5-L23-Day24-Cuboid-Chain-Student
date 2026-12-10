@@ -1,64 +1,269 @@
 {
   "round": 1,
   "profile": "conservative",
-  "checks_source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/checks.py",
+  "max_distance_m": 50,
+  "main_commit": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e",
+  "checks_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/checks.py",
   "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
-  "hash_convention": "SHA256 of the source bytes stored in Git; runtime CSV/code verified equal after CRLF/LF normalization",
-  "audit_sha256": "5c06ab173ec5bf2942e334e31a0c523e28487a708650163d1d8d9007a5556ca5",
+  "evaluation_script_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:scripts/script_eval.py",
+  "evaluation_script_sha256": "2246d521596ba9727a623d2d0101856d8046b69ddec8363b6f2c46468074005c",
+  "schedule_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/schedule.csv",
+  "schedule_sha256": "d4128bcfb47a81aaa2610ee9b5575d5bf1d97350adfd3c46f6ce64783892790c",
+  "hash_convention": "SHA256 of exact Git blob bytes; working checkout compared after CRLF/LF normalization. LiDAR hashes use raw bytes.",
+  "audit_path": "audit_log_r1.csv",
+  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
+  "audit_rows": 58,
+  "audit_status": "official_group_aggregation_merged",
+  "official_group_audit_owner": "Hung",
+  "audit_commit": "166c74c0dfda0e5246805dd446d40c1e935abf4c",
+  "audit_merge_pr": 14,
+  "personal_audit_file": "audit_r1_Trai.csv",
   "snapshots": {
-    "r1_L1_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_K1.csv",
-      "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
-      "cuboid_trong_50m": 97
-    },
     "r1_L1_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_T.csv",
       "sha256": "d31e438e0a623acb8025728e304cee74bf29ab3f47ce102a754eb93dc1d17353",
+      "cuboid_total": 101,
       "cuboid_trong_50m": 100
     },
-    "r1_L2_K1.csv": {
-      "source": "654171d34e20cd57729bb0c988ea39816a45b20a:ket-qua/snapshots/r1_L2_K1.csv",
-      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
-      "cuboid_trong_50m": 44
+    "r1_L1_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_K1.csv",
+      "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
+      "cuboid_total": 98,
+      "cuboid_trong_50m": 97
     },
     "r1_L2_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L2_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L2_T.csv",
       "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_total": 46,
       "cuboid_trong_50m": 44
     },
-    "r1_L3_K1.csv": {
-      "source": "c9d04d688952d5bd9651e06dfa77ced9c6d604b1:ket-qua/snapshots/r1_L3_K1.csv",
-      "sha256": "445913ead11a6a652327ecf5e967a2903ec913837f9b257fdd027345aa936a80",
-      "cuboid_trong_50m": 61
+    "r1_L2_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/doi-chieu/r1_L2_K1_task52.csv",
+      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_total": 46,
+      "cuboid_trong_50m": 44
     },
     "r1_L3_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L3_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_T.csv",
       "sha256": "d7cf59d1b2a0c16491692801d64ae5952053b55733ce79766e9c99b217bbc690",
+      "cuboid_total": 64,
       "cuboid_trong_50m": 62
     },
-    "r1_L4_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_K1.csv",
-      "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
-      "cuboid_trong_50m": 85
+    "r1_L3_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_K1.csv",
+      "sha256": "730c3a838e1236e301253fc652fb741217f7b190aeba6246003f819414fa5136",
+      "cuboid_total": 63,
+      "cuboid_trong_50m": 61
     },
     "r1_L4_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_T.csv",
       "sha256": "b9d08bc15526cd2123e9eb7864520fc45d7339a36ea15d4331543284b0987aa1",
+      "cuboid_total": 86,
       "cuboid_trong_50m": 86
     },
-    "r1_L5_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_K1.csv",
-      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
-      "cuboid_trong_50m": 75
+    "r1_L4_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_K1.csv",
+      "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
+      "cuboid_total": 85,
+      "cuboid_trong_50m": 85
     },
     "r1_L5_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_T.csv",
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_total": 75,
+      "cuboid_trong_50m": 75
+    },
+    "r1_L5_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_K1.csv",
+      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_total": 75,
       "cuboid_trong_50m": 75
     }
   },
-  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
-  "audit_status": "trial_before_Hung_official_aggregation",
-  "official_group_audit_owner": "Hung",
-  "personal_audit_file": "audit_r1_Trai.csv"
+  "snapshot_directory": "local/qc_inputs/r1_official_a7740c4",
+  "input_selection_note": "Use archived task52 L2 K1 (46 boxes), the input Trại reviewed; main root L2 K1 combines two ID versions (101 boxes). No source labels or audit rows are edited.",
+  "main_L2_K1_rows_not_used": 101,
+  "main_L2_K1_repeated_geometry_rows": 46,
+  "audit_excluded_from_box_recall": [
+    {
+      "snapshot": "r1_L3_K1.csv",
+      "frame": "s03f45",
+      "box_id": "5067",
+      "ma_loi": "E3",
+      "reason": "outside_50m"
+    },
+    {
+      "snapshot": "r1_L4_K1.csv",
+      "frame": "s04f25",
+      "box_id": "missing_Cyclist_01",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_cuboid"
+    }
+  ],
+  "points": {
+    "s01f05": {
+      "path": "sequence_01/lidar/1616442586799.bin",
+      "sha256": "595c9c1ca99592380c20863ac879d4fb50547482f93862c82faa0c921ce27a58",
+      "bytes": 1044224
+    },
+    "s01f15": {
+      "path": "sequence_01/lidar/1616442596800.bin",
+      "sha256": "14c5a1903d7aba79291c6414fb58220ebdd22fe841a60d665825551f7f1a3b9f",
+      "bytes": 1052944
+    },
+    "s01f25": {
+      "path": "sequence_01/lidar/1616442606800.bin",
+      "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98",
+      "bytes": 1048176
+    },
+    "s01f35": {
+      "path": "sequence_01/lidar/1616442616800.bin",
+      "sha256": "06bc362b07aab74062bcbc67d632d1d5fe2ff1d5be6159336a9f1c38328fd875",
+      "bytes": 1069744
+    },
+    "s01f45": {
+      "path": "sequence_01/lidar/1616442626800.bin",
+      "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627",
+      "bytes": 1059296
+    },
+    "s01f55": {
+      "path": "sequence_01/lidar/1616442636800.bin",
+      "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be",
+      "bytes": 1057312
+    },
+    "s02f05": {
+      "path": "sequence_02/lidar/1616618398500.bin",
+      "sha256": "0a7dfdf6c055fd501bcb9fd8a8c8df2bfc79bd1521c4cb91dba3cb91d3e126d0",
+      "bytes": 1055072
+    },
+    "s02f15": {
+      "path": "sequence_02/lidar/1616618408499.bin",
+      "sha256": "c1d8be8c63817c670ef5a7e3fcb7c1583df6ae89d999ad94797f74fa39c51098",
+      "bytes": 1069280
+    },
+    "s02f25": {
+      "path": "sequence_02/lidar/1616618418500.bin",
+      "sha256": "fae67bb71f259d48b0aef5434cacdcc2dbf8009c9449a2aff4e479d67eaf4ffe",
+      "bytes": 1093600
+    },
+    "s02f35": {
+      "path": "sequence_02/lidar/1616618429001.bin",
+      "sha256": "d9fdef0b9bc3c7d0ea458d3d302ca46c4794af5425c192480312b5453f2c23bf",
+      "bytes": 1108352
+    },
+    "s02f45": {
+      "path": "sequence_02/lidar/1616618438999.bin",
+      "sha256": "ea9e203a1559492e6e82c73e00fa9f9f36bddff05a7e212e587833cd3af50a8e",
+      "bytes": 1106800
+    },
+    "s02f55": {
+      "path": "sequence_02/lidar/1616618450000.bin",
+      "sha256": "f72791d78a9f5cafab909fa1c6f7fa3d510b1b067e8999e46e8ad98b967ec2e4",
+      "bytes": 1117840
+    },
+    "s03f05": {
+      "path": "sequence_03/lidar/1616618327499.bin",
+      "sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136",
+      "bytes": 1054880
+    },
+    "s03f15": {
+      "path": "sequence_03/lidar/1616618337500.bin",
+      "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f",
+      "bytes": 1055216
+    },
+    "s03f25": {
+      "path": "sequence_03/lidar/1616618348500.bin",
+      "sha256": "9d9be38195442f5d419273a2e2ec7bfdc1808f7f1493f52e17c4f33a7d214e2c",
+      "bytes": 1058784
+    },
+    "s03f35": {
+      "path": "sequence_03/lidar/1616618358500.bin",
+      "sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841",
+      "bytes": 1057280
+    },
+    "s03f45": {
+      "path": "sequence_03/lidar/1616618368500.bin",
+      "sha256": "5f44e53e02682f526256f9e3ed51babd3ad2ac3fb3f12e949ff888f2b8576eae",
+      "bytes": 1068512
+    },
+    "s03f55": {
+      "path": "sequence_03/lidar/1616618378499.bin",
+      "sha256": "08a3dceda29a7297d47f7b2bc37451631bcfaa5efe863e66fc1ae0bad48e35d1",
+      "bytes": 1060768
+    },
+    "s04f05": {
+      "path": "sequence_04/lidar/1616617916000.bin",
+      "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3",
+      "bytes": 959952
+    },
+    "s04f15": {
+      "path": "sequence_04/lidar/1616617927000.bin",
+      "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8",
+      "bytes": 973264
+    },
+    "s04f25": {
+      "path": "sequence_04/lidar/1616617937001.bin",
+      "sha256": "887d8f102e71823633b5d03cdf2fa387551e57ce9a6d088f4a16ba656e889570",
+      "bytes": 936080
+    },
+    "s04f35": {
+      "path": "sequence_04/lidar/1616617947000.bin",
+      "sha256": "5beae3b9351c7f52c527adf5204b0efbc8d1d2b27267e4c47b6e72f57270ac53",
+      "bytes": 976032
+    },
+    "s04f45": {
+      "path": "sequence_04/lidar/1616617957001.bin",
+      "sha256": "ba139cee5a9e0e7303404c5b716228c71c0d8ad71d14b49371cd7e6a2d449f59",
+      "bytes": 983088
+    },
+    "s04f55": {
+      "path": "sequence_04/lidar/1616617967000.bin",
+      "sha256": "6e802f83a6c14c50697a2f1b745d43210e28e950a2139b7bc46cefbc99961c4e",
+      "bytes": 989808
+    },
+    "s05f05": {
+      "path": "sequence_05/lidar/1616451347301.bin",
+      "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd",
+      "bytes": 1002080
+    },
+    "s05f15": {
+      "path": "sequence_05/lidar/1616451357301.bin",
+      "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7",
+      "bytes": 1071648
+    },
+    "s05f25": {
+      "path": "sequence_05/lidar/1616451379800.bin",
+      "sha256": "c2c2132c90cfbcf44ff6c627ad3c43883e9949f37262c8d9908ea460057f055f",
+      "bytes": 1038800
+    },
+    "s05f35": {
+      "path": "sequence_05/lidar/1616451390800.bin",
+      "sha256": "838767d1b8d9ba3bef00f5a75e83be611d0a2f77b177147a8b50ca824cc3200f",
+      "bytes": 1092800
+    },
+    "s05f45": {
+      "path": "sequence_05/lidar/1616451401299.bin",
+      "sha256": "d80cd482b5f3f73a3e1d2587f81776c29c118a3d67fc19a258a13499272962ad",
+      "bytes": 1011328
+    },
+    "s05f55": {
+      "path": "sequence_05/lidar/1616451411299.bin",
+      "sha256": "7f18db4ff62478cc74b155ea3cf80775de0a57b98607e1e271a6984f91d834eb",
+      "bytes": 1016224
+    }
+  },
+  "rules": [
+    "R_PTS",
+    "R_DUP",
+    "R_DAY",
+    "R_SIZE",
+    "R_CENTER",
+    "R_YAW",
+    "R_OCCLUDED"
+  ],
+  "cuboid_snapshot_trong_50m": 729,
+  "flags_sha256": "7217fc2e88836a9d960cc83f178c5076342e88e150203cf74953a4c9e56b159d",
+  "raw_evaluation_sha256": "9c197eef9952013761889a6f06702675d6157b69fff7d0fdbf6ed8265eefc404",
+  "raw_evaluation_path": "local/script_eval_r1_official.json"
 }

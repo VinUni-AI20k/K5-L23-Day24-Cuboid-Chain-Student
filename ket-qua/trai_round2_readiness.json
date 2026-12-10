@@ -46,7 +46,7 @@
     "Record real audit errors and run QC gate before each handoff",
     "Evaluate round 2 on complete T/K1 snapshots and compare the same personal metric"
   ],
-  "known_input_issue": "Latest main L2 K1 contains concatenated CSV tables; trai retains the user-confirmed 46-box version.",
+  "known_input_issue": "Main root L2 K1 combines two ID versions (101 boxes). Official R1 evaluation uses archived snapshots/doi-chieu/r1_L2_K1_task52.csv (46 boxes) in local measurement inputs, as documented in qc_input_manifest.json.",
   "additional_snapshot_sources": {
     "snapshots/r1_L5_K2.csv": {
       "source": "ec3ff928100512b713c0c11a22282d462cf05f2d:ket-qua/snapshots/r1_L5_K2.csv",

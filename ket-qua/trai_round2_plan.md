@@ -27,7 +27,7 @@ Phần mục tiêu cá nhân đã chuẩn bị trong `member_report_Trai_v0.md`.
 Ví dụ sau khi đã kiểm/sửa và xuất snapshot thật r2_L3_T (đổi đường dẫn dữ liệu nếu cần):
 
 ```powershell
-py -3.13 -X utf8 ket-qua/qc_handoff.py ket-qua/snapshots/r2_L3_T.csv --round 2 --part L3 --stage T --member Trai --guideline ket-qua/guideline_v0.md --data-vf "D:VinUni-AI in ActionLab14Data-VF" --max-distance 50 --out-dir local/qc_handoff
+py -3.13 -X utf8 ket-qua/qc_handoff.py ket-qua/snapshots/r2_L3_T.csv --round 2 --part L3 --stage T --member Trai --guideline ket-qua/guideline_v0.md --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --max-distance 50 --out-dir local/qc_handoff
 ```
 
 Giữ --max-distance 50 theo guideline đang áp dụng. Bản 7 luật hiện có tiếp tục dùng để hỗ trợ rà soát; tham số phạm vi không tự thay ngưỡng hình học trong checks.py.
@@ -54,7 +54,7 @@ Mã thoát: 0 = cờ hiện tại đã được giải trình, 3 = còn cờ ch�
 ```powershell
 $env:PYTHONUTF8 = "1"
 $env:QC_PROFILE = "conservative"
-py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf "D:VinUni-AI in ActionLab14Data-VF" --round 2 --flags-out ket-qua/flags_eval_r2.csv --out ket-qua/script_eval_r2.json
+py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --round 2 --flags-out ket-qua/flags_eval_r2.csv --out ket-qua/script_eval_r2.json
 ```
 
 Ghi tử số/mẫu số precision/recall, cờ đúng/nhầm đã xác minh và chỉ số E8 của Trại trước/sau cùng phạm vi. Nếu thiếu snapshot/audit thật, giữ trạng thái chưa chạy; không chép số vòng 1 sang vòng 2. Phụ trách guideline của nhóm ghi nhận rõ trong hồ sơ v1 rằng quy tắc kế thừa nguyên v0, không ghi các đề xuất chưa áp dụng thành thay đổi đã thực hiện.
@@ -65,3 +65,7 @@ Ghi tử số/mẫu số precision/recall, cờ đúng/nhầm đã xác minh và
 - Gửi số luật, chỉ số script và ví dụ để Hùng ghép 5 slide.
 - Tham gia kiểm hộp/quét frame theo phân công QC5 của Hương; kết quả phải ghi từ lượt kiểm thật.
 - Làm Exit ticket và nộp link fork nhóm lên LMS theo Coach.
+
+## Hướng dẫn thống nhất cả nhóm
+
+Xem `qc_round2_handoff.md` cho lệnh chạy đủ tham số, lịch năm người, cách ghi co_bi_script_co và trạng thái bàn giao Script Engineer. Giữ profile conservative cho các lượt đo so sánh.

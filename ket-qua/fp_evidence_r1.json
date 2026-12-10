@@ -1,0 +1,3876 @@
+{
+  "scope": "Review all 138 unmatched flags grouped into 83 identical frame/geometry/error cases; no Gold labels used.",
+  "data_root_placeholder": "DATA_VF",
+  "all_images_stay_local": true,
+  "reviewed_by": "Codex",
+  "group_signoff": "pending",
+  "records": [
+    {
+      "evidence_id": "FP-L1-4673",
+      "review_index": 1,
+      "conclusion": "co_nham",
+      "observation": "E3 cắm cờ do cụm điểm tràn sang mái/cột/panel nhà chờ xe buýt quanh người. Hai camera thấy người đứng, hộp bao thân người; không có cơ sở nới người theo toàn bộ cụm điểm nền. Đã xem ảnh sạch và chiếu từng điểm cụm.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f15",
+          "box_id": "4673",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f15",
+          "box_id": "4673",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442596800.bin",
+        "sha256": "14c5a1903d7aba79291c6414fb58220ebdd22fe841a60d665825551f7f1a3b9f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam09/1616442596800.jpg",
+          "sha256": "d6caa100a9b41f6d437ee5ec40a57e97c9649835201a575ec77b5e5ba5c1293d",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_01/cameras/cam08/1616442596800.jpg",
+          "sha256": "8ee7747337a2d9b4ea6d5b0da5c6318de5c4ab0fa7a7c7d04995e2d743af0a28",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 77,
+      "local_card": "local/fp_review_current/s01f15_4673_E3.png",
+      "local_card_sha256": "a34eaa04f897890986ed2e92952d73b9972ea8bd489c844943f71634283cc2c1",
+      "size_diagnostics": {
+        "snapshot": "r1_L1_K1.csv",
+        "frame": "s01f15",
+        "box_id": "4673",
+        "annotation_lwh": [
+          0.784,
+          0.7651,
+          1.6604
+        ],
+        "cluster_points": 128,
+        "cluster_points_outside_horizontal_box": 48,
+        "cluster_span_2_98": [
+          1.5018656630943223,
+          1.0713103589566035
+        ],
+        "cluster_z_2_98": [
+          -1.1120244574546814,
+          0.6555089592933654
+        ],
+        "camera": "sequence_01/cameras/cam09/1616442596800.jpg",
+        "camera_sha256": "d6caa100a9b41f6d437ee5ec40a57e97c9649835201a575ec77b5e5ba5c1293d",
+        "calibration_sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c",
+        "local_detail": "local/fp_review_current/s01f15_4673_E3_cluster_detail.png"
+      }
+    },
+    {
+      "evidence_id": "FP-L3-5056",
+      "review_index": 2,
+      "conclusion": "co_nham",
+      "observation": "E3 cắm cờ do cụm điểm lẫn mép bồn/khối nền cạnh người mang túi. Camera cam08 thấy thân người/túi trong hộp; phần cụm nới rộng sang nền không phải chiều rộng người. Đã xem ảnh sạch và chiếu từng điểm cụm.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f35",
+          "box_id": "5056",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f35",
+          "box_id": "5363",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618358500.bin",
+        "sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618358500.jpg",
+          "sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618358500.jpg",
+          "sha256": "a7681f4c5dd2a459c84d32d7ab336d96b1ef3ab43b5b4dfed590afdf389f4fd6",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 134,
+      "local_card": "local/fp_review_current/s03f35_5056_E3.png",
+      "local_card_sha256": "6c0eed72a925c40d9ff1d77d0af1fc85b033e0b56fa76adc257c7d02c3109fb4",
+      "size_diagnostics": {
+        "snapshot": "r1_L3_K1.csv",
+        "frame": "s03f35",
+        "box_id": "5056",
+        "annotation_lwh": [
+          0.8102423112766964,
+          0.844594586539737,
+          1.4323765144454932
+        ],
+        "cluster_points": 185,
+        "cluster_points_outside_horizontal_box": 54,
+        "cluster_span_2_98": [
+          0.9827863790293518,
+          1.3623113072917181
+        ],
+        "cluster_z_2_98": [
+          -1.10820734500885,
+          -0.25331862926483156
+        ],
+        "camera": "sequence_03/cameras/cam08/1616618358500.jpg",
+        "camera_sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+        "calibration_sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c",
+        "local_detail": "local/fp_review_current/s03f35_5056_E3_cluster_detail.png"
+      }
+    },
+    {
+      "evidence_id": "REVIEW-003",
+      "review_index": 3,
+      "conclusion": "chua_du_co_so",
+      "observation": "Đáy hộp và mặt phẳng ước lượng chênh gần ngưỡng 0,30 m; đường qua dải phân cách khác cao độ và bánh bị lan can che. Chưa chốt cờ nhầm hoặc E2 thật chỉ từ một mặt phẳng.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f05",
+          "box_id": "3460",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4823",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam06/1616617916000.jpg",
+          "sha256": "8a1de22ce9fd67c687c3bcd765c951a1198a5763d86b92cab52b613403b17b5c",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_04/cameras/cam01/1616617916000.jpg",
+          "sha256": "877da3b11ee4353f943dbb74c512a722a2b0ec12bcf152d4c7d3a3bcc93779fc",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 325,
+      "local_card": "local/fp_review_current/s04f05_3460_E2.png",
+      "local_card_sha256": "75694f2e693613b3b6321610648014e7089bced2fd7774d20226e837debb03b2"
+    },
+    {
+      "evidence_id": "REVIEW-004",
+      "review_index": 4,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp ở sau xe gần, không có điểm trong hộp; camera chồng hình xe gần lên vị trí hộp. Chưa đủ cơ sở xác định đáy của vật thật tại đúng độ sâu hộp.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f15",
+          "box_id": "3488",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4871",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam08/1616617927000.jpg",
+          "sha256": "de4835b6cd02ff6be94ca9e1b68364b915c6de2b184a708b554197f8d08ef472",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 0,
+      "local_card": "local/fp_review_current/s04f15_3488_E2.png",
+      "local_card_sha256": "123488aab242418f3c6d24c88cd742ef0dd5b5a0055c1114ad4d8db98b3b6a41"
+    },
+    {
+      "evidence_id": "REVIEW-005",
+      "review_index": 5,
+      "conclusion": "chua_du_co_so",
+      "observation": "Không có điểm trong hộp nhưng hình chiếu camera trùng xe gần phía trước. Chỉ có ảnh xe trong vùng chiếu chưa chứng minh vật ở đúng độ sâu hộp tồn tại; chưa chốt FP E6.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f15",
+          "box_id": "3488",
+          "ma_loi": "E6",
+          "luat": "R_PTS"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4871",
+          "ma_loi": "E6",
+          "luat": "R_PTS"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam08/1616617927000.jpg",
+          "sha256": "de4835b6cd02ff6be94ca9e1b68364b915c6de2b184a708b554197f8d08ef472",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 0,
+      "local_card": "local/fp_review_current/s04f15_3488_E6.png",
+      "local_card_sha256": "4fdee6c361774ca124e2ade7b4730936da1899cc3c1961eb36574425d6546712"
+    },
+    {
+      "evidence_id": "REVIEW-006",
+      "review_index": 6,
+      "conclusion": "chua_du_co_so",
+      "observation": "Audit nhóm ghi E6 ở K1 cùng hình học. Đây là hộp trên vùng nền/lan can, không dùng lỗi đáy E2 để kết luận một xe thật. Giữ cần xác minh quan hệ giữa E2 và hộp ma.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f15",
+          "box_id": "3489",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4873",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam05/1616617927000.jpg",
+          "sha256": "00e511311ba19427ccf8475b7f38c1196cc6bae9b8cdb51eb55fa37f92fda068",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 1,
+      "local_card": "local/fp_review_current/s04f15_3489_E2.png",
+      "local_card_sha256": "6bbc2c8dab58bbc74fc6fb49939f91ec48bb315e59202ab8748c18f67ed0d95e"
+    },
+    {
+      "evidence_id": "REVIEW-007",
+      "review_index": 7,
+      "conclusion": "co_co_so_giu",
+      "observation": "Đáy cao hơn đường cục bộ khoảng 0,325 m, 6494 điểm trong hộp; camera thấy xe thật và phần bánh/đáy bị cắt. Hình học trùng ca K1 #3465 E2 đã có audit Dũng.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4828",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam07/1616617916000.jpg",
+          "sha256": "fc9ef7241946114b7445ac6419f131598078e554ae852dbda068aed8f93f2814",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        },
+        {
+          "path": "sequence_04/cameras/cam08/1616617916000.jpg",
+          "sha256": "f0d6d0b38f36733e7ee812b12a8394ae7a452750b6b6e473d6352e23a1473f52",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 6494,
+      "local_card": "local/fp_review_current/s04f05_4828_E2.png",
+      "local_card_sha256": "ab2459f0a2cb83fabf84d6e21187cb5d3a070069aee8a5162fb7e2550c1aa532"
+    },
+    {
+      "evidence_id": "REVIEW-008",
+      "review_index": 8,
+      "conclusion": "co_co_so_giu",
+      "observation": "Chỉ một điểm trong thể tích; hai camera cho thấy mặt đường/lan can/nền cây tại vị trí, không thấy Car đúng độ sâu. Hình học trùng K1 #3489 E6 đã có audit Dũng.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4873",
+          "ma_loi": "E6",
+          "luat": "R_PTS"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam05/1616617927000.jpg",
+          "sha256": "00e511311ba19427ccf8475b7f38c1196cc6bae9b8cdb51eb55fa37f92fda068",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 1,
+      "local_card": "local/fp_review_current/s04f15_4873_E6.png",
+      "local_card_sha256": "d5021d16133a0fae8a21bdffb69a2b5e46b1c7fdc5a338f4ab1278ab4f1899d2"
+    },
+    {
+      "evidence_id": "REVIEW-009",
+      "review_index": 9,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe SUV thật; đáy cao hơn mặt đường khoảng 0,400 m, camera thấy đáy hộp cắt trên vùng bánh. Hình học trùng K1 #3537 E2 đã có audit Dũng.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f55",
+          "box_id": "4939",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617967000.bin",
+        "sha256": "6e802f83a6c14c50697a2f1b745d43210e28e950a2139b7bc46cefbc99961c4e"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617967000.jpg",
+          "sha256": "761b107be5c4d2e272fcf3224f697b15f371081f34e717ffc540bbe911548433",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam07/1616617967000.jpg",
+          "sha256": "9c15a5ebf730c6703e98b80398aed8b1170b32f4f3989163bd41a814a0cd6051",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 1068,
+      "local_card": "local/fp_review_current/s04f55_4939_E2.png",
+      "local_card_sha256": "4c474018a918fa9a5986e35685c5a1e780aac8df752ca33ffef743ddb641d435"
+    },
+    {
+      "evidence_id": "REVIEW-010",
+      "review_index": 10,
+      "conclusion": "chua_du_co_so",
+      "observation": "Mặt phẳng của luật ở z khoảng -0,797 m nằm trong lớp cây, khác dải đường thấp. Camera chiếu vào bồn cây, không có Car rõ ở vị trí này. Chưa dùng trường hợp hộp nền này làm FP E2 đã chốt.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3266",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3266",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam06/1616451347301.jpg",
+          "sha256": "306df7d8981ff47b03f29e8ca6dd11fe604e589d91d334691d6ea8d614684bc3",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451347301.jpg",
+          "sha256": "83770458d315c4c18204f5e682d91d1a3d9bd44ba87470647a007b394e42e75c",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 712,
+      "local_card": "local/fp_review_current/s05f05_3266_E2.png",
+      "local_card_sha256": "113e3db325d5215e02a9373c377a9153200f6193531de08ecc81a9f2b6379752"
+    },
+    {
+      "evidence_id": "REVIEW-011",
+      "review_index": 11,
+      "conclusion": "chua_du_co_so",
+      "observation": "Camera chiếu hộp Car lên cây; kích thước của một xe thật không xác định tại vị trí này. Chưa dùng trường hợp này làm FP E3 đã chốt.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3266",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3266",
+          "ma_loi": "E3",
+          "luat": "R_SIZE"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam06/1616451347301.jpg",
+          "sha256": "306df7d8981ff47b03f29e8ca6dd11fe604e589d91d334691d6ea8d614684bc3",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451347301.jpg",
+          "sha256": "83770458d315c4c18204f5e682d91d1a3d9bd44ba87470647a007b394e42e75c",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 712,
+      "local_card": "local/fp_review_current/s05f05_3266_E3.png",
+      "local_card_sha256": "604630ead76abb15e00af08a33b73a6cfc5984734cc07b33384dc03e0fac4ac3"
+    },
+    {
+      "evidence_id": "REVIEW-012",
+      "review_index": 12,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp rất gần và bao quanh gốc cảm biến; không có camera phù hợp nhìn trọn vật. Chưa đủ bằng chứng để chốt FP E2.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3280",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3280",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 558,
+      "local_card": "local/fp_review_current/s05f05_3280_E2.png",
+      "local_card_sha256": "7ec05ee932e53620199ceca3c93b5cb7c89a175ef9a707a492511f52bf7993cf"
+    },
+    {
+      "evidence_id": "REVIEW-013",
+      "review_index": 13,
+      "conclusion": "chua_du_co_so",
+      "observation": "Đáy xe bị hàng cây che, không thấy chỗ bánh tiếp đất. Mặt phẳng thấp trong ảnh LiDAR chưa đủ tách đường/bồn cây ở đúng vị trí xe.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f15",
+          "box_id": "3298",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f15",
+          "box_id": "3298",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451357301.bin",
+        "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam09/1616451357301.jpg",
+          "sha256": "aa09c5f83ed4eca4c7459b67fc4bae88cac1285f5cb9c70c3dc17551eb66883b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451357301.jpg",
+          "sha256": "a6b297f658eef18646b0851bf58a343396e03beb48e70fc5d14b8d4bc669259a",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 112,
+      "local_card": "local/fp_review_current/s05f15_3298_E2.png",
+      "local_card_sha256": "513df46cccc6773ce100b444dd431335ad8286eecd2e079ec819b8bfb5a62e7b"
+    },
+    {
+      "evidence_id": "REVIEW-014",
+      "review_index": 14,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp quanh gốc cảm biến, không có góc camera phù hợp; chưa chốt nhầm/đúng E2.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f25",
+          "box_id": "3335",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f25",
+          "box_id": "3335",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451379800.bin",
+        "sha256": "c2c2132c90cfbcf44ff6c627ad3c43883e9949f37262c8d9908ea460057f055f"
+      },
+      "cameras": [],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 607,
+      "local_card": "local/fp_review_current/s05f25_3335_E2.png",
+      "local_card_sha256": "8ebe7908fa5fc5ad25fa2836eebb1976aeacbbae1c4bd13c8d4cafdd870dab07"
+    },
+    {
+      "evidence_id": "REVIEW-015",
+      "review_index": 15,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp quanh gốc cảm biến, không có góc camera phù hợp; chưa chốt nhầm/đúng E2.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f35",
+          "box_id": "3361",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f35",
+          "box_id": "3361",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451390800.bin",
+        "sha256": "838767d1b8d9ba3bef00f5a75e83be611d0a2f77b177147a8b50ca824cc3200f"
+      },
+      "cameras": [],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 698,
+      "local_card": "local/fp_review_current/s05f35_3361_E2.png",
+      "local_card_sha256": "812f602c5cec237d4e686af4c479bc4c5684e9b58f8b3a5fb2ff7d85ff3f85d7"
+    },
+    {
+      "evidence_id": "REVIEW-016",
+      "review_index": 16,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp quanh gốc cảm biến, không có góc camera phù hợp; chưa chốt nhầm/đúng E2.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f45",
+          "box_id": "3402",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f45",
+          "box_id": "3402",
+          "ma_loi": "E2",
+          "luat": "R_DAY"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451401299.bin",
+        "sha256": "d80cd482b5f3f73a3e1d2587f81776c29c118a3d67fc19a258a13499272962ad"
+      },
+      "cameras": [],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 533,
+      "local_card": "local/fp_review_current/s05f45_3402_E2.png",
+      "local_card_sha256": "8d1976bc80db58f01eb0dfc210eb6252ae0f1c38dd2e2953c710e379c040bbe0"
+    },
+    {
+      "evidence_id": "REVIEW-017",
+      "review_index": 17,
+      "conclusion": "co_co_so_giu",
+      "observation": "Đường nhìn LiDAR tới xe xa cắt xe xanh gần; ảnh hai camera thấy xe gần che vùng chiếu mục tiêu. Có cơ sở giữ cờ E8, không lấy việc thiếu audit làm FP.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f05",
+          "box_id": "4635",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f05",
+          "box_id": "4635",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442586799.bin",
+        "sha256": "595c9c1ca99592380c20863ac879d4fb50547482f93862c82faa0c921ce27a58"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam05/1616442586799.jpg",
+          "sha256": "6d665e34948a65df9e1e2a3287179964129ba544883cada28daa627b1ffc0be2",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_01/cameras/cam09/1616442586799.jpg",
+          "sha256": "591646863671063d66a45fd67a14a0b9da575fb21cae1d878a28e9beadf452fa",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 259,
+      "local_card": "local/fp_review_current/s01f05_4635_E8.png",
+      "local_card_sha256": "f420208a119f114975de33ca2f9647beef51a675eb147b82664aff91e0e56ed6"
+    },
+    {
+      "evidence_id": "REVIEW-018",
+      "review_index": 18,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe ở sau xe xanh và xe tải; camera chỉ thấy phần xe xa, LiDAR thưa. Có cơ sở giữ cờ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f05",
+          "box_id": "4636",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f05",
+          "box_id": "4636",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442586799.bin",
+        "sha256": "595c9c1ca99592380c20863ac879d4fb50547482f93862c82faa0c921ce27a58"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam05/1616442586799.jpg",
+          "sha256": "6d665e34948a65df9e1e2a3287179964129ba544883cada28daa627b1ffc0be2",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_01/cameras/cam09/1616442586799.jpg",
+          "sha256": "591646863671063d66a45fd67a14a0b9da575fb21cae1d878a28e9beadf452fa",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 86,
+      "local_card": "local/fp_review_current/s01f05_4636_E8.png",
+      "local_card_sha256": "3d99a8df574f69f49996ec0d4b21139c1b0a54a2d74e20e797cfbe28d5001f33"
+    },
+    {
+      "evidence_id": "REVIEW-019",
+      "review_index": 19,
+      "conclusion": "co_co_so_giu",
+      "observation": "Thùng xe tải thấy rõ nhưng phần thấp bị các xe gần che; camera và BEV cùng hỗ trợ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f05",
+          "box_id": "4797",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f05",
+          "box_id": "4797",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442586799.bin",
+        "sha256": "595c9c1ca99592380c20863ac879d4fb50547482f93862c82faa0c921ce27a58"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam05/1616442586799.jpg",
+          "sha256": "6d665e34948a65df9e1e2a3287179964129ba544883cada28daa627b1ffc0be2",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_01/cameras/cam09/1616442586799.jpg",
+          "sha256": "591646863671063d66a45fd67a14a0b9da575fb21cae1d878a28e9beadf452fa",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 1057,
+      "local_card": "local/fp_review_current/s01f05_4797_E8.png",
+      "local_card_sha256": "6a085c3505a0c752c53e3509ee0e29d79d330b26e987a815f4cdab344aa817e3"
+    },
+    {
+      "evidence_id": "REVIEW-020",
+      "review_index": 20,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị xe trắng ở trước che trên đường nhìn; camera hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4689",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4689",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442606800.jpg",
+          "sha256": "dbb8bdcad832af3a015000a8593b25e77f12ee5dae9be1b52875275463cae92d",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam06/1616442606800.jpg",
+          "sha256": "f0ebd1cca1de40f2341bf18b1622e7fac8f2277587a689a3ee54fd721220e1b4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 78,
+      "local_card": "local/fp_review_current/s01f25_4689_E8.png",
+      "local_card_sha256": "77482d6b020bb184eca7e4fdae5d097ab502e62565bf5b38a4d60cd51c59332d"
+    },
+    {
+      "evidence_id": "REVIEW-021",
+      "review_index": 21,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe phía xa bị xe trắng gần che phần thân; hai góc camera hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4691",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4691",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442606800.jpg",
+          "sha256": "dbb8bdcad832af3a015000a8593b25e77f12ee5dae9be1b52875275463cae92d",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442606800.jpg",
+          "sha256": "64399e6c897e18923579870d33b82053a5800610e5f97c26a4ee6c16e4773cfe",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 32,
+      "local_card": "local/fp_review_current/s01f25_4691_E8.png",
+      "local_card_sha256": "9cc93a3bc5e8232177c673236d5ad60ecb4e66e1a219028f209ff02a93729dcf"
+    },
+    {
+      "evidence_id": "REVIEW-022",
+      "review_index": 22,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa nằm sau các xe ở hướng nhìn qua giao lộ, có phần bị che. Giữ cờ để người kiểm rà, chưa thêm dòng audit mới.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4692",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4692",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442606800.jpg",
+          "sha256": "f0ebd1cca1de40f2341bf18b1622e7fac8f2277587a689a3ee54fd721220e1b4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam01/1616442606800.jpg",
+          "sha256": "dbb8bdcad832af3a015000a8593b25e77f12ee5dae9be1b52875275463cae92d",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 98,
+      "local_card": "local/fp_review_current/s01f25_4692_E8.png",
+      "local_card_sha256": "4b57ab7201c42d9215ce51797e544c229040d4cbe73c64a38284b39a6ae2eab8"
+    },
+    {
+      "evidence_id": "REVIEW-023",
+      "review_index": 23,
+      "conclusion": "chua_du_co_so",
+      "observation": "Mục tiêu rất nhỏ, lẫn người/cột/xe ở giao lộ; chưa xác định được phần nào của đúng người bị vật khác che.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4693",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4693",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442606800.jpg",
+          "sha256": "f0ebd1cca1de40f2341bf18b1622e7fac8f2277587a689a3ee54fd721220e1b4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam05/1616442606800.jpg",
+          "sha256": "c4020cb9c6253287edd2af085e95591934254c8f3cf6524d3a06ad0b9fecf209",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 21,
+      "local_card": "local/fp_review_current/s01f25_4693_E8.png",
+      "local_card_sha256": "29b1920482b3fded69dd376e1b3ac17a35823135d4638cfdcac780d83e818ffc"
+    },
+    {
+      "evidence_id": "REVIEW-024",
+      "review_index": 24,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị xe cấp cứu/van gần che; có cơ sở giữ cờ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4695",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4695",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442606800.jpg",
+          "sha256": "f0ebd1cca1de40f2341bf18b1622e7fac8f2277587a689a3ee54fd721220e1b4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam05/1616442606800.jpg",
+          "sha256": "c4020cb9c6253287edd2af085e95591934254c8f3cf6524d3a06ad0b9fecf209",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 28,
+      "local_card": "local/fp_review_current/s01f25_4695_E8.png",
+      "local_card_sha256": "32573e6b6ad69960f058de76d97d071c819d451e15df3dfc331ce55bd1710833"
+    },
+    {
+      "evidence_id": "REVIEW-025",
+      "review_index": 25,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xanh xa bị xe trắng gần che một phần trong hai camera, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4709",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam07/1616442606800.jpg",
+          "sha256": "92c3fa5c091299002e0877bc7c1c23e4c80fe162e784d6fae2c2ab22f3731650",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        },
+        {
+          "path": "sequence_01/cameras/cam08/1616442606800.jpg",
+          "sha256": "b99989e9f68abe395b9d7e4c4ea951dca31580ad42e597101bb81fc04ccfdf9a",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 35,
+      "local_card": "local/fp_review_current/s01f25_4709_E8.png",
+      "local_card_sha256": "92e1111805229d10a41d2cc54b6187c793115eaf802de5ac6fa5bc2ecd74c006"
+    },
+    {
+      "evidence_id": "REVIEW-026",
+      "review_index": 26,
+      "conclusion": "co_co_so_giu",
+      "observation": "Người và xe máy sau xe Mercedes gần; phần xe/người bị chắn theo hướng nhìn LiDAR, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4801",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4801",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam08/1616442606800.jpg",
+          "sha256": "b99989e9f68abe395b9d7e4c4ea951dca31580ad42e597101bb81fc04ccfdf9a",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_01/cameras/cam09/1616442606800.jpg",
+          "sha256": "71c8f5bc579ddf71342e171e428157f4ab2f9e619fdba968029cccd78b319271",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 448,
+      "local_card": "local/fp_review_current/s01f25_4801_E8.png",
+      "local_card_sha256": "56d09681feb416405facb0344180484f9e6bb81a6d69166d21165ba5e43c235e"
+    },
+    {
+      "evidence_id": "REVIEW-027",
+      "review_index": 27,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe máy xa bị các xe/người ở trước và xe Mercedes che; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f25",
+          "box_id": "4802",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4802",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam08/1616442606800.jpg",
+          "sha256": "b99989e9f68abe395b9d7e4c4ea951dca31580ad42e597101bb81fc04ccfdf9a",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_01/cameras/cam09/1616442606800.jpg",
+          "sha256": "71c8f5bc579ddf71342e171e428157f4ab2f9e619fdba968029cccd78b319271",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 348,
+      "local_card": "local/fp_review_current/s01f25_4802_E8.png",
+      "local_card_sha256": "a7285fdd6040062df53a97c6b5d3ec5a76a791932141c2bdf2f9ccc8e0027ac5"
+    },
+    {
+      "evidence_id": "REVIEW-028",
+      "review_index": 28,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe ở sau xe Mercedes gần; hai camera và phần điểm còn lại hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f35",
+          "box_id": "4716",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442616800.bin",
+        "sha256": "06bc362b07aab74062bcbc67d632d1d5fe2ff1d5be6159336a9f1c38328fd875"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam09/1616442616800.jpg",
+          "sha256": "fef1d6f5ac2bc7e77a12301c440f40b7deb8d70d502d6aa3386ae5be87dd704b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_01/cameras/cam08/1616442616800.jpg",
+          "sha256": "97da88ca0cc07382d839403226190904b8736928f360551d57b2c1c9fe7f6599",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 39,
+      "local_card": "local/fp_review_current/s01f35_4716_E8.png",
+      "local_card_sha256": "8e843e0d1ced94c083f8e48e25af0612d20f46e4dc89f06f80a863a5e70bd37f"
+    },
+    {
+      "evidence_id": "REVIEW-029",
+      "review_index": 29,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe đen trong dòng xe bị xe trắng gần che phần thân; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f45",
+          "box_id": "4734",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4734",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442626800.jpg",
+          "sha256": "ee468fbff215d59ba5ddc0ffe849711a722a7518c4aec2791436fd44cebc9c1a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 417,
+      "local_card": "local/fp_review_current/s01f45_4734_E8.png",
+      "local_card_sha256": "fad2f35180d2ebcdc92317f8c4455231721a41a79bbe336143ebb71a577c91f5"
+    },
+    {
+      "evidence_id": "REVIEW-030",
+      "review_index": 30,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa giữa dòng xe, chỉ còn phần mái/thân phía trên lộ qua xe gần; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f45",
+          "box_id": "4739",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4739",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442626800.jpg",
+          "sha256": "ee468fbff215d59ba5ddc0ffe849711a722a7518c4aec2791436fd44cebc9c1a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 39,
+      "local_card": "local/fp_review_current/s01f45_4739_E8.png",
+      "local_card_sha256": "79f1eda2d18f0777e90de390d65966f13951ec861141af1a1082b74a4459d9f4"
+    },
+    {
+      "evidence_id": "REVIEW-031",
+      "review_index": 31,
+      "conclusion": "chua_du_co_so",
+      "observation": "Người ở vỉa hè, cây/cột và bóng che làm vùng thân không rõ; chưa đủ cơ sở chốt thuộc tính E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f45",
+          "box_id": "4763",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4763",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam07/1616442626800.jpg",
+          "sha256": "5c0e4395c0865aa1156704c1bcc39e029fe0ef57e9892945be7874e6836b6ee4",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 21,
+      "local_card": "local/fp_review_current/s01f45_4763_E8.png",
+      "local_card_sha256": "e4eeb2aed8e6db1b727f78bc8ee190c3361af98dc34d469f63d57c006d721deb"
+    },
+    {
+      "evidence_id": "REVIEW-032",
+      "review_index": 32,
+      "conclusion": "co_co_so_giu",
+      "observation": "Một phần xe ở làn cạnh bị xe gần chắn trên đường nhìn; có cơ sở giữ cờ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f55",
+          "box_id": "4772",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4772",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam06/1616442636800.jpg",
+          "sha256": "d0e2f9f2df708343c55d8c07a532795527562d2b05bec95ae3c801233be55815",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 805,
+      "local_card": "local/fp_review_current/s01f55_4772_E8.png",
+      "local_card_sha256": "84f5fccb55575157aec1de0fb8f57165e96ac3580945951f7f7cf5072c37875e"
+    },
+    {
+      "evidence_id": "REVIEW-033",
+      "review_index": 33,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe trong dòng chờ bị xe trắng/xe gần che một phần; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f55",
+          "box_id": "4773",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4773",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442636800.jpg",
+          "sha256": "d7221fab763558f2dc30d4c8005b6ca0c33eef1b4368df3de640dc8485cafe13",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 422,
+      "local_card": "local/fp_review_current/s01f55_4773_E8.png",
+      "local_card_sha256": "df370596e25f27c0031407894866603c41b3a252abacc75731d390375c1fd61d"
+    },
+    {
+      "evidence_id": "REVIEW-034",
+      "review_index": 34,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe nằm sau các xe gần, chỉ có phần bề mặt còn lộ; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_K1.csv",
+          "frame": "s01f55",
+          "box_id": "4777",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442636800.jpg",
+          "sha256": "d0e2f9f2df708343c55d8c07a532795527562d2b05bec95ae3c801233be55815",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 100,
+      "local_card": "local/fp_review_current/s01f55_4777_E8.png",
+      "local_card_sha256": "ee296c171c2600fa0a3c46d111ce4b117e33ba0e9014d1ce764fdb5d2e49892e"
+    },
+    {
+      "evidence_id": "REVIEW-035",
+      "review_index": 35,
+      "conclusion": "chua_du_co_so",
+      "observation": "Audit chính thức ghi xóa hộp ma E6. Camera thấy vùng đảo giao thông/lan can; chưa diễn giải E8 trên hộp ma thành FP hay TP cuối cùng theo mã, cần nhóm chốt cách tính đa lỗi.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4697",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442606800.jpg",
+          "sha256": "f0ebd1cca1de40f2341bf18b1622e7fac8f2277587a689a3ee54fd721220e1b4",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam01/1616442606800.jpg",
+          "sha256": "dbb8bdcad832af3a015000a8593b25e77f12ee5dae9be1b52875275463cae92d",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 78,
+      "local_card": "local/fp_review_current/s01f25_4697_E8.png",
+      "local_card_sha256": "0a0f684cde4e5e402425fd9d89d123831829824f306f4b47b2beae153a24dc17"
+    },
+    {
+      "evidence_id": "REVIEW-036",
+      "review_index": 36,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng xe xanh xa sau xe trắng, khác hình học nhỏ so với K1; ảnh hỗ trợ giữ E8 ở bản T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f25",
+          "box_id": "4709",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442606800.bin",
+        "sha256": "5bc66940fd263164af9ce2d4a923a1ac0994726e44f9d359e4f10b2f4b85ce98"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam07/1616442606800.jpg",
+          "sha256": "92c3fa5c091299002e0877bc7c1c23e4c80fe162e784d6fae2c2ab22f3731650",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        },
+        {
+          "path": "sequence_01/cameras/cam08/1616442606800.jpg",
+          "sha256": "b99989e9f68abe395b9d7e4c4ea951dca31580ad42e597101bb81fc04ccfdf9a",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 24,
+      "local_card": "local/fp_review_current/s01f25_4709_E8.png",
+      "local_card_sha256": "92e1111805229d10a41d2cc54b6187c793115eaf802de5ac6fa5bc2ecd74c006"
+    },
+    {
+      "evidence_id": "REVIEW-037",
+      "review_index": 37,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe ở sau Mercedes gần; phần điểm và hai camera hỗ trợ giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f35",
+          "box_id": "4716",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442616800.bin",
+        "sha256": "06bc362b07aab74062bcbc67d632d1d5fe2ff1d5be6159336a9f1c38328fd875"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam09/1616442616800.jpg",
+          "sha256": "fef1d6f5ac2bc7e77a12301c440f40b7deb8d70d502d6aa3386ae5be87dd704b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_01/cameras/cam08/1616442616800.jpg",
+          "sha256": "97da88ca0cc07382d839403226190904b8736928f360551d57b2c1c9fe7f6599",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 39,
+      "local_card": "local/fp_review_current/s01f35_4716_E8.png",
+      "local_card_sha256": "8e843e0d1ced94c083f8e48e25af0612d20f46e4dc89f06f80a863a5e70bd37f"
+    },
+    {
+      "evidence_id": "REVIEW-038",
+      "review_index": 38,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị các xe gần che. Ca E8 này đã có ở K1 trong audit Trại; hình chiếu hỗ trợ giữ cờ trên bản T trước đó.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4737",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442626800.jpg",
+          "sha256": "ee468fbff215d59ba5ddc0ffe849711a722a7518c4aec2791436fd44cebc9c1a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 92,
+      "local_card": "local/fp_review_current/s01f45_4737_E8.png",
+      "local_card_sha256": "bb4ab05ed8f89c4f85ed414adff53aca83a34d42d568f559470d25da0fa6858b"
+    },
+    {
+      "evidence_id": "REVIEW-039",
+      "review_index": 39,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị xe gần che phần lớn thân. Audit Trại đã ghi E8 tại K1; có cơ sở giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4744",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442626800.jpg",
+          "sha256": "ee468fbff215d59ba5ddc0ffe849711a722a7518c4aec2791436fd44cebc9c1a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 54,
+      "local_card": "local/fp_review_current/s01f45_4744_E8.png",
+      "local_card_sha256": "43ab7dd3dc358a2d5ac4af18097b1acb0e736c8c15dceee9de9270cb99dee4ff"
+    },
+    {
+      "evidence_id": "REVIEW-040",
+      "review_index": 40,
+      "conclusion": "co_co_so_giu",
+      "observation": "Mục tiêu nằm sau xe trắng gần, phần hình chiếu bị chắn. Audit Trại có E8 trên K1; giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f45",
+          "box_id": "4761",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442626800.bin",
+        "sha256": "1efb1dfd4c9705bacc9b364d0a57ea2f268092831947f1c46db7b19182cf4627"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442626800.jpg",
+          "sha256": "5157b3b1525435c6dc3b965e46ad46c61e5f21e112eba8483c26e71de1d2f1a5",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442626800.jpg",
+          "sha256": "ee468fbff215d59ba5ddc0ffe849711a722a7518c4aec2791436fd44cebc9c1a",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 52,
+      "local_card": "local/fp_review_current/s01f45_4761_E8.png",
+      "local_card_sha256": "a4079d6540e80f960d274a91432fa445151208e2ddaf44d17719a4450cb7b7be"
+    },
+    {
+      "evidence_id": "REVIEW-041",
+      "review_index": 41,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị xe đen/xe trắng gần che, audit Trại có E8 trên K1; giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4776",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442636800.jpg",
+          "sha256": "d7221fab763558f2dc30d4c8005b6ca0c33eef1b4368df3de640dc8485cafe13",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 101,
+      "local_card": "local/fp_review_current/s01f55_4776_E8.png",
+      "local_card_sha256": "75ed778a4b5c8ee6c96c1f2ba7e48740bb566ed2ee5b1edd5dc7675622a30acb"
+    },
+    {
+      "evidence_id": "REVIEW-042",
+      "review_index": 42,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe trong làn xa bị các xe gần che, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4777",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam06/1616442636800.jpg",
+          "sha256": "d0e2f9f2df708343c55d8c07a532795527562d2b05bec95ae3c801233be55815",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 100,
+      "local_card": "local/fp_review_current/s01f55_4777_E8.png",
+      "local_card_sha256": "ee296c171c2600fa0a3c46d111ce4b117e33ba0e9014d1ce764fdb5d2e49892e"
+    },
+    {
+      "evidence_id": "REVIEW-043",
+      "review_index": 43,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe sau Mercedes/xe trắng gần; audit Trại có E8 tại K1, ảnh hỗ trợ giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4779",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442636800.jpg",
+          "sha256": "d7221fab763558f2dc30d4c8005b6ca0c33eef1b4368df3de640dc8485cafe13",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 66,
+      "local_card": "local/fp_review_current/s01f55_4779_E8.png",
+      "local_card_sha256": "359f7d1b5b526cc164bc3d4e7a9fefc63977c2fe7d26c3754d6feb10267c93a4"
+    },
+    {
+      "evidence_id": "REVIEW-044",
+      "review_index": 44,
+      "conclusion": "co_co_so_giu",
+      "observation": "Chỉ phần xe xa lộ qua xe gần; audit Trại có E8 tại K1, giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4780",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442636800.jpg",
+          "sha256": "d7221fab763558f2dc30d4c8005b6ca0c33eef1b4368df3de640dc8485cafe13",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 30,
+      "local_card": "local/fp_review_current/s01f55_4780_E8.png",
+      "local_card_sha256": "4d61760dc50b0f052b6034785c0ffc00db5f77a347994b499e8a9a00e0f6dbf8"
+    },
+    {
+      "evidence_id": "REVIEW-045",
+      "review_index": 45,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa nằm sau xe trắng gần; audit Trại có E8 tại K1, giữ cờ ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L1_T.csv",
+          "frame": "s01f55",
+          "box_id": "4791",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_01/lidar/1616442636800.bin",
+        "sha256": "e0910c79330ef240e105cb7512cc9df9243c78c45b5386ead9aba1d2db9039be"
+      },
+      "cameras": [
+        {
+          "path": "sequence_01/cameras/cam01/1616442636800.jpg",
+          "sha256": "5a2f51b3fcaa548e735d4f6a4e20c2e5b24e42885ac9afca0f252a7d39f842dd",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_01/cameras/cam03/1616442636800.jpg",
+          "sha256": "d7221fab763558f2dc30d4c8005b6ca0c33eef1b4368df3de640dc8485cafe13",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_01/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 64,
+      "local_card": "local/fp_review_current/s01f55_4791_E8.png",
+      "local_card_sha256": "5c1f7186c203865cac487e74865d35bcca6bf5468544a6a11cd785d4192fd6bd"
+    },
+    {
+      "evidence_id": "REVIEW-046",
+      "review_index": 46,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị sedan đen gần che phần thân, hai camera hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L2_K1.csv",
+          "frame": "s02f05",
+          "box_id": "7884",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L2_T.csv",
+          "frame": "s02f05",
+          "box_id": "7884",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_02/lidar/1616618398500.bin",
+        "sha256": "0a7dfdf6c055fd501bcb9fd8a8c8df2bfc79bd1521c4cb91dba3cb91d3e126d0"
+      },
+      "cameras": [
+        {
+          "path": "sequence_02/cameras/cam01/1616618398500.jpg",
+          "sha256": "510b4ef39b1a711c17b16d93a1d01d87c689ea08a0d0a53e5a73d6822785d1d9",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_02/cameras/cam03/1616618398500.jpg",
+          "sha256": "5314d26fbdb50b8fbb6ff7079141ed54f111760c8ea85ef59c5570b2f690bb78",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_02/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 74,
+      "local_card": "local/fp_review_current/s02f05_7884_E8.png",
+      "local_card_sha256": "2cc00a85a2cc89700b8ddc0e405d17bf1d885762a1dcf434df894a48e688c4fc"
+    },
+    {
+      "evidence_id": "REVIEW-047",
+      "review_index": 47,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe ở phía đối diện bị xe gần và lan can che, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L2_K1.csv",
+          "frame": "s02f15",
+          "box_id": "7893",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L2_T.csv",
+          "frame": "s02f15",
+          "box_id": "7893",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_02/lidar/1616618408499.bin",
+        "sha256": "c1d8be8c63817c670ef5a7e3fcb7c1583df6ae89d999ad94797f74fa39c51098"
+      },
+      "cameras": [
+        {
+          "path": "sequence_02/cameras/cam05/1616618408499.jpg",
+          "sha256": "66b7c7a213b8644dcd8f55c8fb8f02654c0252c9c373babd0e510187ceb6d299",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_02/cameras/cam09/1616618408499.jpg",
+          "sha256": "5d170becb19a6369185796c214176b387ba28e79aa4642befacd2b1fec39bf7b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_02/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 222,
+      "local_card": "local/fp_review_current/s02f15_7893_E8.png",
+      "local_card_sha256": "2c3e241336e2db1632cdabae2652f391897859c99842a1291bc5c6fd944ec542"
+    },
+    {
+      "evidence_id": "REVIEW-048",
+      "review_index": 48,
+      "conclusion": "co_co_so_giu",
+      "observation": "Minibus phía xa bị xe đen gần che một phần; camera và BEV hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f05",
+          "box_id": "5022",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f05",
+          "box_id": "5171",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618327499.bin",
+        "sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618327499.jpg",
+          "sha256": "cb5652497b1994a53725396f6b8cda27b913384b24618d6214b47521ba81c30b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 525,
+      "local_card": "local/fp_review_current/s03f05_5022_E8.png",
+      "local_card_sha256": "f9c62193c7f1d3a48f2eae6c92fe17c0446b9eb6ef78a68f7487db4a5a8f60b0"
+    },
+    {
+      "evidence_id": "REVIEW-049",
+      "review_index": 49,
+      "conclusion": "chua_du_co_so",
+      "observation": "Audit Hùng ghi hộp Cyclist ma E6, camera có xe/người/nền lẫn ở xa. Chưa dùng E8 trên hộp này để kết luận FP theo mã khi chưa thống nhất cách xử lý hộp ma.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f05",
+          "box_id": "5023",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f05",
+          "box_id": "5173",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618327499.bin",
+        "sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618327499.jpg",
+          "sha256": "cb5652497b1994a53725396f6b8cda27b913384b24618d6214b47521ba81c30b",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 24,
+      "local_card": "local/fp_review_current/s03f05_5023_E8.png",
+      "local_card_sha256": "81d8d7cfa59e262184e40281358eef94ecda22e001b5628cb7da17014435d736"
+    },
+    {
+      "evidence_id": "REVIEW-050",
+      "review_index": 50,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe tải nhỏ phía xa bị minibus/xe gần che một phần, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f05",
+          "box_id": "5025",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f05",
+          "box_id": "5358",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618327499.bin",
+        "sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618327499.jpg",
+          "sha256": "33502c49265bd116d7223e21c935c0aa15d16ff038ee0c1fb66679efdde5c1c2",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618327499.jpg",
+          "sha256": "b9dc9468c53f57284b9e789f12c41de34e943ad1422a81045d0d23ace2e6979f",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 152,
+      "local_card": "local/fp_review_current/s03f05_5025_E8.png",
+      "local_card_sha256": "a8cd0b4ff2b845e67bd375409c948f61e144141d847be58ce13baba84d7cb98c"
+    },
+    {
+      "evidence_id": "REVIEW-051",
+      "review_index": 51,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe van phía xa bị xe ở trước che một phần; ảnh và bề mặt điểm còn thấy hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f05",
+          "box_id": "5026",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f05",
+          "box_id": "5359",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618327499.bin",
+        "sha256": "60c0ce8de3acdf9f9f8aa520c4394cd49b99eb8e7caf463e15b5fd18c225a136"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618327499.jpg",
+          "sha256": "9d3b55f4d59563278c7acb443d5e0c54517f7be472f48d7d0cd4b81df9be6384",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam08/1616618327499.jpg",
+          "sha256": "6b5e8b529e7947aaf82e15eb2edc019af804cbce50b590be09f04eaeac98b937",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 537,
+      "local_card": "local/fp_review_current/s03f05_5026_E8.png",
+      "local_card_sha256": "4c2f6289c336ea8eb0acd2887cde7a1ae67a1223baeeb1c7ab82edde00f0ee73"
+    },
+    {
+      "evidence_id": "REVIEW-052",
+      "review_index": 52,
+      "conclusion": "co_co_so_giu",
+      "observation": "Audi trắng phía sau xe đen gần; ảnh và LiDAR hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f15",
+          "box_id": "5028",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f15",
+          "box_id": "5181",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618337500.bin",
+        "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 518,
+      "local_card": "local/fp_review_current/s03f15_5028_E8.png",
+      "local_card_sha256": "6abd493f79663196d12e711d08f216c31a1840275c104f11498a2e022838b1ae"
+    },
+    {
+      "evidence_id": "REVIEW-053",
+      "review_index": 53,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe cam phía xa bị xe tải gần chắn một phần; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f15",
+          "box_id": "5030",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f15",
+          "box_id": "5183",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618337500.bin",
+        "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam03/1616618337500.jpg",
+          "sha256": "29eaa4f7c91b0930120103bc5f333d380994cc0aed55d48cd289674cee6b58c7",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 421,
+      "local_card": "local/fp_review_current/s03f15_5030_E8.png",
+      "local_card_sha256": "662623a9f2f144cc23bbd59a0ebab16929f7b53d6f924e9128127a83ef653510"
+    },
+    {
+      "evidence_id": "REVIEW-054",
+      "review_index": 54,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa nằm sau Audi và xe gần, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f15",
+          "box_id": "5032",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f15",
+          "box_id": "5185",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618337500.bin",
+        "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 160,
+      "local_card": "local/fp_review_current/s03f15_5032_E8.png",
+      "local_card_sha256": "8f4f8ffaf1bda90096477f82b1ce039da6ac17f7e7b1a08e7fd41f7a7a7219a2"
+    },
+    {
+      "evidence_id": "REVIEW-055",
+      "review_index": 55,
+      "conclusion": "chua_du_co_so",
+      "observation": "Người/xe máy ở xa lẫn cột/nhóm người, chưa tách rõ vật che và đúng vật trong hộp; giữ cần xác minh.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f15",
+          "box_id": "5039",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f15",
+          "box_id": "5196",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618337500.bin",
+        "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam01/1616618337500.jpg",
+          "sha256": "247e97f14a0a522c61a7fa0d7f7b1c9a791288d82a2a7df6f663a9c259f1b509",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_03/cameras/cam07/1616618337500.jpg",
+          "sha256": "ea752dae7e8ccbd78da7ea08db26485ea28328cd39bef2f28c26e45429d8f435",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 84,
+      "local_card": "local/fp_review_current/s03f15_5039_E8.png",
+      "local_card_sha256": "4a735b04ba380f440ba2ea01d05f108920abba7bcc800ed96ec0a853c9b9c2ba"
+    },
+    {
+      "evidence_id": "REVIEW-056",
+      "review_index": 56,
+      "conclusion": "co_co_so_giu",
+      "observation": "Người mang túi bị xe trắng gần che trong hướng nhìn LiDAR, dù một camera bên nhìn thấy nhiều hơn. Có cơ sở giữ E8; FP E3 của cùng hộp không làm E8 trở thành FP.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_K1.csv",
+          "frame": "s03f35",
+          "box_id": "5056",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f35",
+          "box_id": "5363",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618358500.bin",
+        "sha256": "81d42e59890c5b419e2c7b0bfdba4aa5ce5a0c69ac0b56fe10abe9f4ae7d7841"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam08/1616618358500.jpg",
+          "sha256": "881e13f350a95c8af2a6bb6baf9b68e2e9250d6a8087ee28d9576098cf213db7",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_03/cameras/cam09/1616618358500.jpg",
+          "sha256": "a7681f4c5dd2a459c84d32d7ab336d96b1ef3ab43b5b4dfed590afdf389f4fd6",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 134,
+      "local_card": "local/fp_review_current/s03f35_5056_E8.png",
+      "local_card_sha256": "68bf00f76881fae132289b7d2562ae62cde790674fc1363a621d82793d2e6ece"
+    },
+    {
+      "evidence_id": "REVIEW-057",
+      "review_index": 57,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe van xa bị xe gần chắn phần thân; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L3_T.csv",
+          "frame": "s03f15",
+          "box_id": "5194",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_03/lidar/1616618337500.bin",
+        "sha256": "470497d20b9e32c9ee3c83230e66b07f4db1200b2a6a19dc8c3d7228dbebb66f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_03/cameras/cam09/1616618337500.jpg",
+          "sha256": "c8d78128ef80765e9337d7bc2f9827cca08edd6a6b04f5bcec19fe4afcff2ec5",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_03/cameras/cam05/1616618337500.jpg",
+          "sha256": "eb719dec4e81a225b68847d41ef230f12132e82c1e85f48c834d9ec11e3af6de",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_03/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 106,
+      "local_card": "local/fp_review_current/s03f15_5194_E8.png",
+      "local_card_sha256": "51263aa69662a01aab2a3de0bd2452d66c76e5b397b97974d4d70955a84fa28f"
+    },
+    {
+      "evidence_id": "REVIEW-058",
+      "review_index": 58,
+      "conclusion": "chua_du_co_so",
+      "observation": "Hộp không có điểm, bị xe BMW gần chồng hình chiếu. Chưa chứng minh vật ở đúng độ sâu tồn tại; chưa chốt E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f15",
+          "box_id": "3488",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4871",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam08/1616617927000.jpg",
+          "sha256": "de4835b6cd02ff6be94ca9e1b68364b915c6de2b184a708b554197f8d08ef472",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 0,
+      "local_card": "local/fp_review_current/s04f15_3488_E8.png",
+      "local_card_sha256": "26cb016b79182b335d1a2165cec93109160a135125374558eafd7d54b182857f"
+    },
+    {
+      "evidence_id": "REVIEW-059",
+      "review_index": 59,
+      "conclusion": "chua_du_co_so",
+      "observation": "Chỉ 8 điểm và hình chiếu bị xe trước chắn nhiều; chưa xác định chắc vật thể đúng độ sâu để chốt E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f25",
+          "box_id": "3512",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f25",
+          "box_id": "4899",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617937001.bin",
+        "sha256": "887d8f102e71823633b5d03cdf2fa387551e57ce9a6d088f4a16ba656e889570"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617937001.jpg",
+          "sha256": "4ed636d404bd8bde5cd71d74c775d8220784178b6b9cb44bd6fc23dc5fc58f76",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam05/1616617937001.jpg",
+          "sha256": "a3445d083867448b1f867c843ddd4148e34615d5b1579c1a174a398abcc837bc",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 8,
+      "local_card": "local/fp_review_current/s04f25_3512_E8.png",
+      "local_card_sha256": "d57e2090707b26b0c40281ecbdf0293db95219727d5b96cd91cbcbbe59f17901"
+    },
+    {
+      "evidence_id": "REVIEW-060",
+      "review_index": 60,
+      "conclusion": "chua_du_co_so",
+      "observation": "Chỉ 6 điểm ở xa, xe gần che vùng chiếu; cần kiểm task/camera thêm trước khi chốt thuộc tính.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_K1.csv",
+          "frame": "s04f35",
+          "box_id": "3522",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f35",
+          "box_id": "4912",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617947000.bin",
+        "sha256": "5beae3b9351c7f52c527adf5204b0efbc8d1d2b27267e4c47b6e72f57270ac53"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617947000.jpg",
+          "sha256": "018bf780e8c21250a5e33605b1fdd6703d21346deec56de5e9d89a602cdb5551",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam03/1616617947000.jpg",
+          "sha256": "2734e6baf0a1b5bed07d98e4500e40ebf97929a1ad66d04de8a374a380721134",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 6,
+      "local_card": "local/fp_review_current/s04f35_3522_E8.png",
+      "local_card_sha256": "5397c40465f5d44be02edd1fec1b3c3837aa72ee9f64d50469763d301b3a9154"
+    },
+    {
+      "evidence_id": "REVIEW-061",
+      "review_index": 61,
+      "conclusion": "co_co_so_giu",
+      "observation": "Hình học cùng ca K1 #3462 đã có audit Dũng; xe phía sau bị xe trước che, ảnh hỗ trợ giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4825",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617916000.jpg",
+          "sha256": "419a1c0f931e871f0ea355ebce7fc258a3f0e4126660c4c18081ea42c4ed9885",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam05/1616617916000.jpg",
+          "sha256": "2253ca032527c640090bdb61e2151831a2af3320723cc38140ce2516de6687fe",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 54,
+      "local_card": "local/fp_review_current/s04f05_4825_E8.png",
+      "local_card_sha256": "d3133a123ee3951b398d053d6b959860f29e9715f631cbadf3e8568673ace1fe"
+    },
+    {
+      "evidence_id": "REVIEW-062",
+      "review_index": 62,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3467 đã có audit Dũng; xe gần che phần thân xe xa, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4830",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617916000.jpg",
+          "sha256": "877da3b11ee4353f943dbb74c512a722a2b0ec12bcf152d4c7d3a3bcc93779fc",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam03/1616617916000.jpg",
+          "sha256": "b16ec71e05ceae1f1729eafe6fed72f4e5339bb1a829eb1193d21a7033943ad5",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 45,
+      "local_card": "local/fp_review_current/s04f05_4830_E8.png",
+      "local_card_sha256": "1993a8902dcfcf77b7578acf05b52f594732c4558a0c3ab4c670a2f827e2b3d6"
+    },
+    {
+      "evidence_id": "REVIEW-063",
+      "review_index": 63,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3471 đã có audit Dũng; xe cấp cứu/lan can che phần thân, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4838",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617916000.jpg",
+          "sha256": "877da3b11ee4353f943dbb74c512a722a2b0ec12bcf152d4c7d3a3bcc93779fc",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam06/1616617916000.jpg",
+          "sha256": "8a1de22ce9fd67c687c3bcd765c951a1198a5763d86b92cab52b613403b17b5c",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 51,
+      "local_card": "local/fp_review_current/s04f05_4838_E8.png",
+      "local_card_sha256": "0dfc3675cfde2152aeafb26535666568795d8508ef2783202444837f8d0db5b9"
+    },
+    {
+      "evidence_id": "REVIEW-064",
+      "review_index": 64,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3472 đã có audit Dũng; xe trắng gần che xe xa, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4840",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617916000.jpg",
+          "sha256": "877da3b11ee4353f943dbb74c512a722a2b0ec12bcf152d4c7d3a3bcc93779fc",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam03/1616617916000.jpg",
+          "sha256": "b16ec71e05ceae1f1729eafe6fed72f4e5339bb1a829eb1193d21a7033943ad5",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 31,
+      "local_card": "local/fp_review_current/s04f05_4840_E8.png",
+      "local_card_sha256": "bf5003dd3ad7b825fab1ab1ca4f69fe3da84120bee64aaf06d5ed9df39957f63"
+    },
+    {
+      "evidence_id": "REVIEW-065",
+      "review_index": 65,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3474 đã có audit Dũng; người trước che một phần người sau, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f05",
+          "box_id": "4847",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617916000.bin",
+        "sha256": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam08/1616617916000.jpg",
+          "sha256": "f0d6d0b38f36733e7ee812b12a8394ae7a452750b6b6e473d6352e23a1473f52",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_04/cameras/cam09/1616617916000.jpg",
+          "sha256": "419a1c0f931e871f0ea355ebce7fc258a3f0e4126660c4c18081ea42c4ed9885",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 37,
+      "local_card": "local/fp_review_current/s04f05_4847_E8.png",
+      "local_card_sha256": "b694c254d83ebfc1ecc6563354327f3e52252c71a018cb7269693acbcd09b9d8"
+    },
+    {
+      "evidence_id": "REVIEW-066",
+      "review_index": 66,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3484 đã có audit Dũng; xe gần và lan can che phần xe xa, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4861",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam01/1616617927000.jpg",
+          "sha256": "dcb6a49a69cd76b2d9230e957bc2007557e3c1540019537104e5b90c0d100fd1",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_04/cameras/cam06/1616617927000.jpg",
+          "sha256": "5ab0fda5df93f35efbb8c4347cc5917267c2d6a59d0021ecf485acca70bed091",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 49,
+      "local_card": "local/fp_review_current/s04f15_4861_E8.png",
+      "local_card_sha256": "81f2fed5d6d14574ca34d16a5784ebc664553a9c0621411f833b69e55f205a4d"
+    },
+    {
+      "evidence_id": "REVIEW-067",
+      "review_index": 67,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3487 đã có audit Dũng; xe gần che phần lớn thân xe xa, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4868",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam05/1616617927000.jpg",
+          "sha256": "00e511311ba19427ccf8475b7f38c1196cc6bae9b8cdb51eb55fa37f92fda068",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 35,
+      "local_card": "local/fp_review_current/s04f15_4868_E8.png",
+      "local_card_sha256": "4b603d472002cd5be85eddc6c5f540fc37b1bbd19e1def0834eb9f00e25a2558"
+    },
+    {
+      "evidence_id": "REVIEW-068",
+      "review_index": 68,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3490 đã có audit Dũng; xe xa sau SUV gần chỉ lộ phần nhỏ, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f15",
+          "box_id": "4874",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617927000.bin",
+        "sha256": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam09/1616617927000.jpg",
+          "sha256": "625511a5ef4bf24ff99d7dd3a64ff5b6d874752e3c552cebebf1f59c0ffffe78",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_04/cameras/cam08/1616617927000.jpg",
+          "sha256": "de4835b6cd02ff6be94ca9e1b68364b915c6de2b184a708b554197f8d08ef472",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 20,
+      "local_card": "local/fp_review_current/s04f15_4874_E8.png",
+      "local_card_sha256": "e5b2c46f45332e1e4cba8715ac51ca6d303fc3806ff715da3ed276a81459d87e"
+    },
+    {
+      "evidence_id": "REVIEW-069",
+      "review_index": 69,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3505 đã có audit Dũng; lan can/xe trước che phần thân, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f25",
+          "box_id": "4891",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617937001.bin",
+        "sha256": "887d8f102e71823633b5d03cdf2fa387551e57ce9a6d088f4a16ba656e889570"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam08/1616617937001.jpg",
+          "sha256": "2a7aa14ee2aa8689e47d15104185bb4cb55f25d3993ff98bf10dbe932550ab7e",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_04/cameras/cam09/1616617937001.jpg",
+          "sha256": "4ed636d404bd8bde5cd71d74c775d8220784178b6b9cb44bd6fc23dc5fc58f76",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 91,
+      "local_card": "local/fp_review_current/s04f25_4891_E8.png",
+      "local_card_sha256": "84e3f040da0a1e95ee257c58c5d33efb58f950dd642df64a30a8e547b3ac4f45"
+    },
+    {
+      "evidence_id": "REVIEW-070",
+      "review_index": 70,
+      "conclusion": "co_co_so_giu",
+      "observation": "Cùng ca K1 #3510 đã có audit Dũng; xe gần chắn xe xa, giữ E8 ở T.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L4_T.csv",
+          "frame": "s04f25",
+          "box_id": "4896",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_04/lidar/1616617937001.bin",
+        "sha256": "887d8f102e71823633b5d03cdf2fa387551e57ce9a6d088f4a16ba656e889570"
+      },
+      "cameras": [
+        {
+          "path": "sequence_04/cameras/cam08/1616617937001.jpg",
+          "sha256": "2a7aa14ee2aa8689e47d15104185bb4cb55f25d3993ff98bf10dbe932550ab7e",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        },
+        {
+          "path": "sequence_04/cameras/cam09/1616617937001.jpg",
+          "sha256": "4ed636d404bd8bde5cd71d74c775d8220784178b6b9cb44bd6fc23dc5fc58f76",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_04/calib.json",
+        "sha256": "f70f549ff3e3a870e0a5b0108d54b0d5a148694d1b4195ee6d355578aed04a5c"
+      },
+      "points_in_box": 64,
+      "local_card": "local/fp_review_current/s04f25_4896_E8.png",
+      "local_card_sha256": "c8a57307b05d0eb066b1e2e52dce53bf2bd49567bcf22471ed39843460b85db7"
+    },
+    {
+      "evidence_id": "REVIEW-071",
+      "review_index": 71,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe phía sau bị hàng cây che phần dưới thân; camera còn thấy mái và LiDAR thấy bề mặt xe. Có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3264",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3264",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam06/1616451347301.jpg",
+          "sha256": "306df7d8981ff47b03f29e8ca6dd11fe604e589d91d334691d6ea8d614684bc3",
+          "sync_error_ms": 0,
+          "camera": "cam06"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451347301.jpg",
+          "sha256": "83770458d315c4c18204f5e682d91d1a3d9bd44ba87470647a007b394e42e75c",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 565,
+      "local_card": "local/fp_review_current/s05f05_3264_E8.png",
+      "local_card_sha256": "b0238d457821e101b31cace4309d270c1c5e833898bdeda2428f67eb747ef4ee"
+    },
+    {
+      "evidence_id": "REVIEW-072",
+      "review_index": 72,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe bạc bị xe buýt và xe gần che một phần; có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3265",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3265",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam09/1616451347301.jpg",
+          "sha256": "b0b778817402237db960cd53541462bd6d7d11049a054766a1ff5014cffa6b0c",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_05/cameras/cam08/1616451347301.jpg",
+          "sha256": "0a991d6e42c153fac84428069fc02cef7415bf759101b6293fbd7cb47f79e3a0",
+          "sync_error_ms": 0,
+          "camera": "cam08"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 120,
+      "local_card": "local/fp_review_current/s05f05_3265_E8.png",
+      "local_card_sha256": "9a52f0507f4414709e1693a9211906d8a95f4cd2468b60abdf65046076d73c9e"
+    },
+    {
+      "evidence_id": "REVIEW-073",
+      "review_index": 73,
+      "conclusion": "chua_du_co_so",
+      "observation": "Mục tiêu ở sau xe van gần và hàng cây, khó tách chắc xe thật tại đúng độ sâu từ hình chiếu; giữ cần xác minh.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3267",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3267",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam05/1616451347301.jpg",
+          "sha256": "83770458d315c4c18204f5e682d91d1a3d9bd44ba87470647a007b394e42e75c",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_05/cameras/cam09/1616451347301.jpg",
+          "sha256": "b0b778817402237db960cd53541462bd6d7d11049a054766a1ff5014cffa6b0c",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 94,
+      "local_card": "local/fp_review_current/s05f05_3267_E8.png",
+      "local_card_sha256": "af45a61a8f1c3520c791d79c3e14c3ef4faea7194d012af370609a6e817352b3"
+    },
+    {
+      "evidence_id": "REVIEW-074",
+      "review_index": 74,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị sedan gần và minibus che một phần, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3271",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3271",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam01/1616451347301.jpg",
+          "sha256": "ad094255184c6a5dac418a3ff0d2ceadf6790ef2e73dee74f7cba91fed74a5a9",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_05/cameras/cam03/1616451347301.jpg",
+          "sha256": "b91f7fb1af568e895596c841222ce30300c39933e86f8acfc32c6625057d56cb",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 16,
+      "local_card": "local/fp_review_current/s05f05_3271_E8.png",
+      "local_card_sha256": "bc2402be044a04c9bda93fcf74b6683496a0d5a527d2d1ad05e5defcb9105bad"
+    },
+    {
+      "evidence_id": "REVIEW-075",
+      "review_index": 75,
+      "conclusion": "chua_du_co_so",
+      "observation": "Chỉ 10 điểm, hình chiếu gần như nằm sau sedan ở trước; chưa chắc vật ở đúng độ sâu, chưa chốt E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3276",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3276",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam01/1616451347301.jpg",
+          "sha256": "ad094255184c6a5dac418a3ff0d2ceadf6790ef2e73dee74f7cba91fed74a5a9",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_05/cameras/cam03/1616451347301.jpg",
+          "sha256": "b91f7fb1af568e895596c841222ce30300c39933e86f8acfc32c6625057d56cb",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 10,
+      "local_card": "local/fp_review_current/s05f05_3276_E8.png",
+      "local_card_sha256": "ae5f033e4cb43536bceb565b9374bb15bafa872f5e8578b5116ce234e70d120f"
+    },
+    {
+      "evidence_id": "REVIEW-076",
+      "review_index": 76,
+      "conclusion": "chua_du_co_so",
+      "observation": "Chỉ 17 điểm, camera chồng xe van gần và nền cây; chưa chứng minh Car ở đúng vị trí hộp, chưa chốt E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f05",
+          "box_id": "3283",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f05",
+          "box_id": "3283",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451347301.bin",
+        "sha256": "f0b8adef738d354441b780ee7812028dabe7fc3845b03c9f028571635d6e8cbd"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam09/1616451347301.jpg",
+          "sha256": "b0b778817402237db960cd53541462bd6d7d11049a054766a1ff5014cffa6b0c",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451347301.jpg",
+          "sha256": "83770458d315c4c18204f5e682d91d1a3d9bd44ba87470647a007b394e42e75c",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 17,
+      "local_card": "local/fp_review_current/s05f05_3283_E8.png",
+      "local_card_sha256": "f904787b931305611cef40e29cab066e7cb928e4b9b7975a7f7aec31afb4f7d3"
+    },
+    {
+      "evidence_id": "REVIEW-077",
+      "review_index": 77,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa sau dải cây và xe gần; phần trên xe/điểm còn thấy hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f15",
+          "box_id": "3289",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f15",
+          "box_id": "3289",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451357301.bin",
+        "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam07/1616451357301.jpg",
+          "sha256": "45f60a067eaf278cc7fcf52019dc35bad310b8103a93ca91d2fcc8ec4b0fec02",
+          "sync_error_ms": 0,
+          "camera": "cam07"
+        },
+        {
+          "path": "sequence_05/cameras/cam01/1616451357301.jpg",
+          "sha256": "9ea5821608a33c8f6edded55c84cd9495d447564d36eb0a98771dce77871032f",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 184,
+      "local_card": "local/fp_review_current/s05f15_3289_E8.png",
+      "local_card_sha256": "517d6f3d0cd1f38bfad81907616478763230a04e393b2d1ab378a7fd14dde321"
+    },
+    {
+      "evidence_id": "REVIEW-078",
+      "review_index": 78,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa sau sedan/minibus gần, có phần thân bị chắn; giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f15",
+          "box_id": "3294",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f15",
+          "box_id": "3294",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451357301.bin",
+        "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam01/1616451357301.jpg",
+          "sha256": "9ea5821608a33c8f6edded55c84cd9495d447564d36eb0a98771dce77871032f",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_05/cameras/cam03/1616451357301.jpg",
+          "sha256": "ff48594d45bae8034c1bba91748136b87dfe86fcefe01824e1bdba83fd3c0c26",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 93,
+      "local_card": "local/fp_review_current/s05f15_3294_E8.png",
+      "local_card_sha256": "ad44457743016f88386152a1313f5d3a171eae9b4a10586eac0b42fdbfe34ab0"
+    },
+    {
+      "evidence_id": "REVIEW-079",
+      "review_index": 79,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe sau hàng cây, phần thấp bị che và chỉ mái/thân trên còn thấy; giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f15",
+          "box_id": "3298",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f15",
+          "box_id": "3298",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451357301.bin",
+        "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam09/1616451357301.jpg",
+          "sha256": "aa09c5f83ed4eca4c7459b67fc4bae88cac1285f5cb9c70c3dc17551eb66883b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451357301.jpg",
+          "sha256": "a6b297f658eef18646b0851bf58a343396e03beb48e70fc5d14b8d4bc669259a",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 112,
+      "local_card": "local/fp_review_current/s05f15_3298_E8.png",
+      "local_card_sha256": "b7701d16efdb41240a137c845dcadf733498257283d8edab83b67b784ce156aa"
+    },
+    {
+      "evidence_id": "REVIEW-080",
+      "review_index": 80,
+      "conclusion": "chua_du_co_so",
+      "observation": "R_OCCLUDED dùng hộp #3295 ở gần để báo 0,88; camera chủ yếu thấy xe gần, chưa đủ phân biệt xe mục tiêu #3299 ở phía sau. Không gọi FP chỉ vì ảnh vùng chiếu có xe rõ.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f15",
+          "box_id": "3299",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f15",
+          "box_id": "3299",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451357301.bin",
+        "sha256": "6f15737a2fc05c10cd4386ca5c2818d7b723f774ddf80cd8ccd517ca22c899d7"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam05/1616451357301.jpg",
+          "sha256": "a6b297f658eef18646b0851bf58a343396e03beb48e70fc5d14b8d4bc669259a",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        },
+        {
+          "path": "sequence_05/cameras/cam09/1616451357301.jpg",
+          "sha256": "aa09c5f83ed4eca4c7459b67fc4bae88cac1285f5cb9c70c3dc17551eb66883b",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 42,
+      "local_card": "local/fp_review_current/s05f15_3299_E8.png",
+      "local_card_sha256": "ec4dbd0be3e6cf99034030733fdfa7e35cdd0d2ffd4e54a6de1b3b19fb260493"
+    },
+    {
+      "evidence_id": "REVIEW-081",
+      "review_index": 81,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa cạnh sedan đen gần chỉ lộ một phần; camera và bề mặt điểm hỗ trợ giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f25",
+          "box_id": "3321",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f25",
+          "box_id": "3321",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451379800.bin",
+        "sha256": "c2c2132c90cfbcf44ff6c627ad3c43883e9949f37262c8d9908ea460057f055f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam09/1616451379800.jpg",
+          "sha256": "dd789cd9731d5c7bfb8ff398220493ab73a1f7a3df3a342a8becc3b3c381c369",
+          "sync_error_ms": 0,
+          "camera": "cam09"
+        },
+        {
+          "path": "sequence_05/cameras/cam05/1616451379800.jpg",
+          "sha256": "f79332d0151da7018f432ad7005f61b1444d52a751df2d867b4e1fc7f6ecac1e",
+          "sync_error_ms": 0,
+          "camera": "cam05"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 49,
+      "local_card": "local/fp_review_current/s05f25_3321_E8.png",
+      "local_card_sha256": "bb251c6504df7907609010c846b72081c47cf615b2009ace4dbff7177411edcb"
+    },
+    {
+      "evidence_id": "REVIEW-082",
+      "review_index": 82,
+      "conclusion": "chua_du_co_so",
+      "observation": "Chỉ 17 điểm, vùng chiếu nằm sau sedan gần; chưa chắc vật ở đúng độ sâu để chốt E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f25",
+          "box_id": "3330",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f25",
+          "box_id": "3330",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451379800.bin",
+        "sha256": "c2c2132c90cfbcf44ff6c627ad3c43883e9949f37262c8d9908ea460057f055f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam01/1616451379800.jpg",
+          "sha256": "e15298294664b643be093c539a9c5f4d55e8baa0b98861f3f369da4ea020cb2b",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_05/cameras/cam03/1616451379800.jpg",
+          "sha256": "532cfd9bf99e783f5331949baec1e408f8b812159a858e9d30608d02087da0f4",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 17,
+      "local_card": "local/fp_review_current/s05f25_3330_E8.png",
+      "local_card_sha256": "921f1905e0f359e59ec17c0e000c8b74be88eb86282a70865f4d73cfebadf325"
+    },
+    {
+      "evidence_id": "REVIEW-083",
+      "review_index": 83,
+      "conclusion": "co_co_so_giu",
+      "observation": "Xe xa bị các xe gần che một phần ở giao lộ, có cơ sở giữ E8.",
+      "reviewer": "Codex camera/LiDAR review; awaiting group sign-off",
+      "group_approved_by": null,
+      "cases": [
+        {
+          "snapshot": "r1_L5_K1.csv",
+          "frame": "s05f25",
+          "box_id": "3340",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        },
+        {
+          "snapshot": "r1_L5_T.csv",
+          "frame": "s05f25",
+          "box_id": "3340",
+          "ma_loi": "E8",
+          "luat": "R_OCCLUDED"
+        }
+      ],
+      "lidar": {
+        "path": "sequence_05/lidar/1616451379800.bin",
+        "sha256": "c2c2132c90cfbcf44ff6c627ad3c43883e9949f37262c8d9908ea460057f055f"
+      },
+      "cameras": [
+        {
+          "path": "sequence_05/cameras/cam01/1616451379800.jpg",
+          "sha256": "e15298294664b643be093c539a9c5f4d55e8baa0b98861f3f369da4ea020cb2b",
+          "sync_error_ms": 0,
+          "camera": "cam01"
+        },
+        {
+          "path": "sequence_05/cameras/cam03/1616451379800.jpg",
+          "sha256": "532cfd9bf99e783f5331949baec1e408f8b812159a858e9d30608d02087da0f4",
+          "sync_error_ms": 0,
+          "camera": "cam03"
+        }
+      ],
+      "calibration": {
+        "path": "sequence_05/calib.json",
+        "sha256": "18ab33ec3dcea83c04b29e82140f93d38fa74e4ec24b84f1a5cb53650a0345f7"
+      },
+      "points_in_box": 30,
+      "local_card": "local/fp_review_current/s05f25_3340_E8.png",
+      "local_card_sha256": "863b20719aa6c22e57632e60160c58e68f2cc229b02702b05c5f217c72b86cc6"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "reference": "official audit, not exhaustive Gold",
+  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
+  "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+  "profile": "conservative",
+  "max_distance_m": 50,
+  "key": [
+    "snapshot",
+    "frame",
+    "box_id",
+    "ma_loi"
+  ],
+  "total": {
+    "scope": "L1-L5",
+    "audit_comparable": 56,
+    "flags": 161,
+    "TP_audit": 23,
+    "FN_audit": 33,
+    "unmatched_flags": 138,
+    "FP_verified": null,
+    "precision_min": 0.14285714285714285,
+    "recall_audit": 0.4107142857142857,
+    "FP_verified_min": 4
+  },
+  "by_part": [
+    {
+      "scope": "L1",
+      "audit_comparable": 22,
+      "flags": 53,
+      "TP_audit": 7,
+      "FN_audit": 15,
+      "unmatched_flags": 46,
+      "FP_verified": null,
+      "precision_min": 0.1320754716981132,
+      "recall_audit": 0.3181818181818182,
+      "FP_verified_min": 2
+    },
+    {
+      "scope": "L2",
+      "audit_comparable": 0,
+      "flags": 4,
+      "TP_audit": 0,
+      "FN_audit": 0,
+      "unmatched_flags": 4,
+      "FP_verified": null,
+      "precision_min": 0.0,
+      "recall_audit": null,
+      "FP_verified_min": 0
+    },
+    {
+      "scope": "L3",
+      "audit_comparable": 10,
+      "flags": 24,
+      "TP_audit": 3,
+      "FN_audit": 7,
+      "unmatched_flags": 21,
+      "FP_verified": null,
+      "precision_min": 0.125,
+      "recall_audit": 0.3,
+      "FP_verified_min": 2
+    },
+    {
+      "scope": "L4",
+      "audit_comparable": 24,
+      "flags": 40,
+      "TP_audit": 13,
+      "FN_audit": 11,
+      "unmatched_flags": 27,
+      "FP_verified": null,
+      "precision_min": 0.325,
+      "recall_audit": 0.5416666666666666,
+      "FP_verified_min": 0
+    },
+    {
+      "scope": "L5",
+      "audit_comparable": 0,
+      "flags": 40,
+      "TP_audit": 0,
+      "FN_audit": 0,
+      "unmatched_flags": 40,
+      "FP_verified": null,
+      "precision_min": 0.0,
+      "recall_audit": null,
+      "FP_verified_min": 0
+    }
+  ],
+  "FP_definition": "A raised flag verified as incorrect by camera/LiDAR review. Unmatched audit flags have not yet been verified and must not all be called FP.",
+  "proxy_if_audit_assumed_complete": {
+    "TP": 23,
+    "FP_proxy": 138,
+    "FN": 33,
+    "assumption": "Treat the audit as exhaustive. This assumption is not verified; the reported precision remains a lower bound."
+  },
+  "excluded_audit": [
+    {
+      "snapshot": "r1_L3_K1.csv",
+      "frame": "s03f45",
+      "box_id": "5067",
+      "ma_loi": "E3",
+      "reason": "outside_50m"
+    },
+    {
+      "snapshot": "r1_L4_K1.csv",
+      "frame": "s04f25",
+      "box_id": "missing_Cyclist_01",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_cuboid"
+    }
+  ],
+  "in_scope_including_E5": {
+    "TP": 23,
+    "FN_including_missing_object": 34,
+    "audit_errors": 57,
+    "coverage": 0.40350877192982454
+  },
+  "review_status": "All 138 unmatched flags visually triaged in 83 scene/error cases. Four E3 flags on two targets judged FP; group sign-off pending; unresolved cases retained.",
+  "visual_review_summary": "fp_review_summary_r1.json"
+}
