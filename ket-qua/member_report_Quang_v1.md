@@ -23,7 +23,7 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 ## Bàn giao và các lượt còn lại
 
 - Đã tạo `r2_L2_K1.csv` và `r2_L2_K2.csv` bằng cách sao nguyên `r2_L2_T.csv` theo yêu cầu người dùng. Ba file cùng 55 hộp và giống từng byte, không phát sinh chỉnh sửa nhãn.
-- Lịch quy định Hương K1, Trại K2. Hai file vừa tạo là bản sao giữ nguyên kết quả, không phải bằng chứng về lượt kiểm mới của Hương/Trại; chưa có audit vòng 2 tương ứng để tính kết quả kiểm hoặc mức cải thiện.
+- Theo xác nhận Quang chuyển lại trong phiên làm việc: Hương đã kiểm K1, Trại đã kiểm K2 và xác nhận giữ nguyên kết quả L2 vòng 2. Hai snapshot tương ứng đều có 55 hộp, không thay đổi so với bản T. Nguồn xác nhận là thông báo của Quang; không bổ sung thời gian, thao tác hoặc phát hiện lỗi ngoài nội dung đã được thông báo.
 - Quang là K1 L5 và K2 L1 ở vòng 2; chưa có kết quả thực tế để tự ghi đã xong.
-- Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Chưa có số đo vòng 2 cùng định nghĩa để tính mức cải thiện.
+- Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Xác nhận giữ nguyên L2 không thay cho số đo lượt Quang kiểm K1 L5 ở vòng 2, nên chưa tính mức cải thiện cá nhân từ xác nhận này.
 - Cần Hương bàn giao ghi chú cho chênh lệch 9 hộp và nhóm thống nhất mốc áp dụng guideline. Chưa chạy QC mới theo yêu cầu không kiểm thêm của người dùng.
