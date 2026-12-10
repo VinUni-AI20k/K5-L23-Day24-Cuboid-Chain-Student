@@ -1,0 +1,37 @@
+{
+  "sources": [
+    {
+      "source": "previous_local_merged_audit",
+      "rows": 23,
+      "sha256": "b7ded8fc1a75be1a6358316b982194e1feff6e492c54ee1da02bb2096ed7e426"
+    },
+    {
+      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/audit_log_r1_Hung.csv",
+      "rows": 5,
+      "sha256": "009858b20dfdd49e10d251772e69c151a4a9950101b30b28e281037fc6b4ab9d"
+    },
+    {
+      "source": "c9d04d688952d5bd9651e06dfa77ced9c6d604b1:ket-qua/audit_log_r1.csv",
+      "rows": 8,
+      "sha256": "b42f75830de5d020e5598992e550a2d086de4215e36381ffb4043dda5bc40714",
+      "format_repairs": {
+        "action": "Add missing closing quote to ghi_chu, without changing field values",
+        "source_lines": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      }
+    }
+  ],
+  "deduplicated_rows": 34,
+  "merged_sha256": "5c06ab173ec5bf2942e334e31a0c523e28487a708650163d1d8d9007a5556ca5",
+  "publication_note_cleanup": {
+    "rows": 11,
+    "action": "Replace opaque private-chat reference prefix in notes with a supplied-audit attribution; preserve observation text and all measurement fields",
+    "previous_merged_sha256": "a61c4852dcc814d2bd715c3fc53b44faf0443e16057ac6dba578e9e597eaf3b9"
+  }
+}
