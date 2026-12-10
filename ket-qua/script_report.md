@@ -92,6 +92,37 @@ R_OCCLUDED bắt **20/33 = 60,61%** số E8 trong audit. Các ca khớp theo ph�
 
 `scripts/audit_report.py` cũng đã chạy trên nguyên 58 dòng và lưu `audit_report_r1.json`. Công cụ này thống kê nguồn lỗi tác giả và lỗi còn sau K1, không lọc 50 m; vì vậy số liệu đó không dùng thay mẫu số 56 của phép đo QC.
 
+## 4a. TP, FP và FN theo phần việc
+
+Trong phép đối chiếu này, TP là cờ trùng khóa `(snapshot, frame, ID, mã lỗi)` với audit; FN là lỗi audit có cuboid trong 50 m nhưng không được cắm cờ. FP thật phải là cờ đã được kiểm bằng camera/LiDAR và xác nhận sai. Chưa có số FP thật của toàn bộ bộ đo, nên để `FP_verified=null`, không ghi bằng 0.
+
+| Phần | Audit đo được | Cờ | TP theo audit | FN theo audit | Cờ chưa khớp | Precision tối thiểu | Recall theo audit |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| L1 | 22 | 53 | 7 | 15 | 46 | 13,21% | 31,82% |
+| L2 | 0 | 4 | 0 | 0 | 4 | 0,00% | null |
+| L3 | 10 | 24 | 3 | 7 | 21 | 12,50% | 30,00% |
+| L4 | 24 | 40 | 13 | 11 | 27 | 32,50% | 54,17% |
+| L5 | 0 | 40 | 0 | 0 | 40 | 0,00% | null |
+| L1-L5 | 56 | 161 | 23 | 33 | 138 | 14,29% | 41,07% |
+
+Hai số trong ảnh phân công, **13,21% precision và 31,82% recall**, là kết quả riêng L1: 7/53 và 7/22. Số tổng L1–L5 là 23/161 và 23/56. Không gộp hoặc lấy trung bình các phần trăm theo phần.
+
+L2/L5 không có lỗi trong audit cung cấp, nên recall là `null`. Precision tối thiểu bằng 0 theo audit không có nghĩa toàn bộ cờ của hai phần này là sai. Nếu tạm giả định audit đầy đủ, có thể gọi 138 cờ chưa khớp là FP đối chiếu; giả định này chưa được xác minh nên báo cáo không gọi đó là FP đã xác nhận. TN không xác định vì chưa có tập nhãn đúng/sai đầy đủ cho từng cặp cuboid/mã lỗi.
+
+Các bảng có thể kiểm từng dòng:
+
+- `qc_metrics_by_part_r1.csv` và `qc_confusion_r1.json`: số đếm và định nghĩa.
+- `qc_missed_audit_r1.csv`: 33 FN theo audit. E5 chưa có cuboid được báo riêng; tính cả ca này trong 50 m thì có 34 ca bỏ sót trên 57 lỗi.
+- `qc_unmatched_review_r1.csv`: 138 cờ chưa khớp, khởi tạo trạng thái `cho_kiem`. Mở đúng snapshot ghi ở từng dòng, đối chiếu camera/LiDAR, điền `ket_luan` là `co_dung` hoặc `co_nham`, kèm bằng chứng và người kiểm trong ghi chú. Không lấy việc cờ vắng trong audit làm bằng chứng cờ nhầm.
+
+Ví dụ mở các cờ chưa khớp trên đúng bản K1 L1:
+
+```powershell
+py -3.13 -X utf8 scripts/bev_viz.py ket-qua/qc_unmatched_review_r1.csv --snapshot local/qc_inputs/r1_official_a7740c4/r1_L1_K1.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --checks ket-qua/checks.py --out local/qc_review/r1_L1_K1
+```
+
+Giữ ảnh VF/BEV cục bộ. Những cờ đúng mới xác minh cần được chủ audit bổ sung vào bản audit tiếp theo rồi đo lại, ghi rõ đổi phiên bản dữ liệu đối chiếu.
+
 ## 5. Ví dụ kiểm chứng
 
 `qc_examples.csv` giữ ba E8 L1 K1 `s01f45 #4737`, `#4744`, `#4761`: audit Trại ghi đã sửa, K1 có occluded=0 và K2 có occluded=1. Bổ sung ba ca khớp audit chính thức ở L4 K1:
@@ -144,3 +175,9 @@ Mốc chạy: Python 3.13, NumPy 2.5.2. JSON nguyên bản công cụ làm tròn
 Đã kiểm cấu trúc CSV, vai theo lịch, không trùng khóa audit, 8 dòng cá nhân Trại trùng bản đã bàn giao, nguồn PL/T đủ, hash đầu vào, frame/ID theo đúng lượt và đối chiếu độc lập số khớp/cờ từ CSV với JSON. Chạy lại cả `script_eval.py` và `audit_report.py` trên dữ liệu thật. Code QC và nhãn không đổi trong lần cập nhật này.
 
 Hồ sơ này là kết quả **vòng 1 trên audit chính thức**. Nhóm giữ nguyên guideline vòng 1, phạm vi 50 m cho các lượt tiếp theo theo xác nhận của Trại. Chưa có số đo vòng 2 trong báo cáo này. Mục tiêu cá nhân vẫn là rà cả bật/tắt sai occluded, lấy mốc 6/62 hộp E8 trên L3 T (9,68%) và đo lại cùng phạm vi khi có snapshot/audit vòng 2 thực tế.
+
+## 8. Bàn giao script thống nhất cho vòng 2
+
+Hướng dẫn dùng chung cho cả năm thành viên, cấu hình khóa `conservative`, lệnh chạy theo vai và cách ghi `co_bi_script_co` nằm trong `qc_round2_handoff.md`. `checks.py` và `qc_handoff.py` giữ nguyên. Hồ sơ đã chuẩn bị trên nhánh `trai`, cần nhóm review/merge trước khi tất cả cùng dùng. Chưa có bằng chứng cả nhóm đã chạy QC trên snapshot vòng 2 thực tế.
+
+Kiểm tra gói bàn giao bổ sung: `py -3.13 -X utf8 -m unittest discover -s tests -v` đạt **27/27** kiểm thử có sẵn. Đã đối chiếu các bảng theo phần với tổng 23 TP, 33 FN và 138 cờ chưa khớp; các dòng chờ kiểm chưa được gán kết luận FP.
