@@ -50,4 +50,4 @@ Cờ script là gợi ý để kiểm trên đúng snapshot/frame/ID. Không dù
 | K1 · vòng 2 | L3 | Chờ bản T vòng 2 của Trường |
 | K2 · vòng 2 | L4 | Chờ K1 vòng 2 của Núi |
 
-Kiểm tra kết nối tới CVAT local ở cổng 8080 và 8094 không thành công trong phiên làm việc này. Vì quy trình yêu cầu reviewer thao tác trên CVAT của tác giả, lượt L4 K1 chưa được ghi là hoàn tất. Mosaic ngoại tuyến lưu trong `local/` để chuẩn bị đối chiếu, không đưa ảnh vào fork.
+CVAT 2.83 của Phong hiện đã chạy ở cổng 8080; task 107 có đúng sáu frame L1. Đối chiếu chỉ đọc cho thấy live task có 72 shape so với 142 hàng trong `r1_L1_T.csv`: 71 ID trùng, 1 shape mới và 1 shape thay đổi. Bản live được giữ riêng trong `local/`; chưa xác định đây là lượt K1 hay một bản đang làm dở, nên chưa xuất thành snapshot K1 và không ghi đè snapshot T. CVAT trên máy Trường (URL cổng 8094 trong ghi chú bàn giao L3) không truy cập được từ phiên này; task L4 trên máy Long cũng chưa được kiểm tra trực tiếp. Lượt L4 K1 vì vậy chưa hoàn tất trên CVAT của Long. Mosaic ngoại tuyến chỉ dùng để chuẩn bị rà, không đưa ảnh vào fork.
