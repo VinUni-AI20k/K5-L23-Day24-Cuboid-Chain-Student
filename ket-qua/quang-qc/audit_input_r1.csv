@@ -1,0 +1,13 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L4,s04f05,4837,Car,Huong,Hung,2,E6,chinh,co,PL,"hop ma Car tai (30.50, 32.61) khong co vat the that tren LiDAR/camera [R-NHOM-07]; da xoa"
+1,L3,s03f05,5023,Cyclist,Trai,Hung,3,E6,chinh,co,PL,"hop ma Cyclist tai (-8.44, -37.35) khong co nguoi/xe tren LiDAR/camera [R-NHOM-07]; da xoa"
+1,L3,s03f25,5050,Pedestrian,Trai,Hung,3,E6,chinh,co,PL,"hop ma Pedestrian tai (30.23, 23.96) khong co nguoi di bo tren LiDAR/camera [R-NHOM-07]; da xoa"
+1,L3,s03f45,5067,Bus,Trai,Hung,3,E3,chinh,co,T,"hop Bus tai (2.88, -64.75) hep ngang va lech tam 0.32m [R-NHOM-06]; da noi rong tu 3.00m len 3.43m va can lai tam"
+1,L3,s03f55,5078,Bus,Trai,Hung,3,E2,chinh,co,T,"day hop Bus tai (17.40, 12.60) cao hon mat duong 0.33m o view Side [R-NHOM-04]; da ha day cham mat duong (h 3.12m->3.45m)"
+1,L3,s03f05,5176,Car,Trai,Huong,2,E8,nhe,co,T,Car cach 17.0 m; K1 bat co occluded (T=0 -> K1=1) (ID 5024 trong task 46)
+1,L3,s03f15,5188,Car,Trai,Huong,2,E8,nhe,co,PL,Car cach 28.5 m; K1 bat co occluded (T=0 -> K1=1) (ID 5034 trong task 46)
+1,L3,s03f15,5191,Car,Trai,Huong,2,E8,nhe,co,PL,Car cach 36.7 m; K1 bat co occluded (T=0 -> K1=1) (ID 5036 trong task 46)
+1,L3,s03f25,5208,Car,Trai,Huong,2,E8,nhe,co,T,Car cach 24.9 m; K1 bo co occluded (T=1 -> K1=0) (ID 5048 trong task 46)
+1,L3,s03f25,5224,Car,Trai,Huong,2,E8,nhe,co,T,Car cach 27.0 m; K1 bo co occluded (T=1 -> K1=0) (ID 5049 trong task 46)
+1,L3,s03f45,5283,Car,Trai,Huong,2,E8,nhe,co,T,Car cach 21.8 m; K1 bat co occluded (T=0 -> K1=1) (ID 5060 trong task 46)
+1,L3,s03f55,5356,Pedestrian,Trai,Huong,2,E6,chinh,co,PL,"Pedestrian cach 30.9 m (x=30.86, y=1.20); r1_L3_T co hop, K1 xoa (ID 5077 trong task 46); khong chong hop nao (IoU 0), trong 50 m, khong trung. nguon_loi goi y: r0_L3 IoU 1.00, giong het T"

@@ -1,0 +1,22 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f15,4658,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 3.2036 -> 3.2031; y: 1.2581 -> 1.3281; l: 4.5490 -> 4.4090. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f15,4665,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: z: -1.5011 -> -1.3869; h: 1.7358 -> 1.5074. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f25,4690,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 22.5266 -> 22.5003; y: -7.4306 -> -7.4864; l: 4.6004 -> 4.7237. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f25,4696,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 17.2359 -> 17.1233; y: -1.7122 -> -1.3818; z: -1.1441 -> -1.1235; l: 3.6415 -> 3.8065; h: 1.5674 -> 1.6086; yaw: 1.5673 -> 1.5910. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f25,4697,Car,Dung,Quang,2,,,co,,ID có trong r1_L1_T.csv nhưng không còn trong r1_L1_K1.csv; vị trí T (10.829; -14.835; -1.287) m. Cần xác nhận lý do xóa và mã lỗi.
+1,L1,s01f25,4700,Cyclist,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 33.2288 -> 33.1201; y: 4.1024 -> 4.1558; z: -1.4570 -> -1.4328; l: 1.9285 -> 1.6863; h: 1.8404 -> 1.7920. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f25,4709,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: -45.8567 -> -45.7902; y: -1.3341 -> -0.8203; w: 1.6888 -> 1.7288; h: 1.5184 -> 1.7182. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f35,4713,Truck,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: z: -0.3426 -> -0.1422; h: 2.6635 -> 2.2628. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f35,4716,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 2.6267 -> 2.7527; y: 20.5974 -> 21.2522. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f45,4738,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: -2.8832 -> -2.9579; y: 13.3261 -> 13.4020; yaw: 4.7278 -> 4.7043. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f45,4741,Cyclist,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: -9.5333 -> -9.5356; y: 14.2465 -> 14.1335; l: 1.9828 -> 1.7568. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f45,4744,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: yaw: 1.5520 -> 4.6024. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f45,4757,Car,Dung,Quang,2,,,co,,ID có trong r1_L1_T.csv nhưng không còn trong r1_L1_K1.csv; vị trí T (0.145; -1.363; -1.208) m. Cần xác nhận lý do xóa và mã lỗi.
+1,L1,s01f45,4761,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: -0.0737 -> 0.1224; y: -19.8110 -> -20.6463. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4774,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: z: -0.8707 -> -0.9677; h: 1.4741 -> 1.6681. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4775,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: z: -0.8739 -> -0.9122; h: 1.4550 -> 1.5316. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4777,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: z: -1.0150 -> -1.1026; h: 1.6639 -> 1.4888. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4778,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 2.5228 -> 2.3836; y: 39.0061 -> 38.9204; z: -1.0002 -> -1.1219; l: 4.7003 -> 4.5381; w: 1.8365 -> 2.1204; h: 1.5412 -> 1.2979. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4780,Car,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: 6.0682 -> 6.0841; y: -28.2175 -> -28.4677; z: -0.7023 -> -0.8590; l: 3.7021 -> 3.7805; h: 1.4889 -> 1.1754. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4782,Cyclist,Dung,Quang,2,,,co,,"Đối chiếu T -> K1: x: -10.4370 -> -10.4522; y: -37.1018 -> -36.8545; z: -0.6760 -> -0.6985; l: 1.6883 -> 1.1927; h: 1.7121 -> 1.6670. Thay đổi có trên snapshot; cần người kiểm xác nhận mã lỗi, mức và dấu hiệu quan sát."
+1,L1,s01f55,4786,Car,Dung,Quang,2,,,co,,ID có trong r1_L1_T.csv nhưng không còn trong r1_L1_K1.csv; vị trí T (-0.036; 0.613; -0.847) m. Cần xác nhận lý do xóa và mã lỗi.
