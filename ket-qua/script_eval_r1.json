@@ -187,5 +187,9 @@
       "nguoi_kiem": "Quang"
     }
   ],
-  "ghi_chu": "Seven-rule main source, conservative profile. Precision is the minimum confirmed by supplied audit. Four audit source attributions remain pending; no Gold used."
+  "ghi_chu": "Seven-rule main source, conservative profile. Precision is the minimum confirmed by supplied audit. Four audit source attributions remain pending; no Gold used.",
+  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
+  "audit_status": "trial_before_Hung_official_aggregation",
+  "official_group_audit_owner": "Hung",
+  "personal_audit_file": "audit_r1_Trai.csv"
 }

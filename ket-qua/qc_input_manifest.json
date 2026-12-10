@@ -56,5 +56,9 @@
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
       "cuboid_trong_50m": 75
     }
-  }
+  },
+  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
+  "audit_status": "trial_before_Hung_official_aggregation",
+  "official_group_audit_owner": "Hung",
+  "personal_audit_file": "audit_r1_Trai.csv"
 }

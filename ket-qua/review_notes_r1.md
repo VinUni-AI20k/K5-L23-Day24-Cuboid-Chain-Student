@@ -21,7 +21,7 @@ Theo xác nhận của Trại, đã kiểm đủ 6 frame L2 và chưa phát hi�
 | s02f55 | 6 |
 | **Tổng** | **46** |
 
-Không thêm dòng lỗi cho lượt kiểm này vào `audit_log_r1.csv`, vì nhật ký ghi mỗi lỗi tìm được thành một dòng. Ghi chú này lưu bằng chứng bàn giao cho lượt không phát hiện lỗi.
+Không thêm dòng lỗi cho lượt kiểm này vào audit cá nhân `audit_r1_Trai.csv`, vì nhật ký ghi mỗi lỗi tìm được thành một dòng. Ghi chú này lưu bằng chứng bàn giao cho lượt không phát hiện lỗi.
 
 Lượt tiếp theo: Hương kiểm K2 trên máy tác giả Quang, lưu và xuất `r1_L2_K2.csv`; ghi các lỗi tìm được vào audit với lượt 3.
 
@@ -30,7 +30,7 @@ Lượt tiếp theo: Hương kiểm K2 trên máy tác giả Quang, lưu và xu�
 - Tác giả: Dũng (`Dung`); K1: Quang; K2: Trại (`Trai`).
 - Vòng: 1; lượt kiểm của Trại: 3.
 - Snapshot bàn giao: `snapshots/r1_L1_K2.csv`, 98 cuboid, đủ 6 frame L1.
-- Nhật ký: `audit_log_r1.csv` giữ dòng L4 của Hùng trên main và ghép 22 dòng từ file người dùng cung cấp: 14 dòng K1 của Quang kiểm Dũng, 8 dòng K2 của Trại kiểm Dũng.
+- Audit cá nhân bàn giao Hùng: `audit_r1_Trai.csv`, chỉ 8 dòng K2 do Trại kiểm Dũng. Bảng 34 dòng từng dùng đo thử được lưu riêng ở `measurement_inputs/r1/audit_log_r1_trial.csv`.
 
 ### Các ca E8 trong hồ sơ K2 của Trại
 
@@ -59,6 +59,6 @@ Phần L2 của Quang vẫn giữ kết quả: Trại kiểm K1, chưa phát hi�
 
 ## Cập nhật số liệu nhóm sau khi bổ sung K1
 
-- Audit hiện có 34 dòng sau khi ghép nhật ký Hùng và Hương, giữ các dòng Trại đã cung cấp và loại dòng trùng.
+- Bảng đo thử có 34 dòng ở `measurement_inputs/r1/audit_log_r1_trial.csv`; audit chung chính thức do Hùng tổng hợp từ các file cá nhân. Không gom bảng đo thử này lần nữa vào audit chung.
 - Đã có đủ 10 snapshot T/K1 để đo vòng 1 qua các nhánh main/huong/quang; chưa đồng nghĩa toàn bộ hồ sơ hai vòng đã đầy đủ.
 - Nguồn và chuẩn hóa CSV xem audit_sources_r1.json; kết quả hiện hành xem script_report.md và script_eval_r1.json. Báo cáo bàn giao chỉ dùng bản 7 luật trên main; số đo hiện hành ở script_eval_r1.json và flags_eval_r1.csv.

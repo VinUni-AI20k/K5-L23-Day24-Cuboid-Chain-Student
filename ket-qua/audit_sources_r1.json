@@ -33,5 +33,9 @@
     "rows": 11,
     "action": "Replace opaque private-chat reference prefix in notes with a supplied-audit attribution; preserve observation text and all measurement fields",
     "previous_merged_sha256": "a61c4852dcc814d2bd715c3fc53b44faf0443e16057ac6dba578e9e597eaf3b9"
-  }
+  },
+  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
+  "audit_status": "trial_before_Hung_official_aggregation",
+  "official_group_audit_owner": "Hung",
+  "personal_audit_file": "audit_r1_Trai.csv"
 }

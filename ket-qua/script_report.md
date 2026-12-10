@@ -1,6 +1,8 @@
-# Báo cáo script QC vòng 1 · Trại · Day 24
+# Báo cáo đo thử script QC vòng 1 · Trại · Day 24
 
 Ngày lập: 2026-12-10. Người tổng hợp và đo: Trại (`Trai`).
+
+**Trạng thái: đo thử trên bảng audit tạm, chờ audit tổng hợp chính thức do Hùng chốt.** Trại bàn giao audit cá nhân qua `audit_r1_Trai.csv`; sau khi Hùng đẩy audit nhóm lên Git, lấy đúng bản đó về, chạy lại script và cập nhật report. Các số bên dưới giữ nguyên cho bộ đầu vào đo thử đã ghi hash.
 
 ## 1. Mã nguồn và kết quả
 
@@ -17,7 +19,7 @@ Báo cáo dùng đúng **7 luật trong `ket-qua/checks.py` trên main**, mốc 
 
 Đây là số đo đối chiếu audit nhóm cung cấp, chưa phải Gold. Cờ không khớp audit cần mở lại để xác minh; không mặc định cả 151 cờ còn lại đều sai. Kết quả chưa đủ để dùng script tự sửa, xóa nhãn hoặc nghiệm thu cả lô.
 
-Tệp đi kèm: `script_eval_r1.json`, `flags_eval_r1.csv`, `audit_log_r1.csv`, `audit_sources_r1.json`, `qc_input_manifest.json`, `qc_examples.csv`, `review_notes_r1.md`.
+Tệp đi kèm: `script_eval_r1.json`, `flags_eval_r1.csv`, `measurement_inputs/r1/audit_log_r1_trial.csv`, `audit_sources_r1.json`, `qc_input_manifest.json`, `qc_examples.csv`, `review_notes_r1.md`.
 
 ## 2. Bảy luật đang đo
 
@@ -119,7 +121,7 @@ Chạy từ gốc repo, dùng đúng dữ liệu VF và 10 snapshot trong nhánh
 ```powershell
 $env:PYTHONUTF8 = "1"
 $env:QC_PROFILE = "conservative"
-py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --round 1 --flags-out ket-qua/flags_eval_r1.csv --out local/script_eval_r1_recheck.json
+py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/measurement_inputs/r1/audit_log_r1_trial.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --round 1 --flags-out ket-qua/flags_eval_r1.csv --out local/script_eval_r1_recheck.json
 ```
 
 Lệnh trên ghi JSON kiểm lại vào local để không ghi đè các trường nguồn/hash đã bổ sung trong báo cáo JSON. So sánh số đếm 33 lỗi đối chiếu được, 10 khớp, 161 cờ và các bảng theo mã/luật.
