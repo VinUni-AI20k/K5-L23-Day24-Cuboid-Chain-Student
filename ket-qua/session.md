@@ -1,7 +1,7 @@
 # Session · Day 24
 
-- Mã nhóm:
-- SEED (coach cấp):
+- Mã nhóm: NHOMNHONHO
+- SEED (coach cấp): sequence_01
 - SHA256 danh sách frame: `ddc8a284a00fb9393d3d4f819728642afaccae6f5b594d6d074d7f2215004b40`
 
 ## Thành viên và vai
