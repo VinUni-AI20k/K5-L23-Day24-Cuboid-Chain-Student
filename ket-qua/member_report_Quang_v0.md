@@ -32,4 +32,4 @@ Vòng 2 Quang kiểm K1 L5 thay vì L1, K2 là Dũng thay vì Trại. Khác ph�
 
 Trại xác nhận K1 L2 gồm 46 hộp và chưa phát hiện lỗi. Đã phục hồi đúng bản được dẫn trong review_notes_r1.md: commit 9b5ec42d2a7736c20ac7120dcf8f112d65390606, SHA256 2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76. Các bản bị gộp 55/101 hộp không dùng làm bằng chứng lượt K1 này; bản trước khi sửa giữ ở local và trong lịch sử Git.
 
-Chưa có r1_L2_K2.csv trên các nhánh remote được kiểm tra. Cần Hương gửi snapshot K2, task nguồn và audit/ghi nhận không phát hiện lỗi. Không tự đổi tên K1 thành kết quả K2.
+Đã nhận r1_L2_K2.csv từ Hương tại nhánh huong a852595: 55 hộp/6 frame. Có 46 cặp khớp hình học với K1 và 9 hộp bổ sung; đã lập bảng đối chiếu, chờ ghi chú bàn giao cho chênh lệch này. Bản xuất phát vòng 2 đã cập nhật theo K2 mới nhận.
