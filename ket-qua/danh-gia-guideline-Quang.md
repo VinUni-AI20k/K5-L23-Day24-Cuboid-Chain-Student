@@ -44,7 +44,7 @@ E5 gần xe và E1 ngược đầu cần ưu tiên vì mức nặng, dù số d�
 | DX-QUANG-02: ghi căn cứ occluded | Ưu tiên cao nhất theo tần suất 33 dòng E8. V1 đã phân biệt che khuất và thưa điểm. | Kiểm đủ 19 ca E8 L4 chưa sửa; đo số ca E8 còn lại trên cùng bộ hộp trước/sau. |
 | DX-QUANG-03: ghi z/h trước và sau | Phù hợp với E2/E3 cùng xuất hiện ở một số hộp. V1 đã yêu cầu kiểm cả đáy và nóc. | Rà lại 2 ca E2 L4 chưa sửa, ghi khoảng hở đáy theo mặt đường cục bộ; không tự coi thay đổi kích thước là sửa đúng. |
 
-Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và changelog v1. Hồ sơ vẫn cần nhóm thống nhất mốc áp dụng và đơn đổi yêu cầu của Coach nếu có. Việc Quang chốt đề xuất không thay cho xác nhận từng ca nhãn của các người kiểm.
+Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và changelog v1. Quang đã chuyển lại xác nhận cả nhóm thống nhất dùng v1; mốc triển khai cụ thể và đơn đổi yêu cầu của Coach (nếu có) chưa được cung cấp. Việc Quang chốt đề xuất không thay cho xác nhận từng ca nhãn của các người kiểm.
 
 ## Phần nên bổ sung trước khi bắt đầu vòng 2
 

@@ -26,7 +26,7 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 - Theo xác nhận Quang chuyển lại trong phiên làm việc: Hương đã kiểm K1, Trại đã kiểm K2 và xác nhận giữ nguyên kết quả L2 vòng 2. Hai snapshot tương ứng đều có 55 hộp, không thay đổi so với bản T. Nguồn xác nhận là thông báo của Quang; không bổ sung thời gian, thao tác hoặc phát hiện lỗi ngoài nội dung đã được thông báo.
 - Đã nhận r2_L5_T.csv thật của Hùng ở commit 547d4d6, 68 hộp/6 frame. Bản r2_L5_K1.csv được chuẩn bị giữ nguyên T theo yêu cầu Quang; khác bản nháp 75 hộp lấy từ vòng 1 trước đó. Đã xem hai cờ trên hộp #3266 bằng camera/LiDAR và giữ hình học chờ phân xử; chưa kết luận không còn lỗi. L1 K1 đã được Quang chuyển lại xác nhận Trại giữ nguyên 98 hộp; đã có bản r2_L1_K2.csv giữ nguyên K1 theo yêu cầu Quang.
 - Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Xác nhận giữ nguyên L2 không thay cho số đo lượt Quang kiểm K1 L5 ở vòng 2, nên chưa tính mức cải thiện cá nhân từ xác nhận này.
-- Audit tổng hợp mới đã có 9 dòng E5 L2 K2 của Hương (3 nặng, 6 chính), ghi đã sửa và khớp 9 hộp bổ sung. Quang đã xác nhận dùng guideline v1; dấu phiên bản ở guideline_confirmation_Quang.md, cần đồng bộ với ghi chú v0 của Trại.
+- Audit tổng hợp mới đã có 9 dòng E5 L2 K2 của Hương (3 nặng, 6 chính), ghi đã sửa và khớp 9 hộp bổ sung. Nhóm đã thống nhất dùng guideline v1 theo xác nhận Quang chuyển lại; dấu phiên bản ở guideline_confirmation_Quang.md.
 - Theo yêu cầu kiểm L5 mới nhận, đã chạy QC trên r2_L5_T.csv: 68 hộp, 2 cờ E2/E3 trên s05f05 #3266. Đã xem camera cam05/cam06 và điểm LiDAR lân cận, giữ hình học chờ phân xử vì chưa xác định mặt đường dưới vật. Có ứng viên E8 chưa xác nhận, không đổi thuộc tính. Chi tiết ở quang_L5_r2_review.md và quang_L5_r2_qc_review.csv.
 
 ## Trạng thái hai lượt kiểm của Quang
@@ -36,7 +36,7 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 | K1 L5 | r2_L5_T.csv, Hùng xuất tại 547d4d6, 68 hộp | snapshots/r2_L5_K1.csv, giữ nguyên T | Dũng/K2 phân xử 2 cờ E2/E3 ở #3266 và ứng viên che khuất; có lý do giữ cờ trong báo cáo |
 | K2 L1 | r2_L1_K1.csv, 98 hộp; Quang chuyển lại xác nhận Trại giữ nguyên | snapshots/r2_L1_K2.csv, giữ nguyên K1 theo yêu cầu Quang | Ghi audit hoặc số đo nếu có phát hiện mới; không tự tính lỗi bằng 0 chỉ từ file giống nhau |
 
-Trạng thái và nguồn file ở quang_round2_readiness.json. Không lấy việc hai CSV giống nhau thành số lỗi bằng 0 hoặc mức cải thiện đã đạt. Nhóm cần thống nhất phiên bản guideline áp dụng; không tự đổi tiêu chuẩn đo giữa hai vòng.
+Trạng thái và nguồn file ở quang_round2_readiness.json. Không lấy việc hai CSV giống nhau thành số lỗi bằng 0 hoặc mức cải thiện đã đạt. Nhóm đã thống nhất guideline v1 theo xác nhận Quang chuyển lại; dùng đúng phiên bản và ghi rõ thay đổi tiêu chuẩn khi diễn giải hai vòng.
 
 ## Xác nhận bàn giao L1
 

@@ -7,11 +7,11 @@
 | L2 vòng 2 | Đủ T/K1/K2, 55 hộp mỗi bản; xác nhận giữ nguyên được Quang chuyển lại. |
 | K1 L5 vòng 2 | Có file 68 hộp. Hai cờ E2/E3 trên s05f05 #3266 còn chờ phân xử; ứng viên E8 chưa xác nhận. |
 | K2 L1 vòng 2 | Có file giữ nguyên 98 hộp từ bản K1 được Quang chuyển lại xác nhận Trại. |
-| Guideline Owner | Đủ v0, 3 CR, v1 có changelog và xác nhận Quang dùng v1. Còn cần đồng bộ ghi chú Trại đang dùng v0. |
+| Guideline Owner | Đủ v0, 3 CR và v1 có changelog. Quang đã chuyển lại xác nhận cả nhóm thống nhất dùng v1. |
 | r0 L2 | Có CSV rỗng do Quang cung cấp, tương ứng mô tả task ban đầu trống; thời điểm export ban đầu chưa xác nhận. |
 | Báo cáo cải thiện | Có số và mục tiêu đề xuất vòng 1; chưa có số đo vòng 2 tương ứng để tính mức đạt. |
 
-Đủ tên file cá nhân, nhưng chưa thể xác nhận hoàn tất mọi yêu cầu quy trình. Còn cần Dũng/K2 phân xử hộp L5 #3266, nhóm thống nhất phiên bản guideline và bổ sung số đo cải thiện. QC5, Gold và trình bày cuối là hồ sơ chung, chưa coi là đã xong chỉ từ các file cá nhân.
+Đủ tên file cá nhân, nhưng chưa thể xác nhận hoàn tất mọi yêu cầu quy trình. Còn cần Dũng/K2 phân xử hộp L5 #3266 và bổ sung số đo cải thiện. Mục thống nhất guideline đã có xác nhận dùng v1. QC5, Gold và trình bày cuối là hồ sơ chung, chưa coi là đã xong chỉ từ các file cá nhân.
 
 ## Kiểm tra audit L2
 

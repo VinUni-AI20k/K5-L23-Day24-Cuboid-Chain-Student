@@ -133,9 +133,10 @@
     "version": "v1",
     "path": "guideline_v1.md",
     "sha256": "5b371b1e14fb83a03f778d91e7ef40052791560e4e376a6b1063e4930cdf28b0",
-    "source": "Quang explicitly chose v1 in this chat",
+    "source": "Quang reported that the group has agreed to use v1; no implementation time provided",
     "scope_m": 50,
-    "group_sync_pending": true
+    "group_sync_pending": false,
+    "group_consensus_confirmed": true
   },
   "r0_L2_status": {
     "file_present": true,
