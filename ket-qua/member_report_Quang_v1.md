@@ -1,45 +1,39 @@
-# Báo cáo Quang · Vòng 2
+# Báo cáo Quang vòng 2
 
-## Đầu vào L2 đã nhận
+## File bàn giao
 
-Đã nhận `r1_L2_K2.csv` do Hương đưa lên nhánh huong, commit nguồn a852595 (các commit thêm file cf95798/703921a). Bản K2 vòng 1 có 55 hộp/6 frame. K1 do Trại xác nhận trước đó có 46 hộp.
+| Vai của Quang | Snapshot | Số hộp | Căn cứ |
+| --- | --- | ---: | --- |
+| T L2 | snapshots/r2_L2_T.csv | 55 | Bản K2 vòng 1 của Hương, giữ nguyên nhãn |
+| K1 L5 | snapshots/r2_L5_K1.csv | 68 | T vòng 2 của Hùng tại 547d4d6; giữ hình học và kèm giải thích cờ QC |
+| K2 L1 | snapshots/r2_L1_K2.csv | 98 | Giữ nguyên K1 theo yêu cầu Quang; xác nhận Trại giữ nguyên K1 được Quang chuyển lại |
 
-Đối chiếu nối được 46 cặp cùng frame, class và hình học, nhưng ID khác. Có 9 hộp chỉ nằm trong K2: 4 Car, 4 Pedestrian, 1 Cyclist. Audit tổng hợp chính thức mới đã ghi đủ 9 ca E5 do Hương kiểm K2, gồm 3 nặng và 6 chính, tất cả ghi đã sửa; frame/ID khớp bảng 9 hộp bổ sung. Bảng nối ID và 9 hộp bổ sung ở snapshots/doi-chieu/.
+L2 có đủ T/K1/K2, mỗi bản 55 hộp. Theo xác nhận Quang chuyển lại, Hương kiểm K1 và Trại kiểm K2 giữ nguyên kết quả. Nguồn xác nhận lưu trong `quang_round2_readiness.json`. Không có thời điểm kiểm được cung cấp. L1 K1/K2 cùng 98 hộp có nguồn ban đầu từ bản cuối vòng 1; việc dùng lại K1 được ghi theo xác nhận Trại do Quang chuyển lại.
 
-## Bản tác giả vòng 2
+## Audit L2 và guideline
 
-Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `r2_L2_T.csv` từ đúng bản K2 mới nhận, giữ nguyên 55 hộp, ID và thuộc tính. Bản T vòng 2 46 hộp tạo trước đó đã được thay thế bằng nguồn K2 mới; bản cũ giữ trong local và lịch sử Git. Đây là cập nhật dữ liệu xuất phát, không ghi nhận thêm một lượt kiểm bằng mắt đối với 9 hộp bổ sung.
+Audit vòng 1 hiện có 67 dòng. L2 K1 không có dòng lỗi, phù hợp biên bản Trại không phát hiện lỗi. L2 K2 có 9 E5 của Hương: 3 nặng, 6 chính, đều ghi đã sửa. Chín ca khớp 9 hộp bổ sung từ 46 hộp K1 lên 55 hộp K2. Bảng nối 46 cặp cùng hình học nhưng khác ID và 9 hộp bổ sung nằm trong `snapshots/doi-chieu/`.
 
-| Frame | Số hộp |
-| --- | ---: |
-| s02f05 | 13 |
-| s02f15 | 11 |
-| s02f25 | 9 |
-| s02f35 | 9 |
-| s02f45 | 6 |
-| s02f55 | 7 |
-| Tổng | 55 |
+Nhóm thống nhất dùng **guideline v1** theo xác nhận Quang. Hồ sơ gồm `guideline_v0.md`, `cr_form.csv` với 3 đề xuất, `guideline_v1.md` có changelog và `guideline_confirmation_Quang.md` ghi dấu phiên bản. Ba thay đổi tập trung vào xác minh vật ma trước khi xóa, bằng chứng che khuất và ghi số đo đáy/chiều cao trước–sau. Phân tích audit nằm trong `danh-gia-guideline-Quang.md`.
 
-## Bàn giao và các lượt còn lại
+## QC L5 trước khi bàn giao
 
-- Đã tạo `r2_L2_K1.csv` và `r2_L2_K2.csv` bằng cách sao nguyên `r2_L2_T.csv` theo yêu cầu người dùng. Ba file cùng 55 hộp và giống từng byte, không phát sinh chỉnh sửa nhãn.
-- Theo xác nhận Quang chuyển lại trong phiên làm việc: Hương đã kiểm K1, Trại đã kiểm K2 và xác nhận giữ nguyên kết quả L2 vòng 2. Hai snapshot tương ứng đều có 55 hộp, không thay đổi so với bản T. Nguồn xác nhận là thông báo của Quang; không bổ sung thời gian, thao tác hoặc phát hiện lỗi ngoài nội dung đã được thông báo.
-- Đã nhận r2_L5_T.csv thật của Hùng ở commit 547d4d6, 68 hộp/6 frame. Bản r2_L5_K1.csv được chuẩn bị giữ nguyên T theo yêu cầu Quang; khác bản nháp 75 hộp lấy từ vòng 1 trước đó. Đã xem hai cờ trên hộp #3266 bằng camera/LiDAR và giữ hình học chờ phân xử; chưa kết luận không còn lỗi. L1 K1 đã được Quang chuyển lại xác nhận Trại giữ nguyên 98 hộp; đã có bản r2_L1_K2.csv giữ nguyên K1 theo yêu cầu Quang.
-- Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Xác nhận giữ nguyên L2 không thay cho số đo lượt Quang kiểm K1 L5 ở vòng 2, nên chưa tính mức cải thiện cá nhân từ xác nhận này.
-- Audit tổng hợp mới đã có 9 dòng E5 L2 K2 của Hương (3 nặng, 6 chính), ghi đã sửa và khớp 9 hộp bổ sung. Quang đã xác nhận dùng guideline v1; dấu phiên bản ở guideline_confirmation_Quang.md, cần đồng bộ với ghi chú v0 của Trại.
-- Theo yêu cầu kiểm L5 mới nhận, đã chạy QC trên r2_L5_T.csv: 68 hộp, 2 cờ E2/E3 trên s05f05 #3266. Đã xem camera cam05/cam06 và điểm LiDAR lân cận, giữ hình học chờ phân xử vì chưa xác định mặt đường dưới vật. Có ứng viên E8 chưa xác nhận, không đổi thuộc tính. Chi tiết ở quang_L5_r2_review.md và quang_L5_r2_qc_review.csv.
+Đã chạy công cụ QC của nhóm trên đúng `r2_L5_K1.csv`, dữ liệu LiDAR 6 frame, profile conservative, phạm vi 50 m và guideline v1. Có **2 cờ E2/E3 trên s05f05 #3266**, trong 68 hộp.
 
-## Trạng thái hai lượt kiểm của Quang
+Đã xem vùng chiếu cam05/cam06 và điểm LiDAR lân cận. Cây che và xe phía sau khiến chưa đủ căn cứ xác định mặt đường và biên vật. Giữ hình học với lý do riêng cho từng cờ, bàn giao Dũng K2 phân xử. Ứng viên E8 chưa xác nhận nên chưa đổi thuộc tính hoặc thêm lỗi audit.
 
-| Vai | Đầu vào | File đã chuẩn bị | Còn cần |
-| --- | --- | --- | --- |
-| K1 L5 | r2_L5_T.csv, Hùng xuất tại 547d4d6, 68 hộp | snapshots/r2_L5_K1.csv, giữ nguyên T | Dũng/K2 phân xử 2 cờ E2/E3 ở #3266 và ứng viên che khuất; có lý do giữ cờ trong báo cáo |
-| K2 L1 | r2_L1_K1.csv, 98 hộp; Quang chuyển lại xác nhận Trại giữ nguyên | snapshots/r2_L1_K2.csv, giữ nguyên K1 theo yêu cầu Quang | Ghi audit hoặc số đo nếu có phát hiện mới; không tự tính lỗi bằng 0 chỉ từ file giống nhau |
+Kết quả cổng: `ready_to_handoff`, 2 cờ giữ có lý do, 0 cờ thiếu cách xử lý. Trạng thái này xác nhận hồ sơ cờ đã đủ để bàn giao. Chưa phải kết luận mọi hộp đúng hoặc đã nghiệm thu.
 
-Trạng thái và nguồn file ở quang_round2_readiness.json. Không lấy việc hai CSV giống nhau thành số lỗi bằng 0 hoặc mức cải thiện đã đạt. Nhóm cần thống nhất phiên bản guideline áp dụng; không tự đổi tiêu chuẩn đo giữa hai vòng.
+File đối chiếu: `qc_handoff/r2_L5_K1/r2_L5_K1_gate.json`, bảng flags/resolutions cùng thư mục và `quang_L5_r2_review.md`. Lần xem cờ không thay cho kiểm trực quan toàn bộ 68 hộp.
 
-## Xác nhận bàn giao L1
+## Điểm yếu và số đo cải thiện
 
-Quang thông báo Trại đã xác nhận kết quả L1 K1 giữ nguyên. Hai file r2_L1_K1.csv và r2_L1_K2.csv đã chuyển khỏi thư mục nháp vào snapshots/, cùng 98 hộp/6 frame. Nguồn file ban đầu là bản cuối vòng 1; việc dùng lại được ghi nhận theo xác nhận Quang chuyển lại, không thêm thời gian kiểm hay dấu hiệu quan sát chưa được cung cấp.
+Vòng 1, K2 ghi thêm 8 ca E8 sau Quang K1 L1: **8/97 = 8,25%** trong 50 m. Mục tiêu đề xuất là giảm một nửa tỷ lệ, xuống khoảng 4,12%. Hành động là đối chiếu camera khi xác định che khuất, kiểm cả trường hợp bật/tắt sai và lưu bằng chứng trước khi chuyền. Chưa có mốc chốt trước vòng 2 được cung cấp cho mục tiêu đề xuất này.
 
-Đã có đủ file cho ba vai của Quang vòng 2: T L2 (55 hộp), K1 L5 (68 hộp), K2 L1 (98 hộp). Số đo cải thiện vẫn chưa có; đủ file không thay cho QC5 và Gold của cả nhóm.
+Chưa có audit K2 L5 vòng 2 tương ứng để đo lại cùng chỉ số. Tỷ lệ lỗi E8 vòng 2, precision, recall và mức cải thiện đo được để `null`. Theo mục “Cách tính 7 điểm cải thiện” trong `RUBRIC.md`, trường hợp thiếu số liệu so sánh được có **tỷ lệ đạt mục tiêu bằng 0**. Đây là cách tính rubric, không phải kết luận vòng 2 có 0 lỗi.
+
+Số QC tự động bổ sung: K1 L1 vòng 1 có 26 cờ/97 hộp (26,80 cờ/100 hộp); K1 L5 vòng 2 có 2 cờ/68 hộp (2,94 cờ/100 hộp). Hai lượt khác phần việc và đây là cờ theo luật, không phải số lỗi người kiểm xác nhận. Không dùng hai số này thay chỉ số E8 hoặc kết luận đạt mục tiêu.
+
+## Phạm vi hoàn thành
+
+Đã chuẩn bị đủ snapshot cá nhân, audit riêng 14 dòng, hồ sơ guideline và báo cáo bàn giao. Có `snapshots/r0_L2.csv` do Quang cung cấp; thông tin nguồn giữ tại `r0_L2_status.md`. Dũng K2 tiếp nhận hai cờ L5 còn cần phân xử. QC5, Gold, số đo audit vòng 2 và trình bày cuối cần hồ sơ chung của nhóm.

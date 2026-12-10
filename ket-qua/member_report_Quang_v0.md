@@ -26,7 +26,7 @@ Vòng 2 Quang kiểm K1 L5 thay vì L1, K2 là Dũng thay vì Trại. Khác ph�
 1. Rà từng hộp theo Top/Side/Front và camera; kiểm cả occluded đang bật sai lẫn tắt sai. Ghi vật che và góc quan sát.
 2. Kiểm đầu/đuôi, mặt đường, đủ kích thước; chạy QC trước khi chuyền và ghi lý do cho cờ giữ lại.
 3. Là T L2, K1 L5, K2 L1 theo schedule_r2.csv; chỉ xuất snapshot sau lượt thật.
-4. Nhóm cần dùng cùng guideline. Hồ sơ của Trại đang ghi giữ v0, còn bản Quang có v1 với 3 thay đổi thao tác; Dũng cần chốt một bản áp dụng trước vòng 2.
+4. Nhóm cần dùng cùng guideline. Ghi chú ban đầu từng có hai cách ghi v0/v1. Nhóm sau đó thống nhất dùng v1 theo xác nhận Quang; xem guideline_confirmation_Quang.md.
 
 ## K1/K2 của L2
 

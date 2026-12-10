@@ -19,3 +19,5 @@ Chi tiết ở `quang_L5_r2_qc_review.csv`. Các ảnh đối chiếu và phép 
 File `r2_L5_K1.csv` đã có trên nhánh quang và trùng bản T mới. Bàn giao kèm hai cờ còn giữ và lý do chưa sửa; nhờ Dũng/K2 phân xử hộp #3266 trên CVAT, không ghi tất cả cờ đã sạch.
 
 Lần xem cờ này không thay cho kiểm trực quan toàn bộ 68 hộp. Chưa có audit đủ để tính precision/recall riêng vòng 2 hay mức cải thiện cá nhân.
+
+Cổng bàn giao đã chạy trên đúng K1 với guideline v1: `qc_handoff/r2_L5_K1/r2_L5_K1_gate.json`. Trạng thái `ready_to_handoff`, 2 cờ giữ có lý do và 0 cờ thiếu cách xử lý. Hai ca vẫn cần Dũng/K2 phân xử, không coi là đã sửa hoặc báo nhầm.
