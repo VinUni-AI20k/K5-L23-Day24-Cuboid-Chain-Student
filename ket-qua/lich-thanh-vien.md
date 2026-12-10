@@ -1,6 +1,6 @@
 # Lịch cá nhân · Day 24
 
-Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có 4 phần việc, mỗi phần gồm 6 frame liền nhau từ một sequence riêng. Chỉ số frame bắt đầu từ 0. Đổi `T1`–`T4` thành bí danh thật trước khi chia lịch cho cả nhóm.
+Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có 4 phần việc, mỗi phần gồm 6 frame liền nhau từ một sequence riêng. Chỉ số frame bắt đầu từ 0. Mã vai đã được đối chiếu với thành viên: T1 là Phong, T2 là Núi, T3 là Trường, T4 là Long.
 
 ## Phần việc và frame đã bốc
 
@@ -13,7 +13,7 @@ Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có
 
 Đối chiếu file BIN cụ thể tại `local/frame_manifest.csv`. Danh sách 24 frame và SHA256 nằm trong `local/frames.txt` và `ket-qua/session.md`.
 
-## T1
+## T1 — Phong
 
 | Vòng | Phần việc | Vai | Việc cần làm |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có
 | 2 | L3 | K1 | Sang máy T3, kiểm L3 theo lịch mới, xử lý/ghi cờ script, xuất `r2_L3_K1.csv`. |
 | 2 | L4 | K2 | Sang máy T4, kiểm L4 sau K1, xác nhận trạng thái cuối và xuất `r2_L4_K2.csv`. |
 
-## T2
+## T2 — Núi
 
 | Vòng | Phần việc | Vai | Việc cần làm |
 | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có
 | 2 | L2 | Tác giả | Giữ task/frame L2, áp dụng guideline v1 và cổng QC, xuất `r2_L2_T.csv`. |
 | 2 | L4 | K1 | Sang máy T4, kiểm L4 theo lịch mới, xử lý/ghi cờ script, xuất `r2_L4_K1.csv`. |
 
-## T3
+## T3 — Trường
 
 | Vòng | Phần việc | Vai | Việc cần làm |
 | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Lịch dưới đây được tạo từ Data-VF cục bộ với seed `24`. Có
 | 2 | L2 | K2 | Sang máy T2, kiểm L2 sau K1, xác nhận trạng thái cuối và xuất `r2_L2_K2.csv`. |
 | 2 | L3 | Tác giả | Giữ task/frame L3, áp dụng guideline v1 và cổng QC, xuất `r2_L3_T.csv`. |
 
-## T4
+## T4 — Long
 
 | Vòng | Phần việc | Vai | Việc cần làm |
 | --- | --- | --- | --- |
