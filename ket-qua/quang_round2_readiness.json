@@ -138,8 +138,12 @@
     "group_sync_pending": true
   },
   "r0_L2_status": {
-    "found": false,
+    "file_present": true,
+    "file": "snapshots/r0_L2.csv",
+    "cuboids": 0,
     "path": "r0_L2_status.md",
+    "provided_by": "Quang",
+    "original_export_time_verified": false,
     "current_annotations_not_used": true
   }
 }

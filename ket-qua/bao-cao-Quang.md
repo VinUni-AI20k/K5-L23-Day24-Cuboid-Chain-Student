@@ -24,4 +24,4 @@
 3. L2 vòng 2 có đủ ba CSV và xác nhận giữ nguyên kết quả do Quang chuyển lại. Đã có T L5 thật và bản K1 L5 giữ nguyên T; đã nhận xác nhận Trại qua Quang cho L1 K1 98 hộp và đưa bản K2 L1 giữ nguyên vào snapshots/. Chưa có số đo audit tương ứng để báo cải thiện cá nhân.
 4. QC5 và Gold là hồ sơ chung do nhóm/Coach cung cấp; chưa suy kết quả nghiệm thu từ số dòng audit.
 
-Audit riêng và guideline đã chuẩn bị xong trong phạm vi dữ liệu hiện có. Đã có đủ file cho ba vai Quang vòng 2 theo các nguồn/xác nhận ghi trong báo cáo. Chưa chốt kết quả cải thiện, QC5 hoặc Gold khi chưa có số liệu tương ứng. Chưa tìm được r0 L2 trước khi gán; các nguồn đã tìm và đề nghị xử lý ghi tại r0_L2_status.md. Không xuất nhãn hiện tại hoặc tạo hồi tố để giả làm bản lưu lúc đầu.
+Audit riêng và guideline đã chuẩn bị xong trong phạm vi dữ liệu hiện có. Đã có đủ file cho ba vai Quang vòng 2 theo các nguồn/xác nhận ghi trong báo cáo. Quang đã bổ sung r0_L2.csv rỗng, mô tả trạng thái task trống; chưa xác nhận được thời điểm export ban đầu, nguồn ghi tại r0_L2_status.md. Chưa chốt kết quả cải thiện, QC5 hoặc Gold khi chưa có số liệu tương ứng.
