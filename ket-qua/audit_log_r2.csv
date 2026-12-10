@@ -1,0 +1,14 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s03f54,4471,Cyclist,quangts2531,Derr,2,E7,chinh,co,T,"[R-T12-06] dịch tâm theo cụm điểm LiDAR (du=+0.02 m, dv=+0.13 m, cổng R_CENTER_SHIFT)",co
+2,L1,s02f55,4451,Car,quangts2531,rifujin123,3,E2,nhe,co,T,"[R-T12-04] tinh chỉnh đáy theo DX-01 từ +0.29 m về sát mặt đường (≤ 0,20 m)",khong
+2,L2,s01f12,4527,Car,rifujin123,viewer1102,2,E7,chinh,co,T,"[R-T12-06] dịch tâm theo cụm điểm LiDAR (du=+0.34 m, dv=-0.08 m, cổng R_CENTER_SHIFT)",co
+2,L2,s05f37,4570,Car,rifujin123,viewer1102,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 16% (ngưỡng 15–20%) trên camera -> bật occluded=1,khong
+2,L2,s05f41,4831,Bus,rifujin123,viewer1102,2,E1,nang,co,T,"[R-T12-03] xe buýt #4831 bị ngược đầu 180° (đầu xe hướng phải trên cam05, cổng R_OPPOSING_FLOW gắn cờ)",co
+2,L2,s02f35,4536,Cyclist,rifujin123,Derr,3,E2,nhe,co,T,"[R-T12-04] tinh chỉnh đáy theo DX-01 từ +0.26 m về sát mặt đường (≤ 0,20 m)",khong
+2,L3,s01f15,4594,Car,Derr,PDManh23,2,E8,nhe,co,T,[R-T12-01] vật bị che khuất 16% (ngưỡng 15–20%) trên camera -> bật occluded=1,khong
+2,L3,s01f51,4607,Car,Derr,PDManh23,2,E1,chinh,co,T,"[R-T12-03] tinh chỉnh yaw theo trục điểm LiDAR (30°, cổng R_YAW_PCA)",co
+2,L3,s01f51,4600,Car,Derr,viewer1102,3,E2,nhe,co,T,"[R-T12-04] tinh chỉnh đáy theo DX-01 từ +0.22 m về sát mặt đường (≤ 0,20 m)",khong
+2,L4,s02f25,4653,Car,viewer1102,quangts2531,2,E7,chinh,co,T,"[R-T12-06] dịch tâm theo cụm điểm LiDAR (du=+0.65 m, dv=+0.11 m, cổng R_CENTER_SHIFT)",co
+2,L4,s05f07,4718,Truck,viewer1102,quangts2531,2,E7,chinh,co,T,"[R-T12-06] dịch tâm theo cụm điểm LiDAR (du=-0.08 m, dv=+0.45 m, cổng R_CENTER_SHIFT)",co
+2,L4,s02f25,4644,Car,viewer1102,PDManh23,3,E2,nhe,co,T,"[R-T12-04] tinh chỉnh đáy theo DX-01 từ +0.27 m về sát mặt đường (≤ 0,20 m)",khong
+2,L5,s01f25,4742,Car,PDManh23,quangts2531,3,E2,nhe,co,T,"[R-T12-04] tinh chỉnh đáy theo DX-01 từ +0.26 m về sát mặt đường (≤ 0,20 m)",khong

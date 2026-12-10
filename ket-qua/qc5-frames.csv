@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s02f55,FS-L1-s02f55,dat_khong_thieu_vat,,,,,R-T12-02,"Đã quét 360° LiDAR ≤ 50 m + 7 camera (10 cuboid v1 khớp vật thật, 0 E5 nặng/chính)",PDManh23,,Không phát hiện vật đủ điều kiện [R-T12-02] bị thiếu hộp.
+L2,s04f43,FS-L2-s04f43,dat_khong_thieu_vat,,,,,R-T12-02,"Đã quét 360° LiDAR ≤ 50 m + 7 camera (7 cuboid v1 khớp vật thật, 0 E5 nặng/chính)",PDManh23,,Không phát hiện vật đủ điều kiện [R-T12-02] bị thiếu hộp.
+L3,s03f27,FS-L3-s03f27,dat_khong_thieu_vat,,,,,R-T12-02,"Đã quét 360° LiDAR ≤ 50 m + 7 camera (5 cuboid v1 khớp vật thật, 0 E5 nặng/chính)",PDManh23,,Không phát hiện vật đủ điều kiện [R-T12-02] bị thiếu hộp.
+L4,s02f37,FS-L4-s02f37,dat_khong_thieu_vat,,,,,R-T12-02,"Đã quét 360° LiDAR ≤ 50 m + 7 camera (11 cuboid v1 khớp vật thật, 0 E5 nặng/chính)",PDManh23,,Không phát hiện vật đủ điều kiện [R-T12-02] bị thiếu hộp.
+L5,s02f36,FS-L5-s02f36,dat_khong_thieu_vat,,,,,R-T12-02,"Đã quét 360° LiDAR ≤ 50 m + 7 camera (10 cuboid v1 khớp vật thật, 0 E5 nặng/chính)",PDManh23,,Không phát hiện vật đủ điều kiện [R-T12-02] bị thiếu hộp.
