@@ -24,3 +24,16 @@
 - Snapshot gốc `snapshots/r0_L1.csv`: 148 cuboid. Snapshot T tạm để nhóm rà `snapshots/r1_L1_T.csv`: 142 cuboid.
 - T đã loại sáu hộp trên xe gắn LiDAR, sửa hai lớp thành `Cyclist`, căn đáy 29 hộp theo mặt đường ở Side. Starter QC còn sáu cờ điểm thưa E6; chi tiết các ca cần rà có trong [ghi chú L1 vòng 1](review_L1_r1_T.md); ảnh gốc vẫn ở local của Phong.
 - Trước bàn giao K1 cần xác nhận sáu ca điểm thưa, rà vật thiếu và chốt guideline v0 với nhóm.
+
+## Snapshot tác giả vòng 1 đã nhận
+
+Các CSV T của cả bốn phần việc hiện có trong `snapshots/`. Đây mới là bàn giao từ tác giả; chưa có lượt K1/K2 hoặc audit vòng 1 nên chưa thể khóa bộ nhãn v0.
+
+| Phần việc | Tác giả | r0 | r1 T | Số hộp T | Trạng thái tiếp theo |
+| --- | --- | --- | --- | ---: | --- |
+| L1 | T1 · Phong | `r0_L1.csv` | `r1_L1_T.csv` | 142 | Xác nhận 6 cờ E6, rà vật thiếu, rồi K1 |
+| L2 | T2 · Núi | `r0_L2.csv` | `r1_L2_T.csv` | 109 | K1 · T3 |
+| L3 | T3 · Trường | `r0_L3.csv` | `r1_L3_T.csv` | 251 | K1 · T4 |
+| L4 | T4 · Long | `r0_L4.csv` | `r1_L4_T.csv` | 37 | K1 · T1; ưu tiên rà 196 hộp đã xóa |
+
+Kết quả đối chiếu số lượng, chi phí sửa và giới hạn hiện tại nằm trong [bảng tiến độ vòng 1](progress.md). Các cờ QC tự động là gợi ý để mở đúng frame/ID trên CVAT, không thay thế lượt kiểm chéo.

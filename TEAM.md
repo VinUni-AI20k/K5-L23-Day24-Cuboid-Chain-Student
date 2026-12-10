@@ -1,7 +1,7 @@
 # TEAM · Day 24
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: 999DoaHong
+- Lớp: L2
 
 | Mã vai | Thành viên |
 | --- | --- |
@@ -22,9 +22,9 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
-| Guideline và mã lỗi | |
-| Gom audit và snapshot | |
-| Sprint script | |
-| Nghiệm thu QC 5 | |
+| Guideline và mã lỗi | Phong (T1) |
+| Gom audit và snapshot | Núi (T2) |
+| Sprint script | Trường (T3) |
+| Nghiệm thu QC 5 | Long (T4) |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
