@@ -19,3 +19,7 @@ Không thêm dòng lỗi cho Quang/L2 vì chưa phát hiện lỗi. CSV này kh�
 - File hiện tại là vòng 1. Audit vòng 2 chỉ được bổ sung từ các lượt kiểm và snapshot thực tế, không suy từ trạng thái trên bảng tiến độ.
 
 Nếu bổ sung một ca khác, cần có đúng frame/ID, mã lỗi, mức, bằng chứng và trạng thái sửa. Không tự thêm E3 cho nhận xét gương xe khi chưa đủ đối chiếu.
+
+## Sau tổng hợp
+
+Hùng đã ghép đủ 8 dòng cá nhân Trại vào audit chính thức 58 dòng (commit 166c74c, PR #14). Trại đã lấy bản main a7740c4 và chạy lại QC: 23/56 lỗi gắn được cuboid khớp, 161 cờ. Kết quả và phạm vi đo nằm trong `script_report.md`.

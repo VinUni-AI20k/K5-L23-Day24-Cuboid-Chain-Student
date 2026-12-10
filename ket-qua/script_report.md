@@ -1,27 +1,30 @@
-# Báo cáo đo thử script QC vòng 1 · Trại · Day 24
+# Báo cáo script QC vòng 1 của Trại
 
-Ngày lập: 2026-12-10. Người tổng hợp và đo: Trại (`Trai`).
+Cập nhật ngày 2026-12-10. Người phụ trách đo: Trại (`Trai`).
 
-**Trạng thái: đo thử trên bảng audit tạm, chờ audit tổng hợp chính thức do Hùng chốt.** Trại bàn giao audit cá nhân qua `audit_r1_Trai.csv`; sau khi Hùng đẩy audit nhóm lên Git, lấy đúng bản đó về, chạy lại script và cập nhật report. Các số bên dưới giữ nguyên cho bộ đầu vào đo thử đã ghi hash.
+## 1. Kết quả trên audit chính thức
 
-## 1. Mã nguồn và kết quả
+Hùng (`hungcuday`) đã tổng hợp `audit_log_r1.csv` gồm **58 dòng**, commit [166c74c](https://github.com/dt2576/K5-L23-Day24-NguyenTanDung-2A202603031-Cuboid-Chain-Student/commit/166c74c0dfda0e5246805dd446d40c1e935abf4c), được merge vào main qua [PR #14](https://github.com/dt2576/K5-L23-Day24-NguyenTanDung-2A202603031-Cuboid-Chain-Student/pull/14). Lần đo này khóa đầu vào tại main `a7740c42426a81a4cf06a5fba1bc53d66c19f16e`. Bảng audit tạm 34 dòng chỉ giữ làm lịch sử, không dùng để tính các số dưới đây.
 
-Báo cáo dùng đúng **7 luật trong `ket-qua/checks.py` trên main**, mốc `a4e00a8a56080b5f0a29f122de638e3d6f9bde02`, profile **conservative**. Không thay code nhóm khi chuẩn bị hồ sơ này. SHA256 mã nguồn Git: `4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad`.
+Đã chạy `scripts/script_eval.py` trên đủ **10/10 snapshot T/K1**, 30 frame, **729 lượt hộp-snapshot trong 50 m**, bằng dữ liệu VF thật và profile `conservative`:
 
-Đã chạy lại bằng `scripts/script_eval.py` của lab trên **đủ 10/10 snapshot T/K1** và dữ liệu VF thật:
+- Audit có 58 dòng, không trùng khóa lỗi, đủ 13 cột và đủ 8 dòng audit cá nhân Trại. Có **56 lỗi gắn được với cuboid trong phạm vi đo**.
+- **23 lỗi khớp audit / 161 cờ duy nhất**.
+- **Recall trên lỗi gắn được cuboid = 23/56 = 41,07%.**
+- **Precision tối thiểu theo audit = 23/161 = 14,29%.**
+- Khớp E2: 2, E6: 1, E8: 20. Trong 8 E8 Trại ghi khi kiểm Dũng, script bắt **7/8**.
 
-- 729 lượt hộp-snapshot trong 50 m; một hộp có thể xuất hiện ở nhiều lượt, không phải 729 vật duy nhất.
-- Audit tổng hợp có 34 dòng. Đối chiếu được 33 lỗi; một E3 của Bus s03f45 #5067 ở khoảng 64,8 m nằm ngoài phạm vi, được báo riêng.
-- Script khớp **10 lỗi audit / 161 cờ duy nhất**.
-- **Recall = 10/33 = 30,30%.**
-- **Precision tối thiểu theo audit = 10/161 = 6,21%.**
-- Cả 10 ca khớp thuộc E8: recall E8 **10/14 = 71,43%**. Trong 8 ca E8 Trại ghi ở L1, luật bắt được **7/8**.
+Hai dòng không nằm trong mẫu số recall của công cụ: E3 của Bus `s03f45 #5067` ở khoảng 64,8 m và E5 `s04f25 missing_Cyclist_01` chưa có cuboid. E5 nằm trong 50 m nhưng 7 luật hiện tại không tìm vật thiếu; vẫn giữ nguyên dòng này trong audit và báo riêng. Nếu tính cả E5 như một ca bỏ sót trong tập lỗi 50 m, tỷ lệ bao phủ là **23/57 = 40,35%**. Không diễn giải recall 41,07% thành tỷ lệ bắt được mọi loại lỗi.
 
-Đây là số đo đối chiếu audit nhóm cung cấp, chưa phải Gold. Cờ không khớp audit cần mở lại để xác minh; không mặc định cả 151 cờ còn lại đều sai. Kết quả chưa đủ để dùng script tự sửa, xóa nhãn hoặc nghiệm thu cả lô.
+Đây là phép đối chiếu audit, chưa phải Gold. 138 cờ còn lại chưa có audit tương ứng, cần kiểm bằng camera/LiDAR trước khi gọi là cờ nhầm. `da_sua=khong` trong audit vẫn là lỗi thật để đo trên đầu vào trước lượt kiểm; lần chạy này không sửa annotation.
 
-Tệp đi kèm: `script_eval_r1.json`, `flags_eval_r1.csv`, `measurement_inputs/r1/audit_log_r1_trial.csv`, `audit_sources_r1.json`, `qc_input_manifest.json`, `qc_examples.csv`, `review_notes_r1.md`.
+So với lần đo thử 34 dòng, số cờ vẫn là 161 vì giữ cùng code, profile và các bản T/K1 có ý nghĩa tương ứng. Audit chính thức bổ sung 13 ca khớp ở L4, nâng số khớp từ 10 lên 23. Đây là thay đổi tập audit đối chiếu, **không phải cải thiện thuật toán hoặc kết quả vòng 2**.
+
+Tệp kết quả: `script_eval_r1.json`, `flags_eval_r1.csv`, `audit_report_r1.json`. Nguồn và hash: `audit_sources_r1.json`, `qc_input_manifest.json`. Các ví dụ: `qc_examples.csv`.
 
 ## 2. Bảy luật đang đo
+
+Giữ nguyên `ket-qua/checks.py` trên main, SHA256 `4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad`. Script và ngưỡng không đọc audit để quyết định cờ.
 
 | Luật | Mã | Điều kiện chính ở profile conservative | Hạn chế/cách kiểm lại |
 | --- | --- | --- | --- |
@@ -35,72 +38,73 @@ Tệp đi kèm: `script_eval_r1.json`, `flags_eval_r1.csv`, `measurement_inputs/
 
 Các điều kiện chi tiết và ngưỡng kiểm độ tin cậy nằm trong mã nguồn được khóa ở trên. Các cờ là đề nghị mở kiểm, không phải xác nhận lỗi cuối cùng. E4 sai lớp và E5 thiếu vật vẫn cần người kiểm cùng lượt quét frame.
 
-## 3. Đầu vào và audit
+## 3. Đầu vào và lựa chọn snapshot
 
-| Nguồn | Mốc Git | Tệp dùng |
-| --- | --- | --- |
-| main | a4e00a8a56080b5f0a29f122de638e3d6f9bde02 | Các bản T/K1 sẵn có và nhật ký Hùng |
-| quang | 654171d34e20cd57729bb0c988ea39816a45b20a | L2 K1 đúng, 46 hộp, do Trại chỉ định |
-| huong | c9d04d688952d5bd9651e06dfa77ced9c6d604b1 | L3 K1 và các dòng audit của Hương |
-| File Trại cung cấp | SHA256 trong audit_sources_r1.json | Audit L1 và snapshot bàn giao đã xác nhận |
+Audit chính thức lấy nguyên từ main, SHA256 `20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb`. Không sửa mã lỗi, nguồn PL/T, ghi chú hoặc thứ tự dòng. Có 48 dòng nguồn PL và 10 dòng nguồn T. Bốn dòng Quang từng để trống nguồn nay đã được audit chính thức điền T; báo cáo lấy theo bản nhóm, không còn ghi chờ xác minh các trường này.
 
-L2 K1 được sửa về bản 46 hộp Trại xác nhận, có cùng dữ liệu với L2 T; bản 55 hộp khác ID trên main trước đó không được dùng để đo lượt này. L3 K1 được lấy nguyên dữ liệu từ nhánh Hương, không tự dựng từ K2. Hai file này có trong nhánh bàn giao để tái chạy phép đo.
+Tất cả nguồn nằm trên main `a7740c42426a81a4cf06a5fba1bc53d66c19f16e`. Dùng chín snapshot T/K1 đúng đường dẫn gốc. Riêng **L2 K1 lấy `snapshots/doi-chieu/r1_L2_K1_task52.csv` (46 hộp)**, đổi tên tệp trong thư mục chạy cục bộ thành `r1_L2_K1.csv`. Đây là bản Trại đã kiểm, dữ liệu bằng bản L2 T. File gốc `snapshots/r1_L2_K1.csv` trên main có 101 hộp: ghép hai phiên bản ID của cùng cảnh, trong đó 46 hàng hình học lặp. Đưa cả file đó vào phép đo sẽ tạo các cờ trùng vật và làm sai mẫu số precision. Không sửa file nguồn nhóm trong lần cập nhật này; nhóm cần chốt một bản K1 duy nhất trước nghiệm thu.
 
-| Snapshot | Lượt hộp trong 50 m |
-| --- | ---: |
-| r1_L1_K1.csv | 97 |
-| r1_L1_T.csv | 100 |
-| r1_L2_K1.csv | 44 |
-| r1_L2_T.csv | 44 |
-| r1_L3_K1.csv | 61 |
-| r1_L3_T.csv | 62 |
-| r1_L4_K1.csv | 85 |
-| r1_L4_T.csv | 86 |
-| r1_L5_K1.csv | 75 |
-| r1_L5_T.csv | 75 |
-| **Tổng** | **729** |
+L3 K1 trên main đã dùng đúng ID task 46, khớp các dòng Hùng kiểm lượt 3. Audit Hương lượt 2 dùng ID trên T. Đã đối chiếu frame/ID đúng phiên bản, không suy ID từ K2.
 
-Audit 34 dòng gồm 22 dòng file Trại gửi, 5 dòng Hùng và 7 dòng mới Hương; đã bỏ các bản lặp của cùng dòng L4. Sáu dòng E8 ở nguồn Hương thiếu dấu nháy đóng trong cột ghi_chu: chỉ sửa định dạng CSV để đọc đúng trường. Tiền tố nhắc mã chat riêng được đổi thành lời dẫn audit được cung cấp; giữ nguyên quan sát, mã lỗi, ID, vai, mức và trạng thái sửa. Nguồn và thao tác chuẩn hóa được ghi trong `audit_sources_r1.json`.
+| Snapshot chạy | Tổng hộp trong CSV | Hộp trong 50 m |
+| --- | ---: | ---: |
+| r1_L1_T.csv | 101 | 100 |
+| r1_L1_K1.csv | 98 | 97 |
+| r1_L2_T.csv | 46 | 44 |
+| r1_L2_K1.csv | 46 | 44 |
+| r1_L3_T.csv | 64 | 62 |
+| r1_L3_K1.csv | 63 | 61 |
+| r1_L4_T.csv | 86 | 86 |
+| r1_L4_K1.csv | 85 | 85 |
+| r1_L5_T.csv | 75 | 75 |
+| r1_L5_K1.csv | 75 | 75 |
+| **Tổng lượt hộp** | **739** | **729** |
 
-Bốn dòng Quang kiểm Dũng còn thiếu `nguon_loi`: s01f35 #4713 E3/E2, s01f35 #4716 E7, s01f45 #4761 E7. Giữ chờ Quang xác minh PL/T; không điền thay. Những dòng này vẫn đối chiếu được frame/ID/mã lỗi; việc chưa chốt quy nguồn không đổi phép đếm cờ. Đây là phần cần review trước khi nhóm chốt hồ sơ cuối.
+Quy tắc đo: audit lượt 2 đối chiếu **T**, lượt 3 đối chiếu **K1**. Mỗi khóa `(snapshot, frame, ID, mã lỗi)` tính một lần. Vẫn chạy L2 và L5 dù không có dòng audit cho các phần đó để giữ đủ mẫu số cờ. Không dùng K2 vì lỗi có thể đã được sửa sau lượt kiểm. Mẫu số 0 ghi `null`.
 
-Quy tắc đo: audit lượt 2 đối chiếu snapshot **T**, lượt 3 đối chiếu **K1**. Không dùng K2 vì lỗi đã được sửa ở đó. Mỗi khóa `(snapshot, frame, ID, mã lỗi)` tính một lần trong tổng; nhiều luật cùng mã không làm tăng số lỗi duy nhất. Phần việc không có dòng audit vẫn được chạy để không bỏ cờ khỏi mẫu số precision. Mẫu số 0 được giữ `null`.
-
-L3 T và K1 có ID khác nhau sau khi xuất ở task khác: audit Hương đã ghi ID T cho lượt 2 và ID task K1 trong ghi chú; audit Hùng dùng ID K1 cho lượt 3. Phép đo dùng ID đúng phiên bản, không tự suy đoán ghép ID.
-
-Manifest ghi hash của nguồn lưu trong Git. Đã đối chiếu dữ liệu chạy với nguồn sau khi chuẩn hóa khác biệt CRLF/LF do checkout Windows.
+Manifest ghi hash Git của code, audit, lịch, từng snapshot và hash dữ liệu LiDAR của 30 frame. Dữ liệu chạy được kiểm bằng nguồn Git sau khi chuẩn hóa CRLF/LF; dữ liệu VF chỉ nằm cục bộ.
 
 ## 4. Kết quả theo mã và theo luật
 
 | Mã | Lỗi audit đo được | Cờ | Khớp | Recall | Precision tối thiểu |
 | --- | ---: | ---: | ---: | --- | --- |
 | E1 | 1 | 0 | 0 | 0/1 = 0,00% | null |
-| E2 | 2 | 22 | 0 | 0/2 = 0,00% | 0/22 = 0,00% |
+| E2 | 4 | 22 | 2 | 2/4 = 50,00% | 2/22 = 9,09% |
 | E3 | 5 | 6 | 0 | 0/5 = 0,00% | 0/6 = 0,00% |
-| E6 | 7 | 4 | 0 | 0/7 = 0,00% | 0/4 = 0,00% |
+| E6 | 9 | 4 | 1 | 1/9 = 11,11% | 1/4 = 25,00% |
 | E7 | 4 | 0 | 0 | 0/4 = 0,00% | null |
-| E8 | 14 | 129 | 10 | 10/14 = 71,43% | 10/129 = 7,75% |
-| **Tổng** | **33** | **161** | **10** | **10/33 = 30,30%** | **10/161 = 6,21%** |
+| E8 | 33 | 129 | 20 | 20/33 = 60,61% | 20/129 = 15,50% |
+| **Tổng** | **56** | **161** | **23** | **23/56 = 41,07%** | **23/161 = 14,29%** |
+
+E5 không có cuboid nên được công cụ ghi ngoài mẫu, không xuất hiện trong bảng theo mã ở trên. Một E3 ngoài 50 m cũng được ghi riêng trong JSON.
 
 | Luật | Cờ | Khớp audit | Precision tối thiểu |
 | --- | ---: | ---: | --- |
-| R_PTS | 4 | 0 | 0/4 = 0,00% |
+| R_PTS | 4 | 1 | 1/4 = 25,00% |
 | R_DUP | 0 | 0 | null |
-| R_DAY | 22 | 0 | 0/22 = 0,00% |
+| R_DAY | 22 | 2 | 2/22 = 9,09% |
 | R_SIZE | 6 | 0 | 0/6 = 0,00% |
 | R_CENTER | 0 | 0 | null |
 | R_YAW | 0 | 0 | null |
-| R_OCCLUDED | 129 | 10 | 10/129 = 7,75% |
+| R_OCCLUDED | 129 | 20 | 20/129 = 15,50% |
 
-R_OCCLUDED là luật khớp audit nhiều nhất: 10/129 cờ của luật có audit tương ứng, khoảng 7,75%. Luật bắt 7 ca L1 và 3 ca L3. Không bắt một ca E8 L1, hai ca bật occluded sai cần tắt ở L3 và một ca tắt sai còn lại ở L3.
+R_OCCLUDED bắt **20/33 = 60,61%** số E8 trong audit. Các ca khớp theo phần: L1 7, L3 3, L4 13. R_DAY bắt hai E2 L4, R_PTS bắt một E6 L4. E1/E3/E7 chưa có ca khớp trong audit này. R_YAW chỉ xác định trục nên có thể bỏ sót đảo đầu 180°; R_OCCLUDED chỉ đề nghị bật thuộc tính nên không bắt ca đang bật sai cần tắt. Không đổi ngưỡng dựa vào kết quả này.
 
-Các luật E1/E2/E3/E6/E7 chưa có ca khớp trong audit hiện có. Những điều kiện về độ phủ, mặt đường và độ ổn định làm luật bỏ qua nhiều ca. Ca E1 đảo đầu có thể giữ nguyên trục PCA; hộp ma cũng có thể chứa điểm nền/cây. Không diễn giải 0 khớp thành bằng chứng mọi cờ đều nhầm. Cần kiểm thêm các cờ không có audit trước khi thay ngưỡng; ghi rõ phiên bản mã khi đo lại.
+`scripts/audit_report.py` cũng đã chạy trên nguyên 58 dòng và lưu `audit_report_r1.json`. Công cụ này thống kê nguồn lỗi tác giả và lỗi còn sau K1, không lọc 50 m; vì vậy số liệu đó không dùng thay mẫu số 56 của phép đo QC.
 
 ## 5. Ví dụ kiểm chứng
 
-Ba ví dụ khớp audit thật được ghi trong qc_examples.csv: L1 K1, s01f45 #4737, #4744 và #4761, đều E8/R_OCCLUDED. Snapshot K1 có occluded=0, audit Trại ghi sửa và K2 có occluded=1. Chúng được tính theo audit, chưa phải xác nhận Gold.
+`qc_examples.csv` giữ ba E8 L1 K1 `s01f45 #4737`, `#4744`, `#4761`: audit Trại ghi đã sửa, K1 có occluded=0 và K2 có occluded=1. Bổ sung ba ca khớp audit chính thức ở L4 K1:
 
-Với các luật mới chưa có ca khớp audit, dùng riêng cảnh tự tạo; không cộng các ca dưới đây vào số đo VF:
+| Frame/ID | Luật/mã | Bằng chứng trong audit chính thức |
+| --- | --- | --- |
+| s04f05 #3465 | R_DAY / E2 | Audit Dũng ghi đáy cao hơn mặt đường cục bộ, chưa sửa annotation. |
+| s04f15 #3489 | R_PTS / E6 | Audit Dũng xác nhận hộp ma bằng camera và LiDAR, chưa sửa annotation. |
+| s04f05 #3462 | R_OCCLUDED / E8 | Audit Dũng ghi xe bị che nhưng occluded=0, chưa sửa annotation. |
+
+Đây là các ca khớp audit đã có; lần cập nhật báo cáo không tuyên bố đã kiểm bằng mắt lại các ảnh gốc của Dũng.
+
+Các ca tự tạo được lưu riêng, không cộng các ca dưới đây vào số đo VF:
 
 | Ca tự tạo | Sự thật đặt trước | Kết quả script |
 | --- | --- | --- |
@@ -116,41 +120,27 @@ Các ca này chạy được trong `tests/test_qc_round1.py`, có cả ca âm t�
 
 ## 6. Lệnh tái chạy
 
-Chạy từ gốc repo, dùng đúng dữ liệu VF và 10 snapshot trong nhánh này. Máy đã chạy bằng Python 3.13, NumPy 2.5.2, Matplotlib 3.11.2.
+Chạy từ gốc repo sau khi checkout bản nguồn đã nêu. Chuẩn bị thư mục cục bộ bằng bản T/K1 của nhóm, thay riêng L2 K1 bằng bản task 52:
 
 ```powershell
+$inputDir = "local/qc_inputs/r1_official_a7740c4"
+New-Item -ItemType Directory -Force -Path $inputDir | Out-Null
+foreach ($part in @("L1", "L2", "L3", "L4", "L5")) {
+    foreach ($stage in @("T", "K1")) {
+        Copy-Item -LiteralPath "ket-qua/snapshots/r1_${part}_${stage}.csv" -Destination $inputDir
+    }
+}
+Copy-Item -LiteralPath "ket-qua/snapshots/doi-chieu/r1_L2_K1_task52.csv" -Destination "$inputDir/r1_L2_K1.csv" -Force
 $env:PYTHONUTF8 = "1"
 $env:QC_PROFILE = "conservative"
-py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/measurement_inputs/r1/audit_log_r1_trial.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --round 1 --flags-out ket-qua/flags_eval_r1.csv --out local/script_eval_r1_recheck.json
+py -3.13 -X utf8 scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots $inputDir --schedule ket-qua/schedule.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --round 1 --flags-out local/flags_eval_r1_recheck.csv --out local/script_eval_r1_recheck.json
+py -3.13 -X utf8 scripts/audit_report.py ket-qua/audit_log_r1.csv --schedule ket-qua/schedule.csv --out local/audit_report_r1_recheck.json
 ```
 
-Lệnh trên ghi JSON kiểm lại vào local để không ghi đè các trường nguồn/hash đã bổ sung trong báo cáo JSON. So sánh số đếm 33 lỗi đối chiếu được, 10 khớp, 161 cờ và các bảng theo mã/luật.
+Mốc chạy: Python 3.13, NumPy 2.5.2. JSON nguyên bản công cụ làm tròn tỷ lệ đến ba chữ số thập phân (`0.411`, `0.143`); phần trăm trong báo cáo tính trực tiếp từ tử số/mẫu số. Các trường nguồn/hash và ba luật không phát cờ được bổ sung trong JSON bàn giao, không thay số đếm công cụ.
 
-Kiểm cổng QC trên snapshot vừa xuất trước bàn giao:
+## 7. Kiểm tra và phần tiếp theo
 
-```powershell
-py -3.13 -X utf8 ket-qua/checks.py ket-qua/snapshots/r1_L3_T.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --out local/flags_L3_T.csv
-```
+Đã kiểm cấu trúc CSV, vai theo lịch, không trùng khóa audit, 8 dòng cá nhân Trại trùng bản đã bàn giao, nguồn PL/T đủ, hash đầu vào, frame/ID theo đúng lượt và đối chiếu độc lập số khớp/cờ từ CSV với JSON. Chạy lại cả `script_eval.py` và `audit_report.py` trên dữ liệu thật. Code QC và nhãn không đổi trong lần cập nhật này.
 
-Mở một cờ trên đúng snapshot được ghi trong CSV:
-
-```powershell
-py -3.13 -X utf8 scripts/bev_viz.py ket-qua/flags_eval_r1.csv --snapshot ket-qua/snapshots/r1_L1_K1.csv --data-vf "D:\VinUni-AI in Action\Lab14\Data-VF" --checks ket-qua/checks.py --out local/qc_review/L1_K1
-```
-
-Ảnh VF/BEV chỉ dùng cục bộ, không thuộc hồ sơ công khai. Khi không đủ bằng chứng, ghi ca chờ xác minh thay vì tự chốt lỗi/cờ nhầm.
-
-## 7. Kiểm thử và phạm vi bàn giao
-
-Đã chạy **23/23 kiểm thử đạt**, gồm 15 kiểm thử có sẵn và 8 kiểm thử mới cho đúng bản 7 luật:
-
-```powershell
-$env:PYTHONUTF8 = "1"
-py -3.13 -X utf8 -m unittest discover -s tests -v
-```
-
-Đã kiểm CSV đủ cột, frame/ID khớp snapshot đầu vào, số cờ/khớp khớp JSON và mã nguồn checks.py không đổi so với main. Code và báo cáo có hỗ trợ Codex; kết quả được kiểm lại bằng công cụ lab, cảnh tự tạo và dữ liệu thật. Các ví dụ tự tạo được tách khỏi chỉ số VF.
-
-Hồ sơ này bàn giao **vòng 1** để nhóm review. Chưa có kết quả vòng 2; không dùng số vòng 1 để giả lập cải thiện. Sau khi nhóm duyệt guideline v1 và lịch đổi vai, Trại làm T tại L3, K1 tại L1 và K2 tại L2, chạy QC trước bàn giao và đo lại bằng cùng cách đối chiếu.
-
-Đề xuất mục tiêu cá nhân dựa trên audit Hương: L3 T có 6 E8 trên 62 hộp trong 50 m (9,68%); giảm ít nhất 50% tỷ lệ này ở vòng 2, rà cả thuộc tính bật sai và tắt sai. Nhóm chốt mục tiêu trước vòng 2. Nếu Coach đổi phạm vi sang 30 m, phải tính lại cả hai mốc trên cùng phạm vi. K1 đổi người kiểm nên báo cáo trước/sau cần ghi rõ.
+Hồ sơ này là kết quả **vòng 1 trên audit chính thức**. Nhóm giữ nguyên guideline vòng 1, phạm vi 50 m cho các lượt tiếp theo theo xác nhận của Trại. Chưa có số đo vòng 2 trong báo cáo này. Mục tiêu cá nhân vẫn là rà cả bật/tắt sai occluded, lấy mốc 6/62 hộp E8 trên L3 T (9,68%) và đo lại cùng phạm vi khi có snapshot/audit vòng 2 thực tế.

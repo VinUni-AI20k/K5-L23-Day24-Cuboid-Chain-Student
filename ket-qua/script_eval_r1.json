@@ -11,14 +11,15 @@
     "r1_L5_K1.csv",
     "r1_L5_T.csv"
   ],
-  "audit_so_duoc": 33,
+  "audit_so_duoc": 56,
   "audit_ngoai_mau": {
-    "E3": 1
+    "E3": 1,
+    "E5": 1
   },
   "co": 161,
-  "khop": 10,
-  "recall": 0.303,
-  "precision_toi_thieu": 0.062,
+  "khop": 23,
+  "recall": 0.411,
+  "precision_toi_thieu": 0.143,
   "theo_ma_loi": {
     "E1": {
       "audit": 1,
@@ -28,11 +29,11 @@
       "precision_toi_thieu": null
     },
     "E2": {
-      "audit": 2,
+      "audit": 4,
       "co": 22,
-      "khop": 0,
-      "recall": 0.0,
-      "precision_toi_thieu": 0.0
+      "khop": 2,
+      "recall": 0.5,
+      "precision_toi_thieu": 0.091
     },
     "E3": {
       "audit": 5,
@@ -42,11 +43,11 @@
       "precision_toi_thieu": 0.0
     },
     "E6": {
-      "audit": 7,
+      "audit": 9,
       "co": 4,
-      "khop": 0,
-      "recall": 0.0,
-      "precision_toi_thieu": 0.0
+      "khop": 1,
+      "recall": 0.111,
+      "precision_toi_thieu": 0.25
     },
     "E7": {
       "audit": 4,
@@ -56,28 +57,28 @@
       "precision_toi_thieu": null
     },
     "E8": {
-      "audit": 14,
+      "audit": 33,
       "co": 129,
-      "khop": 10,
-      "recall": 0.714,
-      "precision_toi_thieu": 0.078
+      "khop": 20,
+      "recall": 0.606,
+      "precision_toi_thieu": 0.155
     }
   },
   "theo_luat": {
     "R_DAY": {
       "co": 22,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "khop": 2,
+      "precision_toi_thieu": 0.091
     },
     "R_OCCLUDED": {
       "co": 129,
-      "khop": 10,
-      "precision_toi_thieu": 0.078
+      "khop": 20,
+      "precision_toi_thieu": 0.155
     },
     "R_PTS": {
       "co": 4,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "khop": 1,
+      "precision_toi_thieu": 0.25
     },
     "R_SIZE": {
       "co": 6,
@@ -102,94 +103,107 @@
   },
   "round": 1,
   "profile": "conservative",
-  "checks_source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/checks.py",
+  "main_commit": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e",
+  "checks_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/checks.py",
   "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
-  "hash_convention": "SHA256 of the source bytes stored in Git; runtime CSV/code verified equal after CRLF/LF normalization",
-  "audit_sha256": "5c06ab173ec5bf2942e334e31a0c523e28487a708650163d1d8d9007a5556ca5",
-  "snapshot_directory": "ket-qua/snapshots",
-  "snapshot_info": {
-    "r1_L1_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_K1.csv",
-      "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
-      "cuboid_trong_50m": 97
+  "hash_convention": "SHA256 of exact Git blob bytes; working checkout compared after CRLF/LF normalization. LiDAR hashes use raw bytes.",
+  "evaluation_script_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:scripts/script_eval.py",
+  "evaluation_script_sha256": "2246d521596ba9727a623d2d0101856d8046b69ddec8363b6f2c46468074005c",
+  "audit_path": "audit_log_r1.csv",
+  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
+  "audit_rows": 58,
+  "audit_status": "official_group_aggregation_merged",
+  "audit_commit": "166c74c0dfda0e5246805dd446d40c1e935abf4c",
+  "audit_merge_pr": 14,
+  "official_group_audit_owner": "Hung",
+  "personal_audit_file": "audit_r1_Trai.csv",
+  "snapshot_directory": "local/qc_inputs/r1_official_a7740c4",
+  "input_selection_note": "Use archived task52 L2 K1 (46 boxes), the input Trại reviewed; main root L2 K1 combines two ID versions (101 boxes). No source labels or audit rows are edited.",
+  "audit_excluded_from_box_recall": [
+    {
+      "snapshot": "r1_L3_K1.csv",
+      "frame": "s03f45",
+      "box_id": "5067",
+      "ma_loi": "E3",
+      "reason": "outside_50m"
     },
+    {
+      "snapshot": "r1_L4_K1.csv",
+      "frame": "s04f25",
+      "box_id": "missing_Cyclist_01",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_cuboid"
+    }
+  ],
+  "snapshot_info": {
     "r1_L1_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L1_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_T.csv",
       "sha256": "d31e438e0a623acb8025728e304cee74bf29ab3f47ce102a754eb93dc1d17353",
+      "cuboid_total": 101,
       "cuboid_trong_50m": 100
     },
-    "r1_L2_K1.csv": {
-      "source": "654171d34e20cd57729bb0c988ea39816a45b20a:ket-qua/snapshots/r1_L2_K1.csv",
-      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
-      "cuboid_trong_50m": 44
+    "r1_L1_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_K1.csv",
+      "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
+      "cuboid_total": 98,
+      "cuboid_trong_50m": 97
     },
     "r1_L2_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L2_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L2_T.csv",
       "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_total": 46,
       "cuboid_trong_50m": 44
     },
-    "r1_L3_K1.csv": {
-      "source": "c9d04d688952d5bd9651e06dfa77ced9c6d604b1:ket-qua/snapshots/r1_L3_K1.csv",
-      "sha256": "445913ead11a6a652327ecf5e967a2903ec913837f9b257fdd027345aa936a80",
-      "cuboid_trong_50m": 61
+    "r1_L2_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/doi-chieu/r1_L2_K1_task52.csv",
+      "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
+      "cuboid_total": 46,
+      "cuboid_trong_50m": 44
     },
     "r1_L3_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L3_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_T.csv",
       "sha256": "d7cf59d1b2a0c16491692801d64ae5952053b55733ce79766e9c99b217bbc690",
+      "cuboid_total": 64,
       "cuboid_trong_50m": 62
     },
-    "r1_L4_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_K1.csv",
-      "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
-      "cuboid_trong_50m": 85
+    "r1_L3_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_K1.csv",
+      "sha256": "730c3a838e1236e301253fc652fb741217f7b190aeba6246003f819414fa5136",
+      "cuboid_total": 63,
+      "cuboid_trong_50m": 61
     },
     "r1_L4_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L4_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_T.csv",
       "sha256": "b9d08bc15526cd2123e9eb7864520fc45d7339a36ea15d4331543284b0987aa1",
+      "cuboid_total": 86,
       "cuboid_trong_50m": 86
     },
-    "r1_L5_K1.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_K1.csv",
-      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
-      "cuboid_trong_50m": 75
+    "r1_L4_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_K1.csv",
+      "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
+      "cuboid_total": 85,
+      "cuboid_trong_50m": 85
     },
     "r1_L5_T.csv": {
-      "source": "a4e00a8a56080b5f0a29f122de638e3d6f9bde02:ket-qua/snapshots/r1_L5_T.csv",
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_T.csv",
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_total": 75,
+      "cuboid_trong_50m": 75
+    },
+    "r1_L5_K1.csv": {
+      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_K1.csv",
+      "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
+      "cuboid_total": 75,
       "cuboid_trong_50m": 75
     }
   },
   "cuboid_snapshot_trong_50m": 729,
-  "trang_thai": "complete_snapshot_coverage",
-  "audit_cho_chot_nguon": [
-    {
-      "frame": "s01f35",
-      "box_id": "4713",
-      "ma_loi": "E3",
-      "nguoi_kiem": "Quang"
-    },
-    {
-      "frame": "s01f35",
-      "box_id": "4713",
-      "ma_loi": "E2",
-      "nguoi_kiem": "Quang"
-    },
-    {
-      "frame": "s01f35",
-      "box_id": "4716",
-      "ma_loi": "E7",
-      "nguoi_kiem": "Quang"
-    },
-    {
-      "frame": "s01f45",
-      "box_id": "4761",
-      "ma_loi": "E7",
-      "nguoi_kiem": "Quang"
-    }
-  ],
-  "ghi_chu": "Seven-rule main source, conservative profile. Precision is the minimum confirmed by supplied audit. Four audit source attributions remain pending; no Gold used.",
-  "audit_path": "measurement_inputs/r1/audit_log_r1_trial.csv",
-  "audit_status": "trial_before_Hung_official_aggregation",
-  "official_group_audit_owner": "Hung",
-  "personal_audit_file": "audit_r1_Trai.csv"
+  "trang_thai": "evaluated_official_round1_audit",
+  "audit_cho_chot_nguon": [],
+  "flags_sha256": "7217fc2e88836a9d960cc83f178c5076342e88e150203cf74953a4c9e56b159d",
+  "raw_evaluation_sha256": "9c197eef9952013761889a6f06702675d6157b69fff7d0fdbf6ed8265eefc404",
+  "recall_exact": 0.4107142857142857,
+  "precision_toi_thieu_exact": 0.14285714285714285,
+  "ghi_chu": "Official Hung audit: 58 rows, 56 comparable box errors. E3 beyond 50m and E5 with no cuboid are separate. Not a Gold assessment. L2 uses the archived 46-box reviewed input, not the combined 101-box root file."
 }
