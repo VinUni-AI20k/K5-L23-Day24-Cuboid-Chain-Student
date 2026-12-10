@@ -72,10 +72,19 @@
           "s05f55"
         ],
         "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
-        "basis": "Unchanged copy of actual round 2 T, prepared at Quang request; no new visual review recorded."
+        "basis": "Unchanged copy of actual R2 T; 2 flags on #3266 inspected with camera/LiDAR and retained pending adjudication; not a full visual review."
       },
       "next_reviewer": "Dung",
-      "input_source": "origin/feat/hung-r2-L5-T @ 547d4d6"
+      "input_source": "origin/feat/hung-r2-L5-T @ 547d4d6",
+      "qc_review": {
+        "profile": "conservative",
+        "cuboids": 68,
+        "flags": 2,
+        "flagged_box": "s05f05 #3266",
+        "E2_E3_status": "pending adjudication; geometry retained",
+        "E8_candidate": "not confirmed",
+        "path": "quang_L5_r2_qc_review.csv"
+      }
     },
     "L1_K2": {
       "input": "r2_L1_K1.csv",
@@ -119,5 +128,18 @@
     "reason": "Files available; no corresponding round 2 visual-audit/improvement measurements supplied for Quang L5 K1 and L1 K2."
   },
   "all_personal_round2_roles_complete": false,
-  "personal_snapshot_files_complete": true
+  "personal_snapshot_files_complete": true,
+  "guideline_confirmation": {
+    "version": "v1",
+    "path": "guideline_v1.md",
+    "sha256": "5b371b1e14fb83a03f778d91e7ef40052791560e4e376a6b1063e4930cdf28b0",
+    "source": "Quang explicitly chose v1 in this chat",
+    "scope_m": 50,
+    "group_sync_pending": true
+  },
+  "r0_L2_status": {
+    "found": false,
+    "path": "r0_L2_status.md",
+    "current_annotations_not_used": true
+  }
 }
