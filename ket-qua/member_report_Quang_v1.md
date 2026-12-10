@@ -24,17 +24,15 @@ Theo yêu cầu giữ nguyên nhãn và không kiểm thêm, đã cập nhật `
 
 - Đã tạo `r2_L2_K1.csv` và `r2_L2_K2.csv` bằng cách sao nguyên `r2_L2_T.csv` theo yêu cầu người dùng. Ba file cùng 55 hộp và giống từng byte, không phát sinh chỉnh sửa nhãn.
 - Theo xác nhận Quang chuyển lại trong phiên làm việc: Hương đã kiểm K1, Trại đã kiểm K2 và xác nhận giữ nguyên kết quả L2 vòng 2. Hai snapshot tương ứng đều có 55 hộp, không thay đổi so với bản T. Nguồn xác nhận là thông báo của Quang; không bổ sung thời gian, thao tác hoặc phát hiện lỗi ngoài nội dung đã được thông báo.
-- Quang là K1 L5 và K2 L1 ở vòng 2; chưa có kết quả thực tế để tự ghi đã xong.
+- Đã nhận r2_L5_T.csv thật của Hùng ở commit 547d4d6, 68 hộp/6 frame. Bản r2_L5_K1.csv được chuẩn bị giữ nguyên T theo yêu cầu Quang; khác bản nháp 75 hộp lấy từ vòng 1 trước đó. Chưa có quan sát hoặc audit mới để kết luận không còn lỗi. Lượt K2 L1 vẫn thiếu r2_L1_K1.csv.
 - Chỉ số vòng 1: 8 hộp E8 do K2 ghi thêm / 97 hộp K1 L1 trong 50 m = 8,25%. Xác nhận giữ nguyên L2 không thay cho số đo lượt Quang kiểm K1 L5 ở vòng 2, nên chưa tính mức cải thiện cá nhân từ xác nhận này.
 - Cần Hương bàn giao ghi chú cho chênh lệch 9 hộp và nhóm thống nhất mốc áp dụng guideline. Chưa chạy QC mới theo yêu cầu không kiểm thêm của người dùng.
 
-## Hai lượt còn cần bản đầu vào vòng 2
+## Trạng thái hai lượt kiểm của Quang
 
-| Vai của Quang | File cần nhóm gửi | File Quang xuất sau lượt kiểm |
-| --- | --- | --- |
-| K1 L5 | Hùng: r2_L5_T.csv | r2_L5_K1.csv, rồi chuyển Dũng K2 |
-| K2 L1 | Trại: r2_L1_K1.csv | r2_L1_K2.csv |
+| Vai | Đầu vào | File đã chuẩn bị | Còn cần |
+| --- | --- | --- | --- |
+| K1 L5 | r2_L5_T.csv, Hùng xuất tại 547d4d6, 68 hộp | snapshots/r2_L5_K1.csv, giữ nguyên T | Xác nhận kết quả quan sát hoặc audit; sau đó Dũng kiểm K2 |
+| K2 L1 | Chưa có r2_L1_K1.csv của Trại | du-thao-Quang/r2_L1_K2.csv, chỉ tham chiếu bản cuối vòng 1 | Đầu vào vòng 2 để đối chiếu trước khi chốt |
 
-Đã rà các nhánh remote trong lần cập nhật này, chưa có hai bản đầu vào trên. Trạng thái và dấu vết ba file L2 được lưu ở quang_round2_readiness.json. Chưa tạo đầu ra K1 L5/K2 L1, chưa lấy số vòng 1 thay cho số đo vòng 2. Khi có đầu vào, giữ nguyên bản trước kiểm và ghi audit thật cho các thay đổi hoặc xác nhận giữ nguyên nhãn.
-
-Đã chuẩn bị hai bản nháp giữ nguyên dữ liệu cuối vòng 1 trong `du-thao-Quang/`: L5 có 75 hộp và L1 có 98 hộp. Bản nháp có file nguồn ghi rõ, chưa thay đầu ra vòng 2 chính thức hoặc kết quả kiểm của Quang.
+Trạng thái và nguồn file ở quang_round2_readiness.json. Không lấy việc hai CSV giống nhau thành số lỗi bằng 0 hoặc mức cải thiện đã đạt. Nhóm cần thống nhất phiên bản guideline áp dụng; không tự đổi tiêu chuẩn đo giữa hai vòng.

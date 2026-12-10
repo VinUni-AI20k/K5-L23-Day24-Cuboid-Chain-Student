@@ -47,13 +47,35 @@
     "L5_K1": {
       "input": "r2_L5_T.csv",
       "input_status": {
-        "exists": false
+        "exists": true,
+        "rows": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517"
       },
       "output": "r2_L5_K1.csv",
       "output_status": {
-        "exists": false
+        "exists": true,
+        "rows": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+        "basis": "Unchanged copy of actual round 2 T, prepared at Quang request; no new visual review recorded."
       },
-      "next_reviewer": "Dung"
+      "next_reviewer": "Dung",
+      "input_source": "origin/feat/hung-r2-L5-T @ 547d4d6"
     },
     "L1_K2": {
       "input": "r2_L1_K1.csv",
@@ -71,7 +93,7 @@
     "recall": null,
     "precision": null,
     "improvement": null,
-    "reason": "Missing round 2 inputs and audit for Quang L5 K1 and L1 K2."
+    "reason": "L5 K1 retains T without new recorded visual findings; missing L1 K1 round 2 input and corresponding review/audit results."
   },
   "all_personal_round2_roles_complete": false
 }
