@@ -6,6 +6,7 @@
 - Snapshot r0 và snapshot tác giả T vòng 1 cho L1–L4.
 - Đề xuất guideline v0 của T1; nhóm chưa ghi nhận phê duyệt cuối.
 - Sprint script sáu luật và báo cáo QC hiện có trong `checks.py` và `script_report.md`.
+- Danh sách 453 cờ tự động theo snapshot/frame/ID đã gom vào `flags_r1_precheck.csv`; mọi dòng đều đánh dấu chưa xác nhận thủ công.
 
 ## Snapshot tác giả vòng 1
 

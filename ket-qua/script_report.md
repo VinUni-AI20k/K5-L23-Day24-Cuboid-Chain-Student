@@ -17,6 +17,8 @@ Hai luật hình học mới bỏ qua hộp đánh dấu `occluded` và cụm c�
 
 ## Chạy trên snapshot hiện có
 
+Danh sách cờ theo snapshot, frame và ID để reviewer lọc là [`flags_r1_precheck.csv`](flags_r1_precheck.csv). Các dòng chỉ là hàng đợi kiểm tra tự động; chưa phải audit đã xác nhận.
+
 | Snapshot | Frame | Hộp trong 50 m | R_DAY | R_SIZE | R_PTS | R_DUPLICATE | R_HEADING | R_CENTER | Cờ duy nhất |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | `r0_L1.csv` | 6 | 148 | 34 | 1 | 8 | 0 | 6 | 2 | 51 |
