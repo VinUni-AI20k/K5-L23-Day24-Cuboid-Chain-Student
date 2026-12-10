@@ -1,0 +1,31 @@
+{
+  "round": 2,
+  "lat": "L4",
+  "stage": "T",
+  "member": "Huong",
+  "qc_run_sha256": "a15c8d30d3f703410b24f9465890d4a14a5a94e7d8e87627fc268cfef1d30f2d",
+  "points_sha256": {
+    "s04f05": "30de6b1b37f540fbb758c0aa6c76b1b7262a3cb226e0c072b17bcde1c4f251a3",
+    "s04f15": "317f18ede73219d91410305346a215ba17baf8317bf517d0a3704535524b67c8",
+    "s04f25": "887d8f102e71823633b5d03cdf2fa387551e57ce9a6d088f4a16ba656e889570",
+    "s04f35": "5beae3b9351c7f52c527adf5204b0efbc8d1d2b27267e4c47b6e72f57270ac53",
+    "s04f45": "ba139cee5a9e0e7303404c5b716228c71c0d8ad71d14b49371cd7e6a2d449f59",
+    "s04f55": "6e802f83a6c14c50697a2f1b745d43210e28e950a2139b7bc46cefbc99961c4e"
+  },
+  "snapshot": "r2_L4_T.csv",
+  "snapshot_sha256": "0b5e7c6d19b8614f7f22d214129c7a7e937b1ce8f265e2cf7c6992463bb76927",
+  "guideline_sha256": "bc8553a7a91f5f60b0716946321dfd113785e8a5aac300b980f69ba0ee109bdc",
+  "schedule_sha256": "31a71c613617f1a262edda47861340ac09883bc1d40cc736ae852e439032077a",
+  "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+  "profile": "conservative",
+  "max_distance_m": 50.0,
+  "cuboid_da_chay": 82,
+  "co_theo_luat": 8,
+  "co_duy_nhat": 8,
+  "co_giu_co_ly_do": 8,
+  "co_chua_xu_ly": 0,
+  "co_xu_ly_khac_phien_ban": 0,
+  "trang_thai": "ready_to_handoff",
+  "unresolved": [],
+  "ghi_chu": "Chỉ chạy QC và ghi cách xử lý cờ. Không sửa nhãn, tạo audit lỗi, xác nhận Gold hoặc quyết định Release."
+}

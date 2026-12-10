@@ -1,0 +1,15 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f15,4665,Car,Dung,Quang,2,E3,chinh,co,PL,Theo audit K1 duoc cung cap: H 1.736->1.507 m (15.2% so voi K1); Day Z thay doi +0.228 m (gia dinh z la tam). Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f25,4696,Car,Dung,Quang,2,E7,chinh,co,PL,Theo audit K1 duoc cung cap: L 3.642->3.806 m (4.3% so voi K1); H 1.567->1.609 m (2.6% so voi K1); Tam XY dich 0.349 m; Yaw doi 1.36 deg. Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f25,4697,Car,Dung,Quang,2,E6,chinh,co,PL,"K1: nguoi dung xac nhan E6 hop ma va da xoa; snapshot T co, K1 khong con. Nguon PL: cac truong lien quan giu nguyen r0 -> T."
+1,L1,s01f25,4709,Car,Dung,Quang,2,E7,chinh,co,PL,Theo audit K1 duoc cung cap: W 1.689->1.729 m (2.3% so voi K1); H 1.518->1.718 m (11.6% so voi K1); Tam XY dich 0.518 m; Day Z thay doi -0.100 m (gia dinh z la tam). Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f35,4713,Truck,Dung,Quang,2,E3,chinh,co,T,Theo audit K1 duoc cung cap: H 2.663->2.263 m (17.7% so voi K1); Day Z thay doi +0.401 m (gia dinh z la tam). Nguon T: T da sua cac truong lien quan so voi r0 nhung van lech chieu cao >15%.
+1,L1,s01f35,4713,Truck,Dung,Quang,2,E2,chinh,co,T,Theo audit K1 duoc cung cap: H 2.663->2.263 m (17.7% so voi K1); Day Z thay doi +0.401 m (gia dinh z la tam). Nguon T: T da sua cac truong lien quan so voi r0 nhung day van lech >0.30 m.
+1,L1,s01f35,4716,Car,Dung,Quang,2,E7,chinh,co,T,Theo audit K1 duoc cung cap: Tam XY dich 0.667 m. Nguon T: T da sua cac truong lien quan so voi r0 nhung tam van lech >0.30 m.
+1,L1,s01f45,4744,Car,Dung,Quang,2,E1,nang,co,PL,Theo audit K1 duoc cung cap: Yaw doi 174.77 deg (nguoc dau >90 deg). Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f45,4757,Car,Dung,Quang,2,E6,chinh,co,PL,"K1: nguoi dung xac nhan E6 hop ma va da xoa; snapshot T co, K1 khong con. Nguon PL: cac truong lien quan giu nguyen r0 -> T."
+1,L1,s01f45,4761,Car,Dung,Quang,2,E7,chinh,co,T,Theo audit K1 duoc cung cap: Tam XY dich 0.858 m. Nguon T: T da sua cac truong lien quan so voi r0 nhung tam van lech >0.30 m.
+1,L1,s01f55,4778,Car,Dung,Quang,2,E3,chinh,co,PL,Theo audit K1 duoc cung cap: L 4.700->4.538 m (3.6%); W 1.837->2.120 m (13.4%); H 1.541->1.298 m (18.8%); Tam XY dich 0.163 m. Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f55,4780,Car,Dung,Quang,2,E3,chinh,co,PL,Theo audit K1 duoc cung cap: L 3.702->3.780 m (2.1%); H 1.489->1.175 m (26.7%); Tam XY dich 0.251 m. Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f55,4782,Cyclist,Dung,Quang,2,E3,chinh,co,PL,Theo audit K1 duoc cung cap: L 1.688->1.193 m (41.6%); H 1.712->1.667 m (2.7%); Tam XY dich 0.248 m. Nguon PL: cac truong lien quan giu nguyen r0 -> T.
+1,L1,s01f55,4786,Car,Dung,Quang,2,E6,chinh,co,PL,"K1: nguoi dung xac nhan E6 hop ma va da xoa; snapshot T co, K1 khong con. Nguon PL: cac truong lien quan giu nguyen r0 -> T."

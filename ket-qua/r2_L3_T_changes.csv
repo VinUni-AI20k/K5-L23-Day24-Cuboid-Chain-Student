@@ -1,0 +1,22 @@
+frame,r1_K2_id,r2_T_id,field,before,after,reason
+s03f05,3551,5431,class,Car,Truck,Van có quảng cáo chở hàng; phần thân bị xe đen phía trước che. Đổi Car thành Truck và bật occluded.
+s03f05,3551,5431,occluded,0,1,Van có quảng cáo chở hàng; phần thân bị xe đen phía trước che. Đổi Car thành Truck và bật occluded.
+s03f05,3554,5434,occluded,0,1,Xe tải nhỏ phía xa bị van và xe gần hơn che một phần.
+s03f05,3555,5432,occluded,0,1,Van trắng phía sau bị các xe gần hơn che một phần; giữ lớp Car của đầu vào.
+s03f15,3557,5440,occluded,0,1,"Audi trắng phía sau xe đen, bị che một phần đầu/thân."
+s03f15,3559,5441,occluded,0,1,Xe màu cam phía trước bị xe tải nhỏ gần hơn che một phần.
+s03f15,3561,5442,occluded,0,1,Xe trắng phía xa bị Audi và xe gần hơn che một phần.
+s03f15,3568,5443,occluded,0,1,Nhóm xe hai bánh sát lề; phần xe/người phía sau chồng che với người/xe gần hơn ở phía trước. Bật occluded; đề nghị K1 kiểm lại ca đông vật này.
+s03f15,3571,5444,class,Car,Truck,Ảnh cam05/cam06 thấy rõ van quảng cáo vận chuyển hàng (货拉拉APP). Đổi Car thành Truck theo công năng quan sát được.
+s03f25,3575,5461,yaw,1.5761,4.717692653589793,"Camera trước thấy đuôi Mercedes; hướng đầu xe đi ra xa ego. Đảo yaw thêm pi, không đổi tâm/kích thước."
+s03f25,3577,5459,occluded,0,1,"Xe sau dải cây giữa đường, phần thân dưới bị bụi cây che; bật occluded."
+s03f25,3578,5458,occluded,0,1,"Xe sau dải cây giữa đường, phần thân dưới bị bụi cây che; bật occluded."
+s03f25,3580,,scope_50m,59.34537934653624,removed,Bỏ khỏi task vòng 2 vì tâm cách LiDAR >50 m theo guideline v0; bản vòng 1 và bản sao lưu vẫn được giữ.
+s03f35,3585,5464,occluded,0,1,Người mang túi cam bị xe trắng che theo hướng nhìn LiDAR. Bật occluded. Giữ kích thước: cụm điểm ngoài hộp thuộc nền phía sau theo ảnh chiếu điểm.
+s03f45,3590,5472,occluded,0,1,Người và xe tay ga sau hàng rào; thanh rào che một phần bánh/thân dưới.
+s03f45,3592,5471,occluded,0,1,Người đi xe đạp sau hàng rào; thanh rào che một phần bánh/thân dưới.
+s03f45,3593,5475,yaw,1.596,4.737592653589793,"Xe phía trước cùng chiều: camera thấy phần đuôi, không phải đầu xe. Đảo yaw thêm pi."
+s03f45,3596,,scope_50m,65.08333004051562,removed,Bỏ khỏi task vòng 2 vì tâm cách LiDAR >50 m theo guideline v0; bản vòng 1 và bản sao lưu vẫn được giữ.
+s03f55,3603,5477,occluded,0,1,Người và xe đạp sau hàng rào; thanh rào che bánh/thân dưới.
+s03f55,3605,5486,occluded,0,1,Xe buýt phía sau bị Audi gần ego và cảnh vật phía trước che một phần; bật occluded.
+s03f55,3606,5485,occluded,0,1,Xe buýt ở làn bên kia bị dải cây giữa đường che phần thân dưới.
