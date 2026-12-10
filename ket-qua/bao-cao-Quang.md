@@ -16,18 +16,6 @@ File trên nhánh nhóm có hai bảng nối tiếp, lặp tiêu đề ở dòng
 
 Có 46 cặp cùng frame, class và hình học giữa bản task 52 và bản 55 hộp nhưng ID thay đổi. Bảng `snapshots/doi-chieu/L2_doi_chieu_ID.csv` nối các cặp duy nhất; 9 hộp bổ sung chưa được suy thành 9 lỗi E5. Hương cần dùng đúng bản đầu vào để xuất K2 L2.
 
-## Kết quả chạy QC bổ sung
-
-Đã chạy nguyên `checks.py` của nhóm, profile mặc định conservative, trên 10 snapshot T/K1 vòng 1 của L1-L5. Dữ liệu dùng 300 BIN từ Data-VF, chỉ giữ ở thư mục local bị Git bỏ qua. Không sửa nhãn tự động theo cờ.
-
-- 7 luật được nạp. Có 165 cờ duy nhất, 3 cờ khớp audit.
-- Audit đầu vào gồm 5 dòng Hùng và 7 dòng Hương. Có 11 lỗi đối chiếu được; 1 E3 ngoài 50 m được loại khỏi mẫu đo.
-- Recall: 3/11 = 27,3%. Precision tối thiểu theo audit: 3/165 = 1,8%.
-- E8: 3/6 lỗi audit được bắt. Các cờ không khớp chưa được kết luận là báo nhầm; còn phải xem đúng snapshot trên LiDAR/camera.
-- Số này mô tả audit hiện có, chưa phải đánh giá toàn bộ lỗi của cả nhóm.
-
-Đầu vào audit và kết quả đo được lưu trong `quang-qc/`. Các dòng Hương thiếu dấu đóng nháy đã được sửa cú pháp, không đổi nội dung ca. Nguồn snapshot: main ec3ff92, L3 K1 lấy từ nhánh huong c9d04d6; L2 K1 đã sửa bảng bị nối như mô tả trên.
-
 ## Còn cần chốt
 
 1. Người kiểm xác nhận mã lỗi, mức và nguồn cho 21 ca L1 trong audit Quang.
