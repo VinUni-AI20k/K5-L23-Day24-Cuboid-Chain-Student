@@ -1,0 +1,123 @@
+{
+  "member": "Quang",
+  "round": 2,
+  "L2_author_and_reviews": {
+    "r2_L2_T.csv": {
+      "exists": true,
+      "rows": 55,
+      "frames": [
+        "s02f05",
+        "s02f15",
+        "s02f25",
+        "s02f35",
+        "s02f45",
+        "s02f55"
+      ],
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee"
+    },
+    "r2_L2_K1.csv": {
+      "exists": true,
+      "rows": 55,
+      "frames": [
+        "s02f05",
+        "s02f15",
+        "s02f25",
+        "s02f35",
+        "s02f45",
+        "s02f55"
+      ],
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee"
+    },
+    "r2_L2_K2.csv": {
+      "exists": true,
+      "rows": 55,
+      "frames": [
+        "s02f05",
+        "s02f15",
+        "s02f25",
+        "s02f35",
+        "s02f45",
+        "s02f55"
+      ],
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee"
+    }
+  },
+  "review_confirmation_source": "Quang reported that Huong K1 and Trai K2 confirmed keeping the same labels.",
+  "remaining_roles": {
+    "L5_K1": {
+      "input": "r2_L5_T.csv",
+      "input_status": {
+        "exists": true,
+        "rows": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517"
+      },
+      "output": "r2_L5_K1.csv",
+      "output_status": {
+        "exists": true,
+        "rows": 68,
+        "frames": [
+          "s05f05",
+          "s05f15",
+          "s05f25",
+          "s05f35",
+          "s05f45",
+          "s05f55"
+        ],
+        "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+        "basis": "Unchanged copy of actual round 2 T, prepared at Quang request; no new visual review recorded."
+      },
+      "next_reviewer": "Dung",
+      "input_source": "origin/feat/hung-r2-L5-T @ 547d4d6"
+    },
+    "L1_K2": {
+      "input": "r2_L1_K1.csv",
+      "input_status": {
+        "exists": true,
+        "rows": 98,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
+      },
+      "output": "r2_L1_K2.csv",
+      "output_status": {
+        "exists": true,
+        "rows": 98,
+        "frames": [
+          "s01f05",
+          "s01f15",
+          "s01f25",
+          "s01f35",
+          "s01f45",
+          "s01f55"
+        ],
+        "sha256": "acfac8f91ae5b3fce6473aadb39c2f67bc57530a4648ceb7165847b32c9eb70a"
+      },
+      "previous_reviewer": "Trai",
+      "input_confirmation_source": "Quang reported that Trai confirmed the unchanged 98-box L1 K1 result.",
+      "file_origin": "Prepared from final round 1 L1 K2; accepted as unchanged K1 following the user-relayed Trai confirmation.",
+      "output_basis": "Quang requested unchanged K2; no new geometry edits or findings supplied."
+    }
+  },
+  "round2_personal_metrics": {
+    "recall": null,
+    "precision": null,
+    "improvement": null,
+    "reason": "Files available; no corresponding round 2 visual-audit/improvement measurements supplied for Quang L5 K1 and L1 K2."
+  },
+  "all_personal_round2_roles_complete": false,
+  "personal_snapshot_files_complete": true
+}

@@ -78,4 +78,5 @@
   "audit_rows": 58,
   "audit_status": "official_group_aggregation_merged",
   "scope_note": "scripts/audit_report.py summarizes all 58 official rows; it does not apply the 50m filter used by script_eval.py."
+  ]
 }
