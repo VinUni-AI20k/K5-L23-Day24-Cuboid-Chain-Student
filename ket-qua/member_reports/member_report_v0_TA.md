@@ -42,7 +42,7 @@ Cách đo: `python ket-qua/checks.py ket-qua/snapshots/r2_L1_T.csv --data-vf <Da
 | L1 | T | `r1_L1_T.csv` 100 cuboid từ pre-label cấu hình đã chỉnh (task 35); sửa tay 6 hộp nghiêng, đổi 1 Car thành Truck, tách 1 hộp chứa 2 người |
 | L5 | K1 | `r1_L5_K1.csv` 89 cuboid (so với T: giữ 70, sửa 18, xóa 1, thêm 1; tiết kiệm 88,4%); cờ 32 → 0; 24 dòng audit; task 36 |
 | L4 | K2 | `r1_L4_K2.csv` 79 cuboid (so với K1: giữ 76, sửa 3, xóa 9; tiết kiệm 94,7%); 13 dòng audit (9 hộp ma E6 do pre-label sinh); task 37 |
-| Lead | — | gộp 31 PR của nhóm; duyệt CR-L2-01, 02, 03; sửa định dạng `audit_log_r1.csv` (31 dòng sai số cột) |
+| Lead | — | gộp 27 PR (của cả nhóm, kể cả của tôi); duyệt CR-L2-01, 02, 03; sửa định dạng `audit_log_r1.csv` (31 dòng sai số cột) |
 
 ## Thay đổi sẽ thử ở vòng 2
 
