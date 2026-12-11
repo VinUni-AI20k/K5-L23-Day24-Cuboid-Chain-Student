@@ -82,6 +82,7 @@ VEHICLES = {"Car", "Truck", "Bus"}
 # Tỷ lệ điểm sát ngoài mép / điểm trong hộp để gắn cờ E7. Thử trên dữ liệu tự tạo:
 # hộp xe 4,4 m dời 0,8 m theo chiều dài cho tỷ lệ ~0,17; hộp đúng ~0. Chỉnh sau khi đo vòng 1.
 E7_RATIO = 0.10
+E6_SPILL = 0.40  # vòng 2: điểm ngoài/điểm trong vượt mức này thì hộp nằm trên cây, rào… (hộp ma), không phải lệch tâm
 
 
 def _local(points, box):
@@ -161,10 +162,11 @@ def _bev_iou(a, b):
 
 
 def rule_lop(box, ctx):
-    """E4 · Lớp không khớp kích thước theo ranh giới [R-RL-1] của guideline v0 (dung sai 10%)."""
+    """E4 · Lớp không khớp kích thước theo ranh giới [R-RL-1] (dung sai 10%), đã áp CR-L2-01."""
     cls, l, w, h = box["cls"], box["l"], box["w"], box["h"]
+    # Bỏ nhánh "Truck quá nhỏ" theo CR-L2-01: xe tải nhỏ có thùng (có chiếc dài 3,1 m) vẫn là Truck,
+    # LiDAR không thấy cabin tách thùng nên chỉ camera phân biệt được với Car.
     wrong = ((cls == "Car" and (l > 5.3 * 1.1 or h > 2.1 * 1.1))
-             or (cls == "Truck" and l <= 5.3 and w <= 2.1 and h <= 2.1 * 0.95)
              or (cls == "Bus" and l < 10.0 * 0.9)
              or (cls == "Pedestrian" and max(l, w) > 1.2)
              or (cls == "Cyclist" and max(l, w) < 1.0))
@@ -172,13 +174,16 @@ def rule_lop(box, ctx):
 
 
 def rule_lech(box, ctx):
-    """E7 · Hộp cắt cụm điểm: nhiều điểm của vật nằm sát ngoài mép hộp (trong vành 0,6 m).
+    """E7 (hoặc E6 khi tràn quá nhiều) · Hộp cắt cụm điểm: nhiều điểm của vật nằm sát ngoài mép hộp (trong vành 0,6 m).
     Che khuất chỉ làm mất điểm chứ không sinh điểm ngoài hộp, nên luật không báo nhầm khi chỉ thấy một mặt."""
     margin = 0.3 if box["cls"] == "Pedestrian" else 0.6
     u, v, _ = _object_points(box, ctx, margin)
     inside = (abs(u) <= box["l"] / 2) & (abs(v) <= box["w"] / 2)
     n_in, n_out = int(inside.sum()), int((~inside).sum())
-    return ["E7"] if n_out >= 10 and n_out > E7_RATIO * max(n_in, 1) else []
+    if n_out < 10 or n_out <= E7_RATIO * max(n_in, 1):
+        return []
+    # Vòng 1: mọi lỗi E7 thật có tỷ lệ ≤ 0,38, còn 19/31 hộp ma (cây, rào) có tỷ lệ > 0,40.
+    return ["E6"] if n_out > E6_SPILL * max(n_in, 1) else ["E7"]
 
 
 def rule_truc(box, ctx):
