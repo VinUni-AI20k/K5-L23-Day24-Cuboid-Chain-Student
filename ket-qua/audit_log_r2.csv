@@ -53,3 +53,9 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L4,s02f35,4748,Car,TD,TA,2,E7,chinh,co,T,"cụm 90 điểm lệch 0.82 m so với tâm hộp (dọc -0.80, ngang +0.18); cách xe 39.8 m; dời hộp theo cụm điểm",co
 2,L4,s02f35,4749,Car,TD,TA,2,E7,chinh,co,T,"cụm 216 điểm lệch 0.90 m so với tâm hộp (dọc +0.90, ngang +0.08); cách xe 30.6 m; dời hộp theo cụm điểm",co
 2,L4,s03f13,4752,Car,TD,TA,2,E7,nhe,co,T,"cụm 478 điểm lệch 0.35 m so với tâm hộp (dọc -0.35, ngang +0.01); cách xe 14.3 m; dời hộp theo cụm điểm",co
+2,L3,s05f43,2160,Car,TC,TD,3,E1,nang,co,PL,"ngược đầu, camera thấy đèn hậu ở đầu hộp cũ; người kiểm xoay 180° tay trên CVAT (192° -> 12°); cach xe 44.0 m",khong
+2,L3,s05f43,2156,Car,TC,TD,3,E7,chinh,co,T,"hộp lệch khỏi thân xe ở view Top; người kiểm dời tâm 0,94 m tay trên CVAT; cach xe 40.4 m",khong
+2,L3,s04f14,2077,Car,TC,TD,3,E6,chinh,co,T,hộp ma: camera không thấy xe ở vị trí hộp; người kiểm xóa tay trên CVAT; cach xe 21.4 m,co
+2,L3,s05f26,2139,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 3,09 m > 2,9; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 9.88/2.90/3.10; cach xe 34.4 m",co
+2,L3,s05f26,2170,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 3,09 m > 2,9; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 9.88/2.90/3.10; cach xe 37.3 m",co
+2,L3,s05f43,2168,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 2,29 m < 2,4; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 5.00/2.40/2.57; cach xe 43.7 m",co
