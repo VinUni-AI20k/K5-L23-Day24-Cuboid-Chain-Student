@@ -1,0 +1,8 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,nguon_thuc_te
+1,L2,s02f10,6070,Cyclist,T2,T4,3,E2,chinh,khong,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.405 m, nền -1.783 m, lệch +0.378 m; 69 ô nền, RMS 0.014 m; giữ nguyên, chờ kiểm Side.",mo_phong_lidar
+1,L3,s01f45,162,Car,T3,T4,2,E2,chinh,co,PL,"Mô phỏng vai K1. R-999DOAHONG-04: đáy -2.129 m, nền -1.457 m, lệch -0.672 m; 53 ô nền, RMS 0.059 m; đã căn z, giữ 277/281 điểm thân.",mo_phong_lidar
+1,L3,s01f47,238,Car,T3,T1,3,E2,chinh,co,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.528 m, nền -1.060 m, lệch -0.469 m; 33 ô nền, RMS 0.057 m; đã căn z, giữ 49/49 điểm thân.",mo_phong_lidar
+1,L3,s01f44,111,Car,T3,T1,3,E2,chinh,khong,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.800 m, nền -1.488 m, lệch -0.312 m; 63 ô nền, RMS 0.062 m; giữ nguyên, chờ kiểm Side.",mo_phong_lidar
+1,L3,s01f45,150,Car,T3,T1,3,E2,chinh,khong,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.912 m, nền -1.509 m, lệch -0.403 m; 67 ô nền, RMS 0.057 m; giữ nguyên, chờ kiểm Side.",mo_phong_lidar
+1,L3,s01f47,229,Pedestrian,T3,T1,3,E2,chinh,khong,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.244 m, nền -1.673 m, lệch +0.428 m; 39 ô nền, RMS 0.050 m; giữ nguyên, chờ kiểm Side.",mo_phong_lidar
+1,L3,s01f47,248,Car,T3,T1,3,E2,chinh,khong,PL,"Mô phỏng vai K2. R-999DOAHONG-04: đáy -1.834 m, nền -1.484 m, lệch -0.350 m; 63 ô nền, RMS 0.072 m; giữ nguyên, chờ kiểm Side.",mo_phong_lidar

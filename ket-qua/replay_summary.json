@@ -1,0 +1,144 @@
+{
+  "source": "mo_phong_lidar",
+  "seed": 24,
+  "parts": {
+    "L1": {
+      "raw": 148,
+      "boxes": 142,
+      "scope": 142,
+      "measured": 21,
+      "near_r0": 74,
+      "near_v1": 68,
+      "initial_e2": 0,
+      "r1_e2": 0,
+      "target_r2_e2": 0,
+      "r2_e2": 0,
+      "fixes_r1": 0,
+      "fixes_r2_t": 0,
+      "fixes_r2_review": 0,
+      "kept": 111,
+      "edited": 29,
+      "deleted": 8,
+      "added": 2
+    },
+    "L2": {
+      "raw": 168,
+      "boxes": 109,
+      "scope": 103,
+      "measured": 24,
+      "near_r0": 126,
+      "near_v1": 80,
+      "initial_e2": 1,
+      "r1_e2": 1,
+      "target_r2_e2": 0,
+      "r2_e2": 1,
+      "fixes_r1": 0,
+      "fixes_r2_t": 0,
+      "fixes_r2_review": 0,
+      "kept": 81,
+      "edited": 10,
+      "deleted": 77,
+      "added": 18
+    },
+    "L3": {
+      "raw": 250,
+      "boxes": 251,
+      "scope": 251,
+      "measured": 26,
+      "near_r0": 168,
+      "near_v1": 169,
+      "initial_e2": 6,
+      "r1_e2": 4,
+      "target_r2_e2": 2,
+      "r2_e2": 1,
+      "fixes_r1": 2,
+      "fixes_r2_t": 1,
+      "fixes_r2_review": 2,
+      "kept": 240,
+      "edited": 10,
+      "deleted": 0,
+      "added": 1
+    },
+    "L4": {
+      "raw": 230,
+      "boxes": 37,
+      "scope": 37,
+      "measured": 19,
+      "near_r0": 146,
+      "near_v1": 35,
+      "initial_e2": 0,
+      "r1_e2": 0,
+      "target_r2_e2": 0,
+      "r2_e2": 0,
+      "fixes_r1": 0,
+      "fixes_r2_t": 0,
+      "fixes_r2_review": 0,
+      "kept": 29,
+      "edited": 5,
+      "deleted": 196,
+      "added": 3
+    }
+  },
+  "trap": {
+    "L1": "s04f16",
+    "L2": "s02f15",
+    "L3": "s01f43",
+    "L4": "s03f48"
+  },
+  "sha256": {
+    "r2_L1_K2.csv": "40ec51cc3937d6ae3846aa6358aaadc229642fe11d200399c91339e3b7b6fb1e",
+    "r2_L2_K2.csv": "48a808f92de8edb6a17fe9467ce6558e7db0af9d3d0a703ace28c9e6c8c4320f",
+    "r2_L3_K2.csv": "edd8b634108b5864d6de9a6833db11d5b706edbf8d3208bde1b09fa208849ef7",
+    "r2_L4_K2.csv": "ba362172e07c0f7661c26b80941ccd65c73e13cb470fd3500d80eb10bc691a0c",
+    "guideline_v1.md": "d73af627c4e69404412a132ee21a9c8b2576b071ff6070d8aba17b647945ac28",
+    "schedule_r2.csv": "a8967fa1fcd311588c281caedcb2ab4a9501a6ec890dbc06797f1d0980ac6a7c"
+  },
+  "reference": {
+    "class": {
+      "Car": {
+        "ref": 356,
+        "out": 356,
+        "tp": 356,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "Truck": {
+        "ref": 0,
+        "out": 0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "f1": null
+      },
+      "Bus": {
+        "ref": 4,
+        "out": 4,
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "Cyclist": {
+        "ref": 156,
+        "out": 156,
+        "tp": 156,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      },
+      "Pedestrian": {
+        "ref": 17,
+        "out": 17,
+        "tp": 17,
+        "fp": 0,
+        "fn": 0,
+        "f1": 1.0
+      }
+    },
+    "matched": 533,
+    "reverse": 0,
+    "mean_bottom": 0.004138086303939963,
+    "mean_size": 0.0
+  }
+}

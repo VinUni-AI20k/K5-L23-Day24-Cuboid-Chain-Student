@@ -141,7 +141,7 @@ flowchart LR
 
 | Khi cần | Dùng |
 | --- | --- |
-| Chia lượt và xuất snapshot CVAT | [Lệnh T1–T3](ngay-24/lab-24.md#t1t3--chia-lượt-và-xuất-snapshot), [mẫu audit vòng 1](templates/audit_log_r1.csv) |
+| Chia lượt và xuất snapshot CVAT | [Trang chia phần việc](docs/lab/phan-chia-cong-viec.html), `python scripts/data_vf_schedule.py Data-VF --members T1 T2 T3 T4 --seed 24`, [lệnh T1–T3](ngay-24/lab-24.md#t1t3--chia-lượt-và-xuất-snapshot), [mẫu audit vòng 1](templates/audit_log_r1.csv) |
 | Viết thêm luật và xem audit | [Lệnh T4–T6](ngay-24/lab-24.md#t4t6--sprint-và-cổng-qc), [starter ba luật](scripts/checks_starter.py), [mẫu audit vòng 2](templates/audit_log_r2.csv) |
 | Quyết định có giao lô | [Phiếu QC 5](docs/qc5.html), [mẫu kiểm cuboid](docs/qc5.csv), [mẫu quét frame](docs/qc5-frames.csv) |
 | Soát đủ tệp trước khi nộp | `python -m labkit`; dùng `--checkpoint round-1` hoặc `--checkpoint qc` nếu đang giữa buổi |

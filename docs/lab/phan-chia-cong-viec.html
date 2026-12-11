@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Chia phần việc · Day 24</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17243b;
+      --muted: #59677d;
+      --line: #d9e1ec;
+      --paper: #ffffff;
+      --canvas: #f5f7fb;
+      --blue: #2457a7;
+      --blue-soft: #eaf1ff;
+      --green: #24734e;
+      --amber: #946000;
+      --red: #a13434;
+      --shadow: 0 12px 34px #243b5b12;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); line-height: 1.55; }
+    a { color: var(--blue); }
+    button, input, textarea { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+    header { padding: 38px 0 28px; background: linear-gradient(135deg, #eaf1ff, #f7f9fd 68%); border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 8px; color: var(--blue); font-size: .82rem; font-weight: 750; letter-spacing: .09em; text-transform: uppercase; }
+    h1 { margin: 0; max-width: 780px; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; letter-spacing: -.035em; }
+    .lede { max-width: 760px; margin: 16px 0 0; color: var(--muted); font-size: 1.08rem; }
+    main { padding: 26px 0 56px; }
+    .flow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 22px; padding: 0; list-style: none; }
+    .flow li { display: flex; align-items: center; gap: 11px; min-height: 68px; padding: 12px 15px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); color: var(--muted); }
+    .flow li.active { border-color: #9ab7ed; background: var(--blue-soft); color: var(--ink); }
+    .flow b { display: grid; flex: 0 0 32px; width: 32px; height: 32px; place-items: center; border-radius: 50%; background: #e8edf5; color: var(--ink); }
+    .flow .active b { background: var(--blue); color: white; }
+    .grid { display: grid; grid-template-columns: minmax(270px, .83fr) minmax(0, 1.5fr); gap: 18px; align-items: start; }
+    .card { padding: 22px; border: 1px solid var(--line); border-radius: 18px; background: var(--paper); box-shadow: var(--shadow); }
+    .card + .card { margin-top: 18px; }
+    h2 { margin: 0 0 5px; font-size: 1.25rem; }
+    .hint { margin: 0 0 17px; color: var(--muted); font-size: .93rem; }
+    label { display: block; margin: 14px 0 6px; font-weight: 700; }
+    input, textarea, select { width: 100%; padding: 10px 12px; border: 1px solid #bcc8d8; border-radius: 9px; background: #fff; color: var(--ink); }
+    input:focus, textarea:focus, button:focus-visible, a:focus-visible { outline: 3px solid #8fb3f6; outline-offset: 2px; }
+    textarea { min-height: 220px; resize: vertical; font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .9rem; }
+    .member-list { display: grid; gap: 8px; }
+    .member-row { display: grid; grid-template-columns: 44px 1fr; align-items: center; gap: 8px; }
+    .member-row span { color: var(--muted); font-weight: 750; }
+    .button-row { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 15px; }
+    button, .button { display: inline-flex; justify-content: center; align-items: center; min-height: 42px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: var(--ink); text-decoration: none; font-weight: 750; cursor: pointer; }
+    button.primary, .button.primary { border-color: var(--blue); background: var(--blue); color: #fff; }
+    button:hover, .button:hover { filter: brightness(.97); }
+    button:disabled { cursor: not-allowed; opacity: .48; }
+    .status { min-height: 28px; margin: 12px 0 0; color: var(--muted); font-size: .92rem; }
+    .status.error { color: var(--red); font-weight: 700; }
+    .status.good { color: var(--green); font-weight: 650; }
+    .summary { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+    .pill { padding: 5px 10px; border-radius: 999px; background: #eef2f7; color: #394960; font-size: .84rem; font-weight: 700; }
+    .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+    th { background: #f3f6fa; font-size: .82rem; white-space: nowrap; }
+    tr:last-child td { border-bottom: 0; }
+    td.frames { min-width: 265px; color: #45546b; font-family: ui-monospace, "Cascadia Code", Consolas, monospace; font-size: .8rem; overflow-wrap: anywhere; }
+    .two-tables { display: grid; gap: 16px; }
+    .round-title { margin: 0 0 8px; font-size: 1rem; }
+    .note { margin: 18px 0 0; padding: 13px 15px; border-left: 4px solid #dda735; border-radius: 8px; background: #fff8e8; color: #5f4a1b; font-size: .92rem; }
+    .next { margin-top: 18px; }
+    .next ol { margin-bottom: 0; padding-left: 22px; }
+    .journey { margin-top: 22px; }
+    .journey-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .journey-head h2 { font-size: 1.55rem; }
+    .journey-head p { max-width: 620px; margin: 0; color: var(--muted); }
+    .steps { display: grid; gap: 12px; counter-reset: stage; }
+    .stage { position: relative; display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 14px; padding: 19px; border: 1px solid var(--line); border-radius: 16px; background: var(--paper); box-shadow: var(--shadow); counter-increment: stage; }
+    .stage::before { content: counter(stage, decimal-leading-zero); display: grid; width: 48px; height: 48px; place-items: center; border-radius: 14px; background: var(--blue-soft); color: var(--blue); font-weight: 850; }
+    .stage h3 { margin: 0 0 5px; font-size: 1.08rem; }
+    .stage p { margin: 5px 0; color: var(--muted); }
+    .stage ul, .stage ol { margin: 8px 0 0; padding-left: 21px; }
+    .stage li { margin: 4px 0; }
+    .stage .deliverable { display: inline-block; margin-top: 8px; padding: 5px 9px; border-radius: 8px; background: #edf7f1; color: var(--green); font-size: .86rem; font-weight: 750; }
+    .person-panel { margin-top: 20px; }
+    .person-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px; margin-bottom: 14px; }
+    .person-head h2 { font-size: 1.45rem; }
+    .person-head p { margin: 0; color: var(--muted); }
+    .person-picker { width: min(260px, 100%); }
+    .assignments { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .assignment { padding: 17px; border: 1px solid var(--line); border-radius: 14px; background: #fbfcfe; }
+    .assignment h3 { margin: 0 0 8px; font-size: 1rem; }
+    .assignment p { margin: 5px 0; color: var(--muted); }
+    .role-tag { display: inline-flex; padding: 4px 9px; border-radius: 999px; background: var(--blue-soft); color: var(--blue); font-size: .82rem; font-weight: 800; }
+    .member-tasks { margin: 10px 0 0; padding-left: 20px; }
+    .member-tasks li { margin: 5px 0; }
+    .setup-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 13px; }
+    .setup-item { padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: #fafbfd; }
+    .setup-item strong { display: block; margin-bottom: 3px; }
+    .setup-item span { color: var(--muted); font-size: .9rem; }
+    .command { display: block; margin: 9px 0; padding: 10px 12px; overflow-x: auto; border-radius: 10px; background: #17243b; color: #e9f0ff; font: .86rem/1.55 ui-monospace, "Cascadia Code", Consolas, monospace; }
+    footer { padding: 18px 0 36px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 800px) { .grid { grid-template-columns: 1fr; } }
+    @media (max-width: 700px) { .setup-grid { grid-template-columns: 1fr; } }
+    @media (max-width: 560px) { .flow { grid-template-columns: 1fr; } .assignments { grid-template-columns: 1fr; } .stage { grid-template-columns: 42px minmax(0, 1fr); gap: 10px; padding: 14px; } .stage::before { width: 38px; height: 38px; } .card { padding: 17px; } header { padding-top: 28px; } }
+    @media print { header { padding: 12px 0; } main { padding-top: 10px; } .inputs, .flow, .button-row, footer { display: none !important; } .grid { display: block; } .card { box-shadow: none; break-inside: avoid; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p class="eyebrow">Day 24 · T1–T3</p>
+      <h1>Chia phần việc và luân phiên người kiểm</h1>
+      <p class="lede">Nhập 3–5 bí danh và danh sách frame. Có thể dùng lịch Coach giao hoặc tạo danh sách có seed từ thư mục Data-VF đã giải nén trên máy bằng script đi kèm repo.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <ol class="flow" aria-label="Quy trình chia phần việc">
+      <li class="active"><b>1</b><span><strong>Nhập nhóm</strong><br>3–5 bí danh</span></li>
+      <li class="active"><b>2</b><span><strong>Dán frame</strong><br>6 frame mỗi phần việc</span></li>
+      <li class="active"><b>3</b><span><strong>Xem và tải lịch</strong><br>CSV + SHA256</span></li>
+    </ol>
+
+    <div class="grid">
+      <section class="card inputs" aria-labelledby="input-title">
+        <h2 id="input-title">Thông tin đầu vào</h2>
+        <p class="hint">Giữ thứ tự bí danh cố định cho cả hai vòng. Mỗi người nhận một phần việc làm tác giả.</p>
+        <label for="member-count">Số thành viên</label>
+        <input id="member-count" type="number" min="3" max="5" value="4" inputmode="numeric">
+        <div id="members" class="member-list" aria-live="polite"></div>
+        <label for="frame-list">Frame từ Coach hoặc từ script Data-VF</label>
+        <textarea id="frame-list" spellcheck="false" placeholder="s01f00&#10;s01f01&#10;s01f02&#10;…"></textarea>
+        <label for="frames-file">Hoặc nạp file frames.txt</label>
+        <input id="frames-file" type="file" accept=".txt,text/plain">
+        <p class="hint">Dán một mã mỗi dòng (hoặc phân tách bằng dấu cách). Định dạng: <code>s01f01</code>. Cần đúng 6 × số thành viên mã khác nhau.</p>
+        <div class="button-row">
+          <button id="make-schedule" class="primary" type="button">Tạo lịch phân công</button>
+          <button id="clear" type="button">Xóa đầu vào</button>
+        </div>
+        <p id="status" class="status" role="status" aria-live="polite">Chưa tạo lịch.</p>
+      </section>
+
+      <section>
+        <div class="card" aria-labelledby="preview-title">
+          <h2 id="preview-title">Lịch bàn giao</h2>
+          <p class="hint">Xem trước theo thứ tự frame đã dán. Vòng 2 giữ T và frame, đồng thời đảo K1/K2.</p>
+          <div id="summary" class="summary"><span class="pill">Chờ dữ liệu đầu vào</span></div>
+          <div id="preview" class="two-tables" aria-live="polite">
+            <p class="hint">Lịch sẽ hiện ở đây sau khi bạn tạo.</p>
+          </div>
+          <div class="button-row">
+            <button id="download-r1" class="primary" type="button" disabled>Tải schedule.csv (vòng 1)</button>
+            <button id="download-r2" type="button" disabled>Tải schedule_r2.csv (vòng 2)</button>
+            <button id="download-frames" type="button" disabled>Tải frames.txt</button>
+          </div>
+          <p id="hash" class="hint" style="margin-top:14px">SHA256 sẽ hiện ở đây sau khi tạo lịch.</p>
+        </div>
+
+        <div class="card next" aria-labelledby="next-title">
+          <h2 id="next-title">Sau khi chia lịch</h2>
+          <p>Để lấy frame từ dữ liệu đã giải nén, chạy ở thư mục gốc repo:</p>
+          <pre><code>python scripts/data_vf_schedule.py Data-VF --members T1 T2 T3 T4 --seed 24</code></pre>
+          <p class="hint">Thay T1–T4 bằng bí danh thật. Script chỉ đọc Data-VF đã giải nén tại đường dẫn đưa vào; không tải hoặc sao chép dữ liệu. Mỗi máy cần có Data-VF cục bộ để chạy pre-label và kiểm tra. Script chọn bốn đoạn sáu frame liền nhau từ bốn sequence khác nhau, rồi ghi lịch, SHA256 và bảng đối chiếu BIN. Mã frame dùng chỉ số từ 0: <code>s01f00</code> là BIN đầu tiên trong sequence. Nạp <code>local/frames.txt</code> ở trên để xem lại phân công. Seed giúp chọn lại đúng cùng một bộ frame.</p>
+          <ol>
+            <li>Đối chiếu <code>local/frame_manifest.csv</code> với tên BIN trong Data-VF.</li>
+            <li>Ghi nhận mã nhóm và xác nhận frame/task với Coach trước khi bắt đầu.</li>
+            <li>Kiểm từng task đúng sáu frame, sau đó xuất snapshot sau mỗi lượt T → K1 → K2.</li>
+          </ol>
+          <p class="note"><strong>Quy tắc vai:</strong> vòng 1, K1 là thành viên kế tiếp và K2 là người sau đó trong danh sách. Vòng 2 đảo hai vai kiểm. Script lấy frame từ dữ liệu cục bộ; xác nhận task/frame với Coach trước khi gán nhãn.</p>
+          <p class="hint" style="margin:14px 0 0"><a href="../../ket-qua/lich-thanh-vien.md">Mở lịch cụ thể của T1–T4</a> · <a href="../../ngay-24/lab-24.md">Mở lệnh T1–T3 đầy đủ</a> · <a href="../../CHECKPOINTS.md">Mở checkpoints</a></p>
+        </div>
+      </section>
+    </div>
+
+    <section class="journey" aria-labelledby="journey-title">
+      <div class="journey-head">
+        <div><p class="eyebrow">Luồng từ chuẩn bị đến nộp</p><h2 id="journey-title">Mỗi bước làm gì, ai làm, lưu ở đâu?</h2></div>
+        <p>Lịch mẫu hiện có 4 phần việc. Một người điều phối tạo và chia lịch; sau đó mỗi tác giả giữ task của mình, K1 và K2 lần lượt kiểm trên máy tác giả.</p>
+      </div>
+
+      <div class="steps">
+        <article class="stage">
+          <div><h3>Chuẩn bị dữ liệu trên máy của từng thành viên</h3>
+            <p>Mỗi người xin/nhận ZIP Data-VF từ Coach, giải nén cục bộ, không đưa dữ liệu thô lên fork. Cài Python 3.11+, bật CVAT local và dùng SDK cùng nhánh phiên bản của CVAT.</p>
+            <ul><li>Kiểm tra có <code>sequence_01…sequence_05/lidar</code>, calibration và camera.</li><li>Chạy <code>check_setup.py</code> để kiểm tra Data-VF, phiên bản SDK, đăng nhập và API task.</li><li>Điền bí danh thật vào <code>TEAM.md</code>; thống nhất tên bí danh cho tất cả CSV và audit.</li></ul>
+            <span class="deliverable">Mỗi máy: Data-VF cục bộ + CVAT sẵn sàng</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Điều phối viên tạo lịch chung một lần</h3>
+            <p>Chọn một máy có Data-VF đầy đủ và chạy script bằng đúng bốn bí danh. Seed cố định giúp tái tạo cùng lựa chọn frame.</p>
+            <code class="command">python scripts/data_vf_schedule.py Data-VF --members Ten1 Ten2 Ten3 Ten4 --seed 24</code>
+            <ul><li>Script chọn 4 sequence khác nhau; mỗi phần việc có 6 frame liền nhau.</li><li>Đọc <code>local/frame_manifest.csv</code> để đối chiếu mã frame với đúng file BIN.</li><li>Chia sẻ <code>ket-qua/schedule.csv</code>, <code>schedule_r2.csv</code> và <code>session.md</code> cho cả nhóm. Ghi mã nhóm và seed vào hồ sơ.</li><li>Nếu đổi bí danh hoặc seed sau khi đã tạo tệp, chỉ chạy lại với <code>--force</code> khi đã thống nhất.</li></ul>
+            <span class="deliverable">Đầu ra: lịch chung vòng 1 và vòng 2</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Mỗi tác giả T chuẩn bị phần việc của mình</h3>
+            <p>Tìm dòng có tên mình ở cột <code>T</code> trong lịch. Tác giả tạo/mở task L tương ứng trên CVAT local của mình; K1 và K2 sẽ sang máy này để kiểm.</p>
+            <ol><li>Chép 6 frame của L đó vào <code>frames_L&lt;n&gt;.txt</code> trong repo Day 14.</li><li>Tạo task 3D từ Data-VF hoặc mở đúng task Coach đã chuẩn bị; kiểm tra đủ 6 frame và ảnh camera.</li><li>Chạy PointPillars/pre-label theo hướng dẫn Day 14, nạp nhãn vào task trống. Nếu task đã có pre-label đúng, bỏ qua bước nạp.</li><li>Xuất snapshot gốc <code>r0_L&lt;n&gt;.csv</code>; viết guideline v0 và thống nhất mã lỗi E1–E8.</li></ol>
+            <span class="deliverable">Lưu: task CVAT + snapshot r0 + guideline_v0.md</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Vòng 1: tác giả → K1 → K2</h3>
+            <p>Thực hiện theo lịch vòng 1. K1 và K2 kiểm nối tiếp cùng task trên máy tác giả; mỗi người lưu ngay sau lượt của mình.</p>
+            <ul><li><strong>T:</strong> rà pre-label, sửa tâm/kích thước/yaw/đáy và lớp; lưu rồi xuất <code>r1_L&lt;n&gt;_T.csv</code>.</li><li><strong>K1:</strong> kiểm độc lập theo guideline, ghi lỗi/bằng chứng vào audit; sửa ca đã thống nhất, lưu và xuất <code>r1_L&lt;n&gt;_K1.csv</code>.</li><li><strong>K2:</strong> kiểm lại sau K1, ghi lỗi còn sót hoặc thay đổi sai; lưu và xuất <code>r1_L&lt;n&gt;_K2.csv</code>.</li><li>Ghi mọi ca vào <code>audit_log_r1.csv</code>; để ý không trộn frame/ID giữa các snapshot.</li></ul>
+            <span class="deliverable">Mỗi L: 3 snapshot vòng 1 + audit</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Sprint chung: cải thiện guideline và luật kiểm</h3>
+            <p>Cả nhóm đọc audit vòng 1, chọn điểm yếu có số liệu và thống nhất thay đổi trước vòng 2.</p>
+            <ul><li>Bổ sung ít nhất 3 luật vào starter để có ≥6 luật; chạy báo cáo precision/recall, nêu tử số và mẫu số.</li><li>Đối chiếu từng cờ với đúng snapshot và frame; ghi cờ đúng, cờ nhầm, lỗi bị bỏ sót.</li><li>Đề xuất thay đổi bằng <code>cr_form.csv</code>; chỉ đưa đề xuất đã duyệt vào <code>guideline_v1.md</code>.</li><li>Mỗi thành viên chốt một chỉ số vòng 1 và mục tiêu vòng 2 trong báo cáo cá nhân.</li></ul>
+            <span class="deliverable">Lưu: checks.py, script_report.md, cr_form.csv, guideline_v1.md</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Vòng 2: dùng lịch đảo K1/K2 và cổng QC</h3>
+            <p>Giữ nguyên tác giả, task và 6 frame; dùng lịch <code>schedule_r2.csv</code> để đổi người kiểm. Không tự đổi quy tắc ngoài thay đổi đã duyệt.</p>
+            <ul><li>T lưu snapshot <code>r2_L&lt;n&gt;_T.csv</code> sau khi sửa theo guideline v1.</li><li>Chạy luật kiểm, xử lý cờ hoặc ghi lý do giữ lại; K1 kiểm và lưu <code>r2_L&lt;n&gt;_K1.csv</code>.</li><li>K2 kiểm độc lập lần cuối và lưu <code>r2_L&lt;n&gt;_K2.csv</code>; ghi vào <code>audit_log_r2.csv</code>.</li><li>Đo lại cùng chỉ số vòng 1, cùng định nghĩa và mẫu số; ghi kết quả trong <code>member_report_v1.md</code>.</li></ul>
+            <span class="deliverable">Mỗi L: 3 snapshot vòng 2 + audit cổng QC</span>
+          </div>
+        </article>
+
+        <article class="stage">
+          <div><h3>Nghiệm thu, đối chiếu và nộp</h3>
+            <p>QA lead khóa bộ K2 vòng 2. Cả nhóm cùng lấy mẫu và ghi bằng chứng; Coach đối chiếu Gold sau khi khóa bản v1.</p>
+            <ul><li>QC5: kiểm ≥60 cuboid trong phạm vi 50 m toàn nhóm, theo hạn ngạch; quét tối thiểu 1 frame mỗi phần việc để tìm vật bị thiếu.</li><li>Điền <code>qc5.csv</code>, <code>qc5-frames.csv</code> và quyết định Release/Hold/Rework có căn cứ.</li><li>Ghi số Gold Coach công bố vào <code>gold_report.md</code>; hoàn tất <code>present.pdf</code> đủ 5 slide. Mỗi người làm exit ticket.</li><li>Chạy <code>python -m labkit --checkpoint submit</code>, chỉ commit hồ sơ. Không commit BIN/PCD, ảnh camera, BEV hoặc Gold.</li></ul>
+            <span class="deliverable">Nộp: hồ sơ ket-qua/ + link fork nhóm lên LMS</span>
+          </div>
+        </article>
+      </div>
+
+      <section class="card person-panel" aria-labelledby="person-title">
+        <div class="person-head">
+          <div><p class="eyebrow">Bảng việc cá nhân</p><h2 id="person-title">Xem lịch của từng thành viên</h2><p>Trước hết tạo lịch ở phần đầu trang. Chọn bí danh để thấy phần việc và vai ở mỗi vòng.</p></div>
+          <div class="person-picker"><label for="person-select">Thành viên</label><select id="person-select" disabled><option>Tạo lịch trước</option></select></div>
+        </div>
+        <div id="person-assignments" class="assignments"><p class="hint">Bảng vai trò sẽ hiện sau khi tạo lịch.</p></div>
+      </section>
+    </section>
+  </main>
+  <footer><div class="wrap">Day 24 · Công cụ chạy trong trình duyệt, không gửi dữ liệu ra ngoài.</div></footer>
+  <script>
+    (() => {
+      const countInput = document.querySelector('#member-count');
+      const membersBox = document.querySelector('#members');
+      const framesInput = document.querySelector('#frame-list');
+      const framesFile = document.querySelector('#frames-file');
+      const status = document.querySelector('#status');
+      const preview = document.querySelector('#preview');
+      const summary = document.querySelector('#summary');
+      const hashBox = document.querySelector('#hash');
+      const personSelect = document.querySelector('#person-select');
+      const personAssignments = document.querySelector('#person-assignments');
+      const downloads = {
+        1: document.querySelector('#download-r1'),
+        2: document.querySelector('#download-r2'),
+        frames: document.querySelector('#download-frames')
+      };
+      let result = null;
+      let memberValues = ['T1', 'T2', 'T3', 'T4', 'T5'];
+
+      function renderMembers() {
+        const count = Math.max(3, Math.min(5, Number(countInput.value) || 4));
+        countInput.value = count;
+        membersBox.replaceChildren();
+        for (let i = 0; i < count; i += 1) {
+          const row = document.createElement('div');
+          row.className = 'member-row';
+          const label = document.createElement('span');
+          label.textContent = `M${i + 1}`;
+          const input = document.createElement('input');
+          input.type = 'text';
+          input.maxLength = 24;
+          input.autocomplete = 'off';
+          input.setAttribute('aria-label', `Bí danh thành viên ${i + 1}`);
+          input.value = memberValues[i];
+          input.addEventListener('input', () => { memberValues[i] = input.value.trim(); });
+          row.append(label, input);
+          membersBox.append(row);
+        }
+      }
+
+      function csv(rows) {
+        return rows.map(row => row.map(value => {
+          const text = String(value);
+          return /[",\r\n]/.test(text) ? `"${text.replaceAll('"', '""')}"` : text;
+        }).join(',')).join('\n') + '\n';
+      }
+
+      function buildRows(members, frames, round) {
+        const rows = [['lat', 'frames', 'T', 'K1', 'K2']];
+        const [k1Step, k2Step] = round === 1 ? [1, 2] : [2, 1];
+        members.forEach((author, i) => rows.push([
+          `L${i + 1}`,
+          frames.slice(i * 6, i * 6 + 6).join(' '),
+          author,
+          members[(i + k1Step) % members.length],
+          members[(i + k2Step) % members.length]
+        ]));
+        return rows;
+      }
+
+      function makeTable(rows, round) {
+        const section = document.createElement('section');
+        const title = document.createElement('h3');
+        title.className = 'round-title';
+        title.textContent = round === 1 ? 'Vòng 1 · T → K1 → K2' : 'Vòng 2 · Đảo K1/K2';
+        const wrap = document.createElement('div');
+        wrap.className = 'table-wrap';
+        const table = document.createElement('table');
+        const thead = document.createElement('thead');
+        const headRow = document.createElement('tr');
+        rows[0].forEach(value => { const th = document.createElement('th'); th.textContent = value; headRow.append(th); });
+        thead.append(headRow);
+        const tbody = document.createElement('tbody');
+        rows.slice(1).forEach(row => {
+          const tr = document.createElement('tr');
+          row.forEach((value, index) => { const td = document.createElement('td'); td.textContent = value; if (index === 1) td.className = 'frames'; tr.append(td); });
+          tbody.append(tr);
+        });
+        table.append(thead, tbody);
+        wrap.append(table);
+        section.append(title, wrap);
+        return section;
+      }
+
+      function makeTaskCard(member, row, round, role) {
+        const [lat, frameText, author, k1, k2] = row;
+        const card = document.createElement('article');
+        card.className = 'assignment';
+        const heading = document.createElement('h3');
+        const roleNames = { T: 'Tác giả', K1: 'Người kiểm 1', K2: 'Người kiểm 2' };
+        heading.textContent = `${lat} · ${roleNames[role]}`;
+        const tag = document.createElement('span');
+        tag.className = 'role-tag';
+        tag.textContent = role;
+        const who = document.createElement('p');
+        who.textContent = `T=${author} · K1=${k1} · K2=${k2}`;
+        const frames = document.createElement('p');
+        frames.textContent = `6 frame: ${frameText}`;
+        const list = document.createElement('ol');
+        list.className = 'member-tasks';
+        let actions;
+        if (role === 'T') {
+          actions = [
+            'Là chủ task trên máy của bạn; mở hoặc tạo task có đúng sáu frame.',
+            'Nạp pre-label nếu task còn trống; kiểm bằng camera và LiDAR, sửa theo guideline hiện hành.',
+            `Lưu thay đổi và xuất snapshot ${round === 1 ? 'r1' : 'r2'}_${lat}_T.csv trước khi bàn giao cho K1.`
+          ];
+        } else if (role === 'K1') {
+          actions = [
+            `Đến máy của tác giả ${author}, mở đúng task ${lat} sau khi T đã lưu.`,
+            'Kiểm độc lập lớp, tâm, kích thước, yaw, đáy và vật bị bỏ sót; ghi lỗi cùng bằng chứng vào audit.',
+            `Áp dụng sửa đã thống nhất, lưu và xuất snapshot ${round === 1 ? 'r1' : 'r2'}_${lat}_K1.csv.`
+          ];
+        } else {
+          actions = [
+            `Đến máy của tác giả ${author}, kiểm task ${lat} sau K1.`,
+            'Rà lại độc lập theo guideline; xác nhận lỗi đã sửa hoặc ghi lỗi còn sót/ca cần phân xử.',
+            `Lưu trạng thái cuối lượt và xuất snapshot ${round === 1 ? 'r1' : 'r2'}_${lat}_K2.csv.`
+          ];
+        }
+        actions.forEach(action => { const li = document.createElement('li'); li.textContent = action; list.append(li); });
+        card.append(heading, tag, who, frames, list);
+        return card;
+      }
+
+      function renderPersonAssignments() {
+        if (!result) {
+          personSelect.disabled = true;
+          personSelect.replaceChildren(new Option('Tạo lịch trước', ''));
+          personAssignments.innerHTML = '<p class="hint">Bảng vai trò sẽ hiện sau khi tạo lịch.</p>';
+          return;
+        }
+        personSelect.disabled = false;
+        const member = personSelect.value || result.members[0];
+        personSelect.replaceChildren(...result.members.map(name => new Option(name, name)));
+        personSelect.value = member;
+        personAssignments.replaceChildren();
+        [1, 2].forEach(round => {
+          const rows = result[`rows${round}`].slice(1);
+          const section = document.createElement('section');
+          const title = document.createElement('h3');
+          title.className = 'round-title';
+          title.textContent = round === 1 ? 'Vòng 1 · T → K1 → K2' : 'Vòng 2 · đổi K1/K2';
+          const cards = document.createElement('div');
+          cards.className = 'assignments';
+          rows.forEach(row => {
+            const role = ['T', 'K1', 'K2'].find((_, index) => row[index + 2] === member);
+            if (role) cards.append(makeTaskCard(member, row, round, role));
+          });
+          section.append(title, cards);
+          personAssignments.append(section);
+        });
+      }
+
+      async function sha256(text) {
+        if (!globalThis.crypto?.subtle) return 'Trình duyệt không hỗ trợ SHA256 ở ngữ cảnh này.';
+        const bytes = new TextEncoder().encode(text);
+        const digest = await crypto.subtle.digest('SHA-256', bytes);
+        return Array.from(new Uint8Array(digest), byte => byte.toString(16).padStart(2, '0')).join('');
+      }
+
+      function download(filename, data, type = 'text/csv;charset=utf-8') {
+        const blob = new Blob([data], { type });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = filename;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+
+      function setStatus(message, kind = '') {
+        status.textContent = message;
+        status.className = `status ${kind}`.trim();
+      }
+
+      document.querySelector('#make-schedule').addEventListener('click', async () => {
+        const members = Array.from(membersBox.querySelectorAll('input'), input => input.value.trim());
+        const frames = framesInput.value.trim().split(/[\s,;]+/).filter(Boolean);
+        const badAliases = members.some(value => !value) || new Set(members.map(value => value.toLowerCase())).size !== members.length;
+        const invalidFrames = frames.some(frame => !/^s\d{2}f\d{2}$/.test(frame));
+        if (badAliases) return setStatus('Bí danh phải có giá trị và không trùng nhau.', 'error');
+        if (frames.length !== members.length * 6) return setStatus(`Cần ${members.length * 6} frame cho ${members.length} thành viên; hiện có ${frames.length}.`, 'error');
+        if (new Set(frames).size !== frames.length) return setStatus('Danh sách có frame bị lặp. Hãy kiểm lại danh sách Coach giao.', 'error');
+        if (invalidFrames) return setStatus('Có mã frame sai định dạng. Dùng dạng s01f01 (chữ thường, hai chữ số mỗi phần).', 'error');
+
+        const rows1 = buildRows(members, frames, 1);
+        const rows2 = buildRows(members, frames, 2);
+        result = { members, frames, rows1, rows2 };
+        preview.replaceChildren(makeTable(rows1, 1), makeTable(rows2, 2));
+        summary.replaceChildren();
+        [`${members.length} thành viên`, `${members.length} phần việc`, `${frames.length} frame`, '6 frame/phần việc'].forEach(value => {
+          const pill = document.createElement('span'); pill.className = 'pill'; pill.textContent = value; summary.append(pill);
+        });
+        Object.values(downloads).forEach(button => { button.disabled = false; });
+        personSelect.value = members[0];
+        renderPersonAssignments();
+        const canonical = frames.join('\n') + '\n';
+        const digest = await sha256(canonical);
+        hashBox.textContent = `SHA256 danh sách frame theo thứ tự: ${digest}`;
+        setStatus('Đã tạo lịch. Đối chiếu mã frame và bí danh trước khi tải.', 'good');
+      });
+
+      downloads[1].addEventListener('click', () => result && download('schedule.csv', csv(result.rows1)));
+      downloads[2].addEventListener('click', () => result && download('schedule_r2.csv', csv(result.rows2)));
+      downloads.frames.addEventListener('click', () => result && download('frames.txt', result.frames.join('\n') + '\n', 'text/plain;charset=utf-8'));
+      countInput.addEventListener('change', () => { memberValues = Array.from(membersBox.querySelectorAll('input'), input => input.value.trim()).concat(memberValues).slice(0, 5); result = null; Object.values(downloads).forEach(button => { button.disabled = true; }); renderMembers(); renderPersonAssignments(); });
+      personSelect.addEventListener('change', renderPersonAssignments);
+      framesFile.addEventListener('change', async () => {
+        const file = framesFile.files?.[0];
+        if (!file) return;
+        framesInput.value = await file.text();
+        setStatus(`Nạp xong ${file.name}. Bấm “Tạo lịch phân công” để xem lại.`, 'good');
+      });
+      document.querySelector('#clear').addEventListener('click', () => {
+        countInput.value = '4'; memberValues = ['T1', 'T2', 'T3', 'T4', 'T5']; framesInput.value = ''; result = null;
+        renderMembers(); preview.innerHTML = '<p class="hint">Lịch sẽ hiện ở đây sau khi bạn tạo.</p>';
+        summary.innerHTML = '<span class="pill">Chờ dữ liệu đầu vào</span>';
+        hashBox.textContent = 'SHA256 sẽ hiện ở đây sau khi tạo lịch.';
+        Object.values(downloads).forEach(button => { button.disabled = true; });
+        renderPersonAssignments();
+        setStatus('Đã xóa đầu vào.');
+      });
+      renderMembers();
+    })();
+  </script>
+</body>
+</html>
