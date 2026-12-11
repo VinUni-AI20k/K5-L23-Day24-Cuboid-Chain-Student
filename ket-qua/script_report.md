@@ -4,8 +4,8 @@
 - Tệp: `ket-qua/checks.py` (9 luật: 3 luật mẫu + 6 luật mới; `R_BUS` thêm sau khi chốt guideline v1)
 - Đo bằng: `scripts/script_eval.py` trên snapshot `_T` (dòng audit lượt 2) và `_K1` (dòng audit lượt 3) của mọi phần việc trong lịch. Không đo trên `_K2`.
 - Precision ở đây là **cận dưới**: cờ không có dòng audit có thể là lỗi người kiểm cũng bỏ sót. Cờ nhầm nêu ở mục 5 đã đối chiếu số đo cụm điểm và ảnh camera trên máy local (không đưa ảnh vào repo).
-- **Phạm vi bản này:** L1, L4, L5 (đủ T, K1, K2 trên `main`). L2 còn thiếu `r1_L2_K2`, L3 còn thiếu `r1_L3_K1` và `r1_L3_K2`; sẽ chạy lại cả 5 phần việc khi đủ.
-- **Chỉ đếm dòng audit `da_sua = co`.** `script_eval.py` đếm mọi dòng có `ma_loi`, kể cả dòng người kiểm ghi để xác nhận cờ nhầm (`da_sua = khong`, 7 dòng ở L1). Đếm cả các dòng đó thì cờ nhầm thành cờ đúng, nên bản này lọc trước khi chạy.
+- **Phạm vi:** cả 5 phần việc, 10 snapshot (`_T`, `_K1` của L1–L5). Hai lượt **không có dòng audit** theo ghi chú chốt vòng 1 của Lead (`session.md`): K1 của L2 (cờ trên `r1_L2_T` vẫn có audit lượt 2 của TC; còn `r1_L2_K1` không có lượt 3) và K1 của L3 (nên `r1_L3_T` không có audit lượt 2). Cờ trên `r1_L2_K1` và `r1_L3_T` không có gì để đối chiếu, nên bảng dưới ghi thêm precision **chỉ trên 8 snapshot có audit**. Bản trước (chỉ L1, L4, L5) giữ ở cuối mục 2 để so.
+- **Chỉ đếm dòng audit `da_sua = co`.** `script_eval.py` đếm mọi dòng có `ma_loi`, kể cả dòng người kiểm ghi để xác nhận cờ nhầm (`da_sua = khong`: 7 dòng ở L1, 7 ở L2, 36 ở L3). Đếm cả các dòng đó thì cờ nhầm thành cờ đúng, nên bản này lọc trước khi chạy.
 - `null` nghĩa là mẫu số bằng 0: recall `null` khi không có dòng audit đối chiếu được, precision `null` khi luật không gắn cờ nào.
 
 ## 1. Danh sách luật
@@ -30,42 +30,51 @@ Lệnh:
 $env:PYTHONUTF8=1; python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule.csv --data-vf "DUONG_DAN_DATA_VF" --round 1 --flags-out ket-qua/flags_eval_r1.csv --out ket-qua/script_eval_r1.json
 ```
 
+Số dưới đây dùng `checks.py` **trước khi chỉnh** (commit `3b26458`, 8 luật). Số sau khi chỉnh ở mục 7.
+
 | Chỉ số | Tử số | Mẫu số | Giá trị |
 | --- | ---: | ---: | ---: |
-| Recall (lỗi audit bị gắn cờ / lỗi audit đối chiếu được) | 39 | 86 | 0,453 |
-| Precision tối thiểu (cờ khớp audit / tổng cờ) | 39 | 140 | 0,279 |
-| Dòng audit ngoài mẫu (E5 không có hộp hoặc ID không có trong snapshot) | — | — | 6 (E5) |
+| Recall (lỗi audit bị gắn cờ / lỗi audit đối chiếu được) | 50 | 98 | 0,510 |
+| Precision tối thiểu, 10 snapshot (cờ khớp audit / tổng cờ) | 50 | 233 | 0,215 |
+| Precision tối thiểu, 8 snapshot có audit | 50 | 191 | 0,262 |
+| Dòng audit ngoài mẫu (không có hộp hoặc ID không có trong snapshot) | — | — | 8 (6 E5, 1 E2, 1 E3) |
 
-Snapshot đã chạy: 6 tệp (`r1_L1_T`, `r1_L1_K1`, `r1_L4_T`, `r1_L4_K1`, `r1_L5_T`, `r1_L5_K1`), với `checks.py` của vòng 1 và 92 dòng audit `da_sua = co` của L1, L4, L5. Nếu chạy `script_eval.py` trên cả 99 dòng (gồm 7 dòng xác nhận cờ nhầm), số ra là recall 46/93 = 0,495 và precision 46/140 = 0,329, cao hơn thực tế.
+Đầu vào: 106 dòng audit `da_sua = co` của cả 5 phần việc (98 dòng đối chiếu được). 2 dòng ngoài mẫu E2, E3 là cùng một Truck ở L3 s05f26 (5463) cách 55,8 m: `checks.py` chỉ nạp hộp trong 50 m nên `script_eval.py` xếp vào ngoài mẫu. Nếu chạy `script_eval.py` trên cả 156 dòng (gồm 50 dòng xác nhận cờ nhầm) với `checks.py` hiện tại, số ra là recall 116/146 = 0,795 và precision 116/256 = 0,453, cao hơn thực tế.
+
+Bản trước chỉ có L1, L4, L5 (6 snapshot, 92 dòng audit): recall 39/86 = 0,453, precision 39/140 = 0,279. Thêm L2, L3 làm recall tăng (L2: 11/12 lỗi của TC bị gắn cờ) nhưng precision giảm, vì TE xác nhận cờ nhầm toàn bộ cờ trên `r1_L3_K1` (28 hộp với luật vòng 1, mục 4).
 
 ## 3. Vòng 1 · theo mã lỗi
 
-Mỗi lỗi đếm một lần dù nhiều luật cùng gắn cờ.
+Mỗi lỗi đếm một lần dù nhiều luật cùng gắn cờ. Luật trước khi chỉnh. Cột "có audit" bỏ cờ trên `r1_L2_K1` và `r1_L3_T`.
 
-| Mã | Lỗi audit | Cờ | Khớp | Recall (khớp/audit) | Precision tối thiểu (khớp/cờ) | Ghi chú |
-| --- | ---: | ---: | ---: | --- | --- | --- |
-| E1 | 0 | 3 | 0 | `null` (0/0) | 0/3 | Không ai ghi lỗi E1 ở 3 phần việc này; 3 cờ `R_TRUC` chưa có ai mở lại |
-| E2 | 21 | 22 | 19 | 19/21 | 19/22 | Luật tốt nhất |
-| E3 | 8 | 10 | 4 | 4/8 | 4/10 | 4 lỗi E3 không bị gắn cờ: kích thước sai nhưng vẫn trong khoảng ±15% của Bảng 4.3 |
-| E4 | 4 | 6 | 4 | 4/4 | 4/6 | 2 cờ nhầm là cùng một xe tải nhỏ có thùng (L1 s03f15) ở `_T` và `_K1` |
-| E6 | 41 | 2 | 1 | 1/41 | 1/2 | Hộp ma trên cây, rào vẫn có nhiều điểm nên `R_PTS` không bắt; 31/41 hộp này bị `R_LECH` gắn E7 (sai mã) |
-| E7 | 11 | 97 | 11 | 11/11 | 11/97 | Bắt đủ nhưng nhiều cờ; xem mục 7 |
-| E5, E8 | 7 | — | — | không có luật | — | 6 dòng E5 không có hộp để gắn cờ; 1 dòng E8 là cờ `occluded`, chưa có luật |
+| Mã | Lỗi audit | Cờ | Khớp | Recall (khớp/audit) | Precision tối thiểu (khớp/cờ) | Precision, có audit | Ghi chú |
+| --- | ---: | ---: | ---: | --- | --- | --- | --- |
+| E1 | 0 | 5 | 0 | `null` (0/0) | 0/5 | 0/4 | Không ai ghi lỗi E1. TE xác nhận cờ nhầm `R_NGUOC` ở L3 (mũi xe cùng chiều xe cùng làn) |
+| E2 | 29 | 58 | 27 | 27/29 | 27/58 | 27/44 | 2 lỗi không bắt đều ở L4 s01f48 (30874 ở `_T`, 1784 ở `_K1`), chưa mở lại để xem vì sao `R_DAY` bỏ qua |
+| E3 | 8 | 20 | 4 | 4/8 | 4/20 | 4/15 | 4 lỗi E3 không bị gắn cờ: kích thước sai nhưng vẫn trong khoảng ±15% của Bảng 4.3 |
+| E4 | 4 | 12 | 4 | 4/4 | 4/12 | 4/9 | Cờ nhầm: xe tải nhỏ có thùng (L1 s03f15), Cyclist và Bus ở L3 TE giữ lớp |
+| E6 | 42 | 2 | 1 | 1/42 | 1/2 | 1/2 | Hộp ma trên cây, rào vẫn có nhiều điểm nên `R_PTS` không bắt; 32/42 hộp này bị `R_LECH` gắn E7 (sai mã) |
+| E7 | 14 | 136 | 14 | 14/14 | 14/136 | 14/117 | Bắt đủ nhưng nhiều cờ; xem mục 7 |
+| E5, E8 | 7 | — | — | không có luật | — | — | 6 dòng E5 không có hộp để gắn cờ; 1 dòng E8 là cờ `occluded`, chưa có luật |
 
 ## 4. Vòng 1 · theo luật
 
-| Luật | Cờ | Khớp audit | Precision tối thiểu (khớp/cờ) | Cờ nhầm đã xác nhận bằng `bev_viz.py` |
-| --- | ---: | ---: | --- | ---: |
-| `R_DAY` | 22 | 19 | 19/22 | 0. Cờ L1 s03f15 4501 ở `_T` không có dòng audit vì K1 bỏ qua, nhưng K2 xác nhận lỗi thật (hạ 0,30 m) |
-| `R_SIZE` | 10 | 4 | 4/10 | 0 (chưa mở 6 cờ còn lại) |
-| `R_PTS` | 2 | 1 | 1/2 | 0 |
-| `R_LOP` | 6 | 4 | 4/6 | 2 (cùng một xe tải nhỏ có thùng, L1 s03f15, ở `_T` và `_K1`) |
-| `R_LECH` | 97 | 11 | 11/97 | 6 (L1 K2: TC ghi `da_sua = khong` cho 6 cờ E7) |
-| `R_TRUC` | 3 | 0 | 0/3 | 0 (chưa mở) |
-| `R_NGUOC` | 0 | 0 | `null` (0/0) | 0 |
-| `R_TRUNG` | 0 | 0 | `null` (0/0) | 0 |
+Luật trước khi chỉnh. Một hộp có thể bị nhiều luật gắn cờ. "Cờ nhầm đã xác nhận" là cờ có dòng audit `da_sua = khong` (người kiểm đã mở và ghi là cờ nhầm).
 
-Ghi chú: 31 cờ `R_LECH` không khớp E7 lại nằm trên hộp mà audit ghi E6 (hộp ma trên cây, rào, chủ yếu ở L4). Luật thấy đúng hộp lỗi nhưng gán sai mã. Đây là căn cứ cho thay đổi `E6_SPILL` ở mục 7.
+| Luật | Cờ (10 snapshot) | Cờ (có audit) | Khớp audit | Precision tối thiểu, có audit | Cờ nhầm đã xác nhận |
+| --- | ---: | ---: | ---: | --- | ---: |
+| `R_DAY` | 58 | 44 | 27 | 27/44 | 14 (12 ở L3 K1, 2 ở L2 T). Cờ L1 s03f15 4501 ở `_T` không có dòng audit vì K1 bỏ qua, nhưng K2 xác nhận lỗi thật (hạ 0,30 m) |
+| `R_SIZE` | 20 | 15 | 4 | 4/15 | 5 (L3 K1) |
+| `R_PTS` | 2 | 2 | 1 | 1/2 | 0 |
+| `R_LOP` | 12 | 9 | 4 | 4/9 | 4 (xe tải nhỏ L1; 3 ở L3 K1) |
+| `R_LECH` | 136 | 117 | 14 | 14/117 | 20 (6 ở L1 K1, 4 ở L2 T, 10 ở L3 K1) |
+| `R_TRUC` | 3 | 3 | 0 | 0/3 | 0 (chưa mở) |
+| `R_NGUOC` | 2 | 1 | 0 | 0/1 | 1 (L3 K1) |
+| `R_TRUNG` | 0 | 0 | 0 | `null` (0/0) | 0 |
+
+Ghi chú:
+- 32 cờ `R_LECH` không khớp E7 lại nằm trên hộp mà audit ghi E6 (hộp ma trên cây, rào, chủ yếu ở L4). Luật thấy đúng hộp lỗi nhưng gán sai mã. Đây là căn cứ cho thay đổi `E6_SPILL` ở mục 7.
+- Ở `r1_L3_K1`, TE (K2) ghi cờ nhầm cho mọi hộp bị gắn cờ (31 hộp với `checks.py` hiện tại, gồm `R_BUS`), cùng một lý do mẫu "hộp khớp cụm điểm". Số này làm precision giảm mạnh nhưng chưa có số đo kèm từng hộp. Riêng 4 cờ `R_BUS` (5456, 5459, 5460, 5473) bị ghi cờ nhầm theo guideline v0, nhưng theo CR-L2-02 của v1 thì Bus 5459, 5460 rộng 3,09 m và 5473 rộng 2,29 m nằm ngoài 2,4–2,9 m, nên vẫn là lỗi ở vòng 2.
 
 ## 5. Ví dụ trong dữ liệu thật
 
@@ -106,15 +115,17 @@ Kết quả: 6/6 lỗi cố ý bị gắn cờ, 0 cờ trên 4 hộp đúng. Khi
 
 ## 7. Thay đổi luật sau vòng 1
 
-Đo lại trên cùng 6 snapshot và 92 dòng audit của mục 2 sau khi đổi luật: recall 39/86 = 0,453 → **58/86 = 0,674**; precision 39/140 = 0,279 → **58/138 = 0,420**. Ngưỡng mới được chọn trên chính dữ liệu này, nên vòng 2 mới là phép đo độc lập.
+Đo lại trên cùng 10 snapshot và 98 dòng audit của mục 2 sau khi đổi luật (commit `4352cc6`, chưa có `R_BUS`): recall 50/98 = 0,510 → **70/98 = 0,714**; precision 50/233 = 0,215 → **70/231 = 0,303** (chỉ snapshot có audit: 50/191 = 0,262 → **70/189 = 0,370**). Ngưỡng mới được chọn trên dữ liệu L1, L4, L5 trước khi có L2, L3; trên L2, L3 thay đổi chỉ thêm 1 cờ khớp (L2 s03f01 5606, hộp ma được gắn E6). Vòng 2 mới là phép đo độc lập.
+
+Bản trước chỉ có L1, L4, L5: recall 39/86 → 58/86, precision 39/140 → 58/138.
 
 | Luật | Thay đổi | Lý do (số đo) |
 | --- | --- | --- |
-| `R_LECH` | Tỷ lệ điểm ngoài/điểm trong > `E6_SPILL` = 0,40 thì gắn **E6** thay E7 | Cả 11 lỗi E7 thật có tỷ lệ ≤ 0,38; 19/31 hộp ma bị luật gắn cờ có tỷ lệ > 0,40. Sau khi đổi: E6 recall 1/41 → 20/41, precision 20/30; E7 precision 11/97 → 11/69, recall giữ 11/11 |
+| `R_LECH` | Tỷ lệ điểm ngoài/điểm trong > `E6_SPILL` = 0,40 thì gắn **E6** thay E7 | Cả 11 lỗi E7 thật có tỷ lệ ≤ 0,38; 19/31 hộp ma bị luật gắn cờ có tỷ lệ > 0,40. Trên 5 phần việc, sau khi đổi: E6 recall 1/42 → 21/42, precision 1/2 → 21/37; E7 precision 14/136 → 14/101, recall giữ 14/14 |
 | `R_LECH` | Giữ `E7_RATIO` = 0,10 (không nâng lên 0,25 như dự định) | Nâng lên 0,15 thì chỉ còn 7/17 cờ khớp audit, lên 0,25 còn 3/17: lỗi E7 thật hay có tỷ lệ thấp (11–19%) dù xe lệch tới 1,5 m |
-| `R_LOP` | Bỏ nhánh "Truck ≤ 5,3 × 2,1 × 2,0 m" | CR-L2-01 (guideline v1): xe tải nhỏ có thùng vẫn là Truck. Nhánh này chỉ gắn 2 cờ vòng 1, cả 2 nhầm; ở L2 có xe tải nhỏ dài 3,1 m (s03f01) nên không đặt được ngưỡng dài thay thế. E4 precision 4/6 → 4/4, recall giữ 4/4 |
-| `R_DAY` | Chưa đổi | Precision 19/22, recall 19/21. Đề xuất của TC "mặt đường không ổn định thì ghi chưa kết luận" chưa có CR `da_duyet` nên không nằm trong `guideline_v1.md`; chỉ thêm điều kiện độ lệch chuẩn nếu CR đó được duyệt. |
-| `R_BUS` (mới) | Thêm luật theo CR-L2-02 | Guideline v1 chốt luật Bus mới. Chạy trên 6 snapshot ở mục 2 ra 17 cờ, chỉ 2 khớp audit (L1 4497 rộng 3,87 m; L5 1746 rộng 2,54 m nhưng cụm ~1,85 m), vì vòng 1 kiểm theo v0 nên chưa ai coi rộng Bus là lỗi. Trên bộ v0 cuối (`r1_L1_K2`, `r1_L4_K2`) luật còn gắn cờ 7/8 Bus: 6 hộp rộng hơn cụm điểm 0,23–0,89 m (hộp 2,67–3,31 m, cụm 2,29–2,58 m); 1 hộp (L1 s02f07 5565) hẹp hơn cụm 0,22 m vì cụm lẫn cây và cột phía sau xe. Không tính `R_BUS` vào số trước/sau ở trên |
+| `R_LOP` | Bỏ nhánh "Truck ≤ 5,3 × 2,1 × 2,0 m" | CR-L2-01 (guideline v1): xe tải nhỏ có thùng vẫn là Truck. Nhánh này chỉ gắn 2 cờ vòng 1, cả 2 nhầm; ở L2 có xe tải nhỏ dài 3,1 m (s03f01) nên không đặt được ngưỡng dài thay thế. Trên 5 phần việc: E4 precision 4/12 → 4/10, recall giữ 4/4 |
+| `R_DAY` | Chưa đổi | Trên 5 phần việc: recall 27/29, precision 27/44 (snapshot có audit). Precision giảm so với L1, L4, L5 (19/22) vì TE ghi cờ nhầm 12 cờ ở L3 K1. Đề xuất của TC "mặt đường không ổn định thì ghi chưa kết luận" chưa có CR `da_duyet` nên không nằm trong `guideline_v1.md`; chỉ thêm điều kiện độ lệch chuẩn nếu CR đó được duyệt. |
+| `R_BUS` (mới) | Thêm luật theo CR-L2-02 | Guideline v1 chốt luật Bus mới. Chạy trên 10 snapshot ở mục 2 ra 29 cờ (23 trên snapshot có audit), chỉ 2 khớp audit (L1 4497 rộng 3,87 m; L5 1746 rộng 2,54 m nhưng cụm ~1,85 m), vì vòng 1 kiểm theo v0 nên chưa ai coi rộng Bus là lỗi. Trên bộ v0 cuối (`r1_L1_K2`, `r1_L4_K2`) luật còn gắn cờ 7/8 Bus: 6 hộp rộng hơn cụm điểm 0,23–0,89 m (hộp 2,67–3,31 m, cụm 2,29–2,58 m); 1 hộp (L1 s02f07 5565) hẹp hơn cụm 0,22 m vì cụm lẫn cây và cột phía sau xe. Tính cả `R_BUS`: recall giữ 70/98, precision 70/256 = 0,273 (có audit 70/209 = 0,335). Không tính `R_BUS` vào số trước/sau ở trên |
 
 ## 8. Vòng 2 · cổng QC
 
@@ -157,9 +168,10 @@ Khác biệt cần lưu ý khi so hai vòng: K1/K2 đổi chỗ, guideline v1 th
 
 ## 10. Kết luận
 
-- Vòng 1 (L1, L4, L5): recall 39/86 = 0,453, precision tối thiểu 39/140 = 0,279. Lỗi bỏ sót lớn nhất là hộp ma E6: 40/41 lỗi không bị `R_PTS` bắt, vì hộp đặt trên cây và rào vẫn có nhiều điểm.
-- `R_DAY` là luật đáng tin nhất: bắt 19/21 lỗi E2, 19/22 cờ đúng.
-- `R_LECH` bắt đủ 11/11 lỗi E7 nhưng chỉ 11/97 cờ đúng mã. 31 cờ khác rơi đúng vào hộp ma (E6). Sau khi tách theo tỷ lệ 0,40, tổng recall lên 58/86 = 0,674 và precision lên 58/138 = 0,420.
+- Vòng 1 (cả 5 phần việc, luật trước khi chỉnh): recall 50/98 = 0,510, precision tối thiểu 50/233 = 0,215 (50/191 = 0,262 nếu bỏ 2 snapshot không có audit). Lỗi bỏ sót lớn nhất là hộp ma E6: 41/42 lỗi không bị `R_PTS` bắt, vì hộp đặt trên cây và rào vẫn có nhiều điểm.
+- `R_DAY` là luật đáng tin nhất: bắt 27/29 lỗi E2, 27/44 cờ đúng trên snapshot có audit.
+- `R_LECH` bắt đủ 14/14 lỗi E7 nhưng chỉ 14/136 cờ đúng mã. 32 cờ khác rơi đúng vào hộp ma (E6). Sau khi tách theo tỷ lệ 0,40, tổng recall lên 70/98 = 0,714 và precision lên 70/231 = 0,303 (70/189 = 0,370 trên snapshot có audit).
 - Không nâng ngưỡng E7: lỗi E7 thật có tỷ lệ điểm ngoài thấp (11–19%) dù xe lệch tới 1,5 m. Ở K1 L1 đã bỏ qua 17 cờ E7 tỷ lệ thấp, và K2 tìm lại 11 lỗi thật trong số đó.
 - Theo CR-L2-02, phần lớn hộp Bus vòng 1 rộng quá: `R_BUS` gắn cờ 7/8 Bus trên bộ v0 cuối của L1, L4, trong đó 6 hộp rộng hơn cụm điểm 0,23–0,89 m. Tác giả vòng 2 cần thu rộng các hộp này về theo cụm điểm.
-- (Bổ sung khi có L2, L3 và số đo vòng 2.)
+- L3 K1 có 36 dòng cờ nhầm dùng chung một lý do mẫu, trong đó 4 cờ `R_BUS` vẫn là lỗi theo v1. Vòng 2 nên ghi số đo cho từng cờ giữ lại (như các tệp `flags_L*_r2_*.csv`).
+- (Bổ sung khi có số đo vòng 2.)
