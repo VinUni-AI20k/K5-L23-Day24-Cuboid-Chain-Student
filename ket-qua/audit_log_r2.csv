@@ -43,3 +43,13 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L3,s05f43,5883,Bus,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_SIZE): K1 xem camera, giữ lớp và kích thước như kết luận K2 vòng 1",co
 2,L3,s05f43,5883,Bus,TC,TE,2,E4,nhe,khong,T,"cờ nhầm (R_LOP): K1 xem camera, giữ lớp và kích thước như kết luận K2 vòng 1",co
 2,L3,s05f43,5884,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L4,s01f23,4690,Car,TD,TA,2,E7,chinh,co,T,"cụm 429 điểm lệch 0.50 m so với tâm hộp (dọc -0.50, ngang -0.07); cách xe 19.4 m; dời hộp theo cụm điểm",co
+2,L4,s01f23,4698,Car,TD,TA,2,E7,chinh,co,T,"cụm 79 điểm lệch 0.74 m so với tâm hộp (dọc +0.74, ngang -0.03); cách xe 36.4 m; dời hộp theo cụm điểm",co
+2,L4,s01f23,4700,Cyclist,TD,TA,2,E7,nhe,co,T,"cụm 49 điểm lệch 0.50 m so với tâm hộp (dọc +0.32, ngang +0.38); cách xe 41.7 m; dời hộp theo cụm điểm",co
+2,L4,s01f48,4722,Car,TD,TA,2,E7,nhe,co,T,"cụm 355 điểm lệch 0.34 m so với tâm hộp (dọc -0.33, ngang +0.06); cách xe 22.3 m; dời hộp theo cụm điểm",co
+2,L4,s01f48,4727,Car,TD,TA,2,E7,chinh,co,T,"cụm 63 điểm lệch 0.88 m so với tâm hộp (dọc -0.82, ngang -0.31); cách xe 20.5 m; dời hộp theo cụm điểm và chỉnh lại hướng, kích thước",khong
+2,L4,s01f48,4730,Car,TD,TA,2,E6,chinh,co,T,"hộp ma: camera cam01 thấy bụi cây và hàng rào ven đường, không có xe; có 288 điểm trong hộp nhưng cao nhất 1,36 m trên nền là cây; xóa hộp",khong
+2,L4,s02f03,4736,Car,TD,TA,2,E7,chinh,co,T,"cụm 315 điểm lệch 0.90 m so với tâm hộp (dọc +0.88, ngang +0.18); cách xe 18.5 m; dời hộp theo cụm điểm",co
+2,L4,s02f35,4748,Car,TD,TA,2,E7,chinh,co,T,"cụm 90 điểm lệch 0.82 m so với tâm hộp (dọc -0.80, ngang +0.18); cách xe 39.8 m; dời hộp theo cụm điểm",co
+2,L4,s02f35,4749,Car,TD,TA,2,E7,chinh,co,T,"cụm 216 điểm lệch 0.90 m so với tâm hộp (dọc +0.90, ngang +0.08); cách xe 30.6 m; dời hộp theo cụm điểm",co
+2,L4,s03f13,4752,Car,TD,TA,2,E7,nhe,co,T,"cụm 478 điểm lệch 0.35 m so với tâm hộp (dọc -0.35, ngang +0.01); cách xe 14.3 m; dời hộp theo cụm điểm",co
