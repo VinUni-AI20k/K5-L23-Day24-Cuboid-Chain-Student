@@ -1,27 +1,26 @@
 # Bàn giao audit cá nhân vòng 2 của Quang
 
-Ngày bàn giao: 11/12/2026. Nhóm dùng guideline v1 theo xác nhận Quang, chi tiết tại `guideline_confirmation_Quang.md`.
+Ngày bàn giao: 11/12/2026. Guideline dùng chung: v1.
 
-## File gửi Hùng tổng hợp
+## File gửi Hùng
 
-`audit_log_r2_Quang.csv` theo đúng 14 cột của `templates/audit_log_r2.csv`, hiện chỉ có header. Chưa có ca lỗi được xác nhận đủ căn cứ để ghi thành dòng audit trong hồ sơ cá nhân này. Điều đó không đồng nghĩa toàn bộ dữ liệu có 0 lỗi hoặc đã kiểm trực quan đầy đủ.
+`audit_log_r2_Quang.csv` có đủ 14 cột theo mẫu, hiện có 0 dòng lỗi đã xác nhận. Các cờ chưa phân xử được theo dõi riêng dưới đây. Số lỗi thực tế chưa xác định; việc kiểm trực quan toàn bộ hộp chưa có đầy đủ bằng chứng trong hồ sơ.
 
-| Lượt Quang phụ trách | Đầu vào | Bản bàn giao | Trạng thái bằng chứng |
+| Lượt | Đầu vào | Bản bàn giao | Kết quả và phạm vi kiểm |
 | --- | --- | --- | --- |
-| K1 L5, lượt 2 | r2_L5_T.csv, Hùng | r2_L5_K1.csv, 68 hộp | Giữ nguyên. Đã chạy QC và xem hai cờ E2/E3 tại s05f05 #3266 bằng camera/LiDAR. Chưa đủ căn cứ sửa hình học. |
-| K2 L1, lượt 3 | r2_L1_K1.csv, Trại | r2_L1_K2.csv, 98 hộp | Giữ nguyên theo yêu cầu Quang. Xác nhận Trại giữ nguyên K1 do Quang chuyển lại. Chưa có bằng chứng kiểm trực quan độc lập toàn bộ hộp hoặc phát hiện mới để ghi audit. |
+| K1 L5, lượt 2 | r2_L5_T.csv, Hùng | r2_L5_K1.csv, 68 hộp | Giữ nguyên. Đã chạy QC và đối chiếu camera/LiDAR cho hai cờ E2/E3 tại s05f05 #3266. Chưa đủ căn cứ sửa hình học. |
+| K2 L1, lượt 3 | r2_L1_K1.csv, Trại | r2_L1_K2.csv, 98 hộp | Quang giữ nguyên K1. Nguồn xác nhận K1 của Trại do Quang cung cấp; chưa có bằng chứng kiểm trực quan độc lập toàn bộ hộp hoặc phát hiện mới. |
 
-## Cờ và ca cần theo dõi
+## Các ca đang theo dõi
 
-- L5 #3266 E2 và E3: giữ hình học do chưa xác định được mặt đường và biên vật trong vùng cây che. Mỗi cờ có giải trình trong `qc_handoff/r2_L5_K1/r2_L5_K1_resolutions.csv`. Cổng K1 là `ready_to_handoff` với 2 cờ giữ có lý do, chưa phải xác nhận không còn lỗi.
-- L5 #3266 E8: ứng viên cần xác minh hộp có đúng là xe bị che trên camera hay không. Chưa đổi thuộc tính, không ghi thành lỗi E8 đã xác nhận.
-- Chi tiết quan sát: `quang_L5_r2_review.md` và `quang_L5_r2_qc_review.csv`. Không gộp các dòng cờ này vào audit lỗi đã xác nhận.
-- Git main d0d60c0 hiện đã có `r2_L5_K2.csv`, 68 hộp. Hồ sơ Dũng ghi nhận giữ nguyên và chưa xác minh trực quan độc lập các cờ. Việc có snapshot K2 chưa giải quyết hai cờ bằng chứng còn thiếu.
+- **E2/E3, L5 s05f05 #3266:** giữ hình học do chưa xác định được mặt đường và biên vật trong vùng cây che. Giải trình từng cờ tại `qc_handoff/r2_L5_K1/r2_L5_K1_resolutions.csv`. Cổng K1 là `ready_to_handoff` với hai cờ giữ có lý do.
+- **Ứng viên E8, cùng hộp:** cần xác minh liên hệ hộp với xe bị che trên camera. Thuộc tính giữ nguyên, chưa ghi thành lỗi audit.
+- **L5 K2:** main d0d60c0 đã có `r2_L5_K2.csv`, 68 hộp. Dũng ghi nhận giữ nguyên; hồ sơ chưa có xác minh trực quan độc lập để phân xử hai cờ.
 
-## Cách tổng hợp
+Chi tiết quan sát tại `quang_L5_r2_review.md` và `quang_L5_r2_qc_review.csv`.
 
-Hùng có thể ghi nhận Quang đã gửi file audit và biên bản này, với 0 dòng lỗi đã xác nhận được bàn giao và các ca còn mở nêu trên. Không tạo dòng E0 hoặc dòng không có mã lỗi để mô tả một lượt không có phát hiện. Nếu sau này có ca được xác nhận, bổ sung đúng lượt/người kiểm, mã lỗi, mức, nguồn và bằng chứng của ca đó.
+## Số liệu bàn giao
 
-Precision, recall và tỷ lệ lỗi vòng 2 chưa có đủ số liệu để kết luận. Mức đạt mục tiêu cải thiện xử lý theo RUBRIC.md như báo cáo cá nhân, không suy từ hai CSV giống nhau.
+Hùng tổng hợp 0 dòng lỗi đã xác nhận của Quang, kèm các ca còn mở nêu trên. Khi xác nhận được lỗi, bổ sung đúng người kiểm, lượt, mã lỗi, mức, nguồn và bằng chứng.
 
-Bàn giao này chỉ thêm hồ sơ audit. Không sửa hoặc ghi đè snapshot, audit vòng 1 hay audit tổng hợp của nhóm.
+Precision, recall và tỷ lệ lỗi vòng 2 chưa đủ số liệu để tính. Tỷ lệ đạt mục tiêu cải thiện áp dụng theo RUBRIC.md và báo cáo cá nhân.

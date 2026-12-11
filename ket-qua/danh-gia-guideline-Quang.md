@@ -2,7 +2,7 @@
 
 Quang phụ trách tổng hợp. Nguồn đánh giá: `audit_log_r1.csv` do Hùng gộp trên main tại 3c4502c (audit được bổ sung ở f44e1a2), cùng `guideline_v0.md`, `cr_form.csv` và `guideline_v1.md`.
 
-## Audit đang cho thấy gì?
+## Kết quả audit
 
 Audit hiện có 67 dòng, gắn với 62 mã hộp/phát hiện theo phần việc và frame. Bản 58 dòng là bản trước khi Hùng bổ sung 9 dòng L2 K2. Không có dòng thiếu mã lỗi, mức hoặc nguồn; không trùng khóa vòng/phần/frame/ID/người kiểm/lượt/mã lỗi. Đây là kiểm tra hồ sơ, chưa phải kiểm chứng lại từng nhận xét trên camera.
 
@@ -24,7 +24,7 @@ Có 43 dòng ghi đã sửa và 24 dòng ghi chưa sửa. Cả 24 dòng chưa s�
 
 K1 do Trại xác nhận đã kiểm 46 hộp và không phát hiện lỗi: không thêm dòng lỗi vào audit. Bằng chứng lượt không phát hiện lỗi ở review_notes_r1.md và audit_r1_Trai.md. K2 do Hương kiểm đã có 9 dòng E5 (3 nặng, 6 chính), tất cả ghi đã sửa. Chín frame/ID khớp đúng 9 hộp bổ sung trong K2 55 hộp so với K1 46 hộp. Vì vậy nhận xét thiếu audit L2 K2 chỉ đúng với bản cũ 58 dòng, không đúng với bản 67 dòng hiện tại.
 
-## Guideline v0 cần làm rõ chỗ nào?
+## Các quy tắc cần làm rõ
 
 | Chủ đề | Đánh giá từ audit | Hành động cần có trong quy tắc vòng 2 |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ K1 do Trại xác nhận đã kiểm 46 hộp và không phát hiện lỗi: kh�
 
 E5 gần xe và E1 ngược đầu cần ưu tiên vì mức nặng, dù số dòng ít hơn E8. Ca E5 đang nằm trên bản trước sửa, không tự suy thành quyết định QC5 của bản v1 chưa được khóa; cần sửa và kiểm lại. Nếu còn E5 nặng được xác minh ở lượt QC5 thì áp dụng Rework theo lab.
 
-## Ba Change Request hiện tại có phù hợp không?
+## Đánh giá ba Change Request
 
 | Mã đề xuất | Đánh giá | Cần theo dõi ở vòng 2 |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ E5 gần xe và E1 ngược đầu cần ưu tiên vì mức nặng, dù số d�
 | DX-QUANG-02: ghi căn cứ occluded | Ưu tiên cao nhất theo tần suất 33 dòng E8. V1 đã phân biệt che khuất và thưa điểm. | Kiểm đủ 19 ca E8 L4 chưa sửa; đo số ca E8 còn lại trên cùng bộ hộp trước/sau. |
 | DX-QUANG-03: ghi z/h trước và sau | Phù hợp với E2/E3 cùng xuất hiện ở một số hộp. V1 đã yêu cầu kiểm cả đáy và nóc. | Rà lại 2 ca E2 L4 chưa sửa, ghi khoảng hở đáy theo mặt đường cục bộ; không tự coi thay đổi kích thước là sửa đúng. |
 
-Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và changelog v1. Quang đã chuyển lại xác nhận cả nhóm thống nhất dùng v1; mốc triển khai cụ thể và đơn đổi yêu cầu của Coach (nếu có) chưa được cung cấp. Việc Quang chốt đề xuất không thay cho xác nhận từng ca nhãn của các người kiểm.
+Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và changelog v1. Quang xác nhận nhóm thống nhất dùng v1. Hồ sơ chưa có mốc triển khai cụ thể hoặc đơn đổi yêu cầu của Coach. Kết quả từng ca nhãn được theo dõi riêng trong audit.
 
 ## Phần nên bổ sung trước khi bắt đầu vòng 2
 
@@ -56,4 +56,4 @@ Ba đề xuất đã có Rule ID, bằng chứng, người duyệt Quang và cha
 
 Audit tổng hợp chính thức có 14 dòng người kiểm Quang: 5 E3, 4 E7, 3 E6, 1 E2 và 1 E1. Đã đồng bộ đúng 14 dòng này sang `audit_log_r1_Quang.csv`, giữ nguyên mã lỗi/mức/nguồn do Hùng gộp. Bản cũ 21 ca thay đổi T/K1 đã được giữ ở local và lịch sử Git; không tính 21 thay đổi đó thành 21 lỗi, không gộp lại vào audit chính để tránh đếm hai lần.
 
-**Kết luận:** v1 đã cụ thể hơn v0 ở che khuất, hộp ma và sửa đáy. Chưa đủ căn cứ nói guideline đã có hiệu quả trước khi xử lý 24 dòng chưa sửa và đo lại vòng 2. Việc cần làm ngay là chốt đầu vào, xử lý ca E5 nặng, rà các ca E8 còn lại và thống nhất cách ghi bằng chứng cho cả nhóm.
+V1 đã cụ thể hơn v0 ở che khuất, hộp ma và sửa đáy. Chưa đủ căn cứ nói guideline đã có hiệu quả trước khi xử lý 24 dòng chưa sửa và đo lại vòng 2. Việc cần làm ngay là chốt đầu vào, xử lý ca E5 nặng, rà các ca E8 còn lại và thống nhất cách ghi bằng chứng cho cả nhóm.

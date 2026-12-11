@@ -6,9 +6,9 @@
 | --- | --- | ---: | --- |
 | T L2 | snapshots/r2_L2_T.csv | 55 | Bản K2 vòng 1 của Hương, giữ nguyên nhãn |
 | K1 L5 | snapshots/r2_L5_K1.csv | 68 | T vòng 2 của Hùng tại 547d4d6; giữ hình học và kèm giải thích cờ QC |
-| K2 L1 | snapshots/r2_L1_K2.csv | 98 | Giữ nguyên K1 theo yêu cầu Quang; xác nhận Trại giữ nguyên K1 được Quang chuyển lại |
+| K2 L1 | snapshots/r2_L1_K2.csv | 98 | Quang giữ nguyên K1; nguồn xác nhận của Trại lưu trong hồ sơ bàn giao |
 
-L2 có đủ T/K1/K2, mỗi bản 55 hộp. Theo xác nhận Quang chuyển lại, Hương kiểm K1 và Trại kiểm K2 giữ nguyên kết quả. Nguồn xác nhận lưu trong `quang_round2_readiness.json`. Không có thời điểm kiểm được cung cấp. L1 K1/K2 cùng 98 hộp có nguồn ban đầu từ bản cuối vòng 1; việc dùng lại K1 được ghi theo xác nhận Trại do Quang chuyển lại.
+L2 có đủ T/K1/K2, mỗi bản 55 hộp. Quang xác nhận đã nhận kết quả giữ nguyên từ Hương K1 và Trại K2. L1 K1/K2 cùng 98 hộp, dùng lại dữ liệu bản cuối vòng 1 theo xác nhận K1 của Trại được Quang cung cấp. Nguồn và phạm vi xác nhận lưu tại `quang_round2_readiness.json`.
 
 ## Audit L2 và guideline
 
@@ -28,9 +28,9 @@ File đối chiếu: `qc_handoff/r2_L5_K1/r2_L5_K1_gate.json`, bảng flags/reso
 
 ## Điểm yếu và số đo cải thiện
 
-Vòng 1, K2 ghi thêm 8 ca E8 sau Quang K1 L1: **8/97 = 8,25%** trong 50 m. Mục tiêu đề xuất là giảm một nửa tỷ lệ, xuống khoảng 4,12%. Hành động là đối chiếu camera khi xác định che khuất, kiểm cả trường hợp bật/tắt sai và lưu bằng chứng trước khi chuyền. Chưa có mốc chốt trước vòng 2 được cung cấp cho mục tiêu đề xuất này.
+Vòng 1, K2 ghi thêm 8 ca E8 sau Quang K1 L1: **8/97 = 8,25%** trong 50 m. Mục tiêu đề xuất là giảm một nửa tỷ lệ, xuống khoảng 4,12%. Hành động là đối chiếu camera khi xác định che khuất, kiểm cả trường hợp bật/tắt sai và lưu bằng chứng trước khi chuyền. Mục tiêu ở trạng thái đề xuất; hồ sơ chưa có mốc chốt trước vòng 2.
 
-Chưa có audit K2 L5 vòng 2 tương ứng để đo lại cùng chỉ số. Tỷ lệ lỗi E8 vòng 2, precision, recall và mức cải thiện đo được để `null`. Theo mục “Cách tính 7 điểm cải thiện” trong `RUBRIC.md`, trường hợp thiếu số liệu so sánh được có **tỷ lệ đạt mục tiêu bằng 0**. Đây là cách tính rubric, không phải kết luận vòng 2 có 0 lỗi.
+Chưa có audit K2 L5 vòng 2 tương ứng để đo lại cùng chỉ số. Tỷ lệ lỗi E8 vòng 2, precision, recall và mức cải thiện đo được để `null`. Theo mục “Cách tính 7 điểm cải thiện” trong `RUBRIC.md`, trường hợp thiếu số liệu so sánh được có **tỷ lệ đạt mục tiêu bằng 0**. Số lỗi vòng 2 vẫn chưa xác định.
 
 Số QC tự động bổ sung: K1 L1 vòng 1 có 26 cờ/97 hộp (26,80 cờ/100 hộp); K1 L5 vòng 2 có 2 cờ/68 hộp (2,94 cờ/100 hộp). Hai lượt khác phần việc và đây là cờ theo luật, không phải số lỗi người kiểm xác nhận. Không dùng hai số này thay chỉ số E8 hoặc kết luận đạt mục tiêu.
 
