@@ -68,3 +68,36 @@
 1,L1,s03f18,5691,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 778 điểm tâm (-0.03,+0.07) nằm trong hộp
 1,L1,s02f07,5667,Bus,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 148 điểm ở đuôi Bus nằm trong hộp
 1,L1,s03f15,5682,Car,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 70/79 điểm nằm trong hộp
+1,L4,s01f48,30874,Cyclist,TD,TE,2,E2,chinh,co,T,day doi 0.52 m; cach xe 18.7 m; hạ đáy chạm mặt đường ở view Side
+1,L4,s01f48,30874,Cyclist,TD,TE,2,E3,chinh,co,T,kich thuoc 1.56/0.70/1.30 -> 1.68/0.70/1.59; cach xe 18.7 m; chiều cao chỉnh theo cụm điểm
+1,L4,s01f48,30904,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 29.0 m; co script E3; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f48,31229,Pedestrian,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.1 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f48,31230,Pedestrian,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 13.5 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f48,31238,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 12.5 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f48,31239,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.3 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f48,31240,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 16.7 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f03,31241,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 15.3 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f03,31243,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 13.4 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31244,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 15.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31245,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 22.7 m; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31246,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.7 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31247,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 21.7 m; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31248,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 17.7 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31249,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 22.1 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31250,Pedestrian,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 8.6 m; co script E3 E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s02f35,31251,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 19.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,30972,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 30.9 m; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,30974,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 27.4 m; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,31252,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 10.0 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,31253,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 20.3 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,31254,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 7.7 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f13,31255,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 12.1 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31001,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 32.6 m; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31256,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 12.7 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31257,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 19.5 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31258,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 8.2 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31259,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.3 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31260,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 31.5 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31261,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.1 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31262,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 11.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s03f55,31263,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 15.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
