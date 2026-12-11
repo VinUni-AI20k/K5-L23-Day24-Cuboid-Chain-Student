@@ -1,13 +1,13 @@
-# Báo cáo cá nhân vòng 1 · Quang
+# Báo cáo cá nhân vòng 1 của Quang
 
 ## Việc đã làm và file bàn giao
 
 - Tác giả L2: gán thủ công 46 hộp/6 frame, xuất r1_L2_T.csv.
 - K1 L1 của Dũng: T có 101 hộp, K1 có 98 hộp. Audit tổng hợp chính thức ghi 14 dòng do Quang kiểm: 5 E3, 4 E7, 3 E6, 1 E2 và 1 E1. Một hộp có thể có nhiều mã lỗi, nên không tính 14 dòng thành 14 hộp riêng.
-- K2 L5 của Hùng: file r1_L5_K2.csv giữ nguyên 75 hộp của K1 theo yêu cầu người dùng, không thêm lỗi vào audit.
+- K2 L5 của Hùng: file r1_L5_K2.csv giữ nguyên 75 hộp của K1 theo quyết định của Quang; audit không có phát hiện mới được xác nhận.
 - Guideline owner: đã có guideline_v0.md, cr_form.csv gồm 3 đề xuất và guideline_v1.md có changelog; người xác nhận 3 đề xuất ghi Quang.
 
-Audit cá nhân hiện lấy đúng 14 dòng người kiểm Quang từ audit_log_r1.csv của Hùng ở main a7740c4. Không còn dùng 21 thay đổi CSV làm danh sách lỗi. Bản đối chiếu cũ vẫn có trong lịch sử Git và local.
+Audit cá nhân gồm 14 dòng người kiểm Quang, trích từ audit_log_r1.csv do Hùng tổng hợp. Số lỗi tính theo dòng audit, không tính theo số thay đổi giữa hai CSV.
 
 ## Điểm cần cải thiện ở lượt kiểm
 
@@ -25,8 +25,8 @@ Vòng 2 Quang kiểm K1 L5 thay vì L1, K2 là Dũng thay vì Trại. Khác ph�
 
 1. Rà từng hộp theo Top/Side/Front và camera; kiểm cả occluded đang bật sai lẫn tắt sai. Ghi vật che và góc quan sát.
 2. Kiểm đầu/đuôi, mặt đường, đủ kích thước; chạy QC trước khi chuyền và ghi lý do cho cờ giữ lại.
-3. Là T L2, K1 L5, K2 L1 theo schedule_r2.csv; chỉ xuất snapshot sau lượt thật.
-4. Nhóm cần dùng cùng guideline. Ghi chú ban đầu từng có hai cách ghi v0/v1. Nhóm sau đó thống nhất dùng v1 theo xác nhận Quang; xem guideline_confirmation_Quang.md.
+3. Thực hiện T L2, K1 L5 và K2 L1 theo schedule_r2.csv; lưu snapshot và audit cho từng lượt.
+4. Áp dụng guideline v1 dùng chung. Xác nhận phiên bản tại guideline_confirmation_Quang.md.
 
 ## K1/K2 của L2
 
