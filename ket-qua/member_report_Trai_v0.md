@@ -7,7 +7,7 @@ Trạng thái: số liệu vòng 1 đã có; mục tiêu vòng 2 là đề xuấ
 - Tác giả L3: xuất r0 và bản tác giả vòng 1; phần việc đã qua Hương kiểm K1 và Hùng kiểm K2.
 - K1 kiểm Quang/L2: theo xác nhận của Trại, chưa phát hiện lỗi, giữ nguyên nhãn và bàn giao snapshot 46 hộp. Không thêm dòng lỗi giả vào audit.
 - K2 kiểm Dũng/L1: audit ghi 8 E8 đã sửa; đối chiếu K1/K2 cho thấy 8 lần occluded từ 0 sang 1.
-- Phụ trách đo QC: bàn giao audit cá nhân cho Hùng tổng hợp, lấy audit chính thức 58 dòng trên main qua PR #14, ghi nguồn và đo đủ 10 snapshot T/K1 bằng bản 7 luật main. Kết quả vòng 1 trên 56 lỗi gắn được cuboid: 23 lỗi khớp, 161 cờ; recall 41,07%, precision tối thiểu 14,29%. Một E3 ngoài 50 m và một E5 chưa có cuboid được báo riêng. Chi tiết lựa chọn đúng bản L2 K1 và mẫu số xem script_report.md.
+- Phụ trách đo QC: bàn giao audit cá nhân cho Hùng tổng hợp, lấy audit chính thức cập nhật 67 dòng trên main qua PR #20, ghi nguồn và đo đủ 10 snapshot T/K1 bằng bản 7 luật main. Kết quả vòng 1 trên 56 lỗi gắn được cuboid: 23 lỗi khớp, 161 cờ; recall 41,07%, precision tối thiểu 14,29%. Một E3 ngoài 50 m và 10 E5 chưa có cuboid được báo riêng. Chi tiết lựa chọn đúng bản L2 K1 và mẫu số xem script_report.md.
 
 ## Điểm yếu và chỉ số so sánh
 
@@ -42,3 +42,5 @@ Dùng hàng 50 m vì nhóm giữ nguyên guideline. Hàng 30 m chỉ để tham 
 5. Tính mức đạt mục tiêu theo rubric, giới hạn 0–1; chưa có dữ liệu vòng 2 thì để trống/null, không ghi đã giảm lỗi.
 
 Chưa có số liệu cải thiện vòng 2. Kết quả review Quang không phát hiện lỗi được ghi cho vòng 1; không dùng nó thay bằng chứng lượt K2 vòng 2.
+
+Cập nhật 11/12: vòng 2 đã được nhóm chốt dùng guideline v1 theo xác nhận trực tiếp của Trại. Mốc v0 và mục tiêu ở trên giữ để đối chiếu; trạng thái mới xem `member_report_Trai_v1.md`.

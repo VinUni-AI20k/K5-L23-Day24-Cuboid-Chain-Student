@@ -73,3 +73,7 @@ Xem `qc_round2_handoff.md` cho lệnh chạy đủ tham số, lịch năm ngư�
 ## Cập nhật lượt tác giả L3 vòng 2
 
 Đã lưu task CVAT 53 từ K2 vòng 1, xuất `snapshots/r2_L3_T.csv` (59 hộp/6 frame) và chạy QC Conservative 50 m. Còn một cờ E3 được giữ có lý do; cổng `ready_to_handoff`, mã thoát 0. Hùng vẫn cần kiểm K1, xác nhận ca che khuất cây/hàng rào và các ca ưu tiên, rồi Hương kiểm K2. Chi tiết sửa đổi, đối chiếu ID và hạn chế: [r2_L3_T_handoff.md](r2_L3_T_handoff.md). Chưa có audit vòng 2 để tính cải thiện; main đã có r2_L1_K1 và r2_L2_K2 theo xác nhận giữ nguyên do Quang chuyển lại; lượt làm này chỉ xác minh trực tiếp L3, không ghi đè hai file đó. Cần nối hồ sơ bàn giao/QC đúng phiên bản cho các lượt đã có.
+
+## Thay thế trạng thái cũ · 11/12/2026
+
+Xác nhận hiện hành: nhóm dùng guideline v1. Đủ T/K1 toàn nhóm, đã chạy cờ R2; audit R2 chưa có. Snapshot L3 có K1/K2 nhưng K2 khai báo kiểm một phần. Hai lượt Trại L1 K1/L2 K2 có file nhưng còn 25 cờ local pending_review. Lịch và mô tả v0 ở trên là lịch sử; dùng `kiem-tra-hoan-thanh-Trai.md` và `member_report_Trai_v1.md` cho công việc tiếp theo.

@@ -72,7 +72,7 @@ So sánh cùng profile, phạm vi và khóa lỗi giữa hai vòng. Nêu số h�
 
 | Đầu việc trong phân công | Trạng thái và bằng chứng |
 | --- | --- |
-| Nhận audit/snapshot từ nhóm | Đã nhận audit chính thức 58 dòng từ main. Có đủ T/K1 để đo, L2 K1 dùng bản task 52 đúng lượt đã kiểm. |
+| Nhận audit/snapshot từ nhóm | Đã nhận audit chính thức cập nhật 67 dòng từ main. Có đủ T/K1 để đo, L2 K1 dùng bản task 52 đúng lượt đã kiểm. |
 | Chạy L1–L5 | Đã chạy 10 snapshot, 30 frame, 729 lượt hộp trong 50 m. |
 | Phân tích TP/FP/FN, Precision/Recall | Đã có bảng theo phần và 33 FN. Đã xem 138 cờ theo 83 ca: 4 FP E3, 87 cờ có cơ sở giữ, 47 chưa đủ bằng chứng; chờ nhóm ký duyệt lượt kiểm mới. |
 | Báo cáo thuật toán/hạn chế | Đã có `script_report.md`, ví dụ thật/tự tạo, ngưỡng và giới hạn từng luật. |
@@ -83,3 +83,7 @@ Bước trực tiếp: nhóm review/merge gói này, chốt một bản K1 L2 du
 Đã kiểm tra bộ mã bàn giao bằng 27/27 kiểm thử có sẵn, bao gồm việc chặn sai người kiểm, thiếu guideline, đầu vào đổi phiên bản và cờ chưa có giải trình. Kiểm thử không thay lượt kiểm/sửa trên dữ liệu vòng 2 thực tế.
 
 Bộ hồ sơ review và nội dung gửi nhóm trưởng xem `review_request_QC.md`. Script `review_fp_examples.py` tái hiện hai ca FP bằng dữ liệu lớp, không thay quyết định của người kiểm.
+
+## Mốc hiện hành 11/12/2026
+
+Nhóm đã chốt guideline v1 theo xác nhận trực tiếp của Trại. Các lượt mới dùng `--guideline ket-qua/guideline_v1.md`; lệnh dùng v0 ở phần trước là lịch sử. Main đã đủ 10/10 T/K1 vòng 2 và 14/15 snapshot T/K1/K2, còn thiếu L4 K2. Đã quét toàn bộ 10 T/K1: 72 cờ/718 lượt hộp; audit R2 còn trống nên chưa chốt chất lượng. R1 đã cập nhật 67 audit, 10 E5 báo riêng. Xem `script_report.md`, `qc_group_status_r2.json`. Không cần viết lại luật để bắt đầu đánh giá; chỉ dùng audit đã xác nhận và đúng bản trước sửa.

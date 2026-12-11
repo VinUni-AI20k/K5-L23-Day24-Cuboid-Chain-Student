@@ -14,7 +14,7 @@
   "audit_so_duoc": 56,
   "audit_ngoai_mau": {
     "E3": 1,
-    "E5": 1
+    "E5": 10
   },
   "co": 161,
   "khop": 23,
@@ -103,107 +103,187 @@
   },
   "round": 1,
   "profile": "conservative",
-  "main_commit": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e",
-  "checks_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/checks.py",
+  "main_commit": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd",
+  "checks_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/checks.py",
   "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
   "hash_convention": "SHA256 of exact Git blob bytes; working checkout compared after CRLF/LF normalization. LiDAR hashes use raw bytes.",
-  "evaluation_script_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:scripts/script_eval.py",
+  "evaluation_script_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:scripts/script_eval.py",
   "evaluation_script_sha256": "2246d521596ba9727a623d2d0101856d8046b69ddec8363b6f2c46468074005c",
   "audit_path": "audit_log_r1.csv",
-  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
-  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
-  "audit_rows": 58,
+  "audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "6e63d1fec5266f5b393144f9b6bc42f48eaed03a020a69e4d77029660ab7460c",
+  "audit_rows": 67,
   "audit_status": "official_group_aggregation_merged",
-  "audit_commit": "166c74c0dfda0e5246805dd446d40c1e935abf4c",
-  "audit_merge_pr": 14,
+  "audit_commit": "f44e1a2653269271cf87d3c3c94b642ed9473e91",
+  "audit_merge_pr": 20,
   "official_group_audit_owner": "Hung",
   "personal_audit_file": "audit_r1_Trai.csv",
-  "snapshot_directory": "local/qc_inputs/r1_official_a7740c4",
-  "input_selection_note": "Use archived task52 L2 K1 (46 boxes), the input Trại reviewed; main root L2 K1 combines two ID versions (101 boxes). No source labels or audit rows are edited.",
+  "snapshot_directory": "ket-qua/snapshots",
+  "input_selection_note": "All ten T/K1 snapshots are read directly from current main; root L2 K1 is the corrected 46-box snapshot, equal to archived task52.",
   "audit_excluded_from_box_recall": [
     {
       "snapshot": "r1_L3_K1.csv",
       "frame": "s03f45",
       "box_id": "5067",
       "ma_loi": "E3",
-      "reason": "outside_50m"
+      "reason": "outside_50m",
+      "nguoi_kiem": "Hung"
     },
     {
       "snapshot": "r1_L4_K1.csv",
       "frame": "s04f25",
       "box_id": "missing_Cyclist_01",
       "ma_loi": "E5",
-      "reason": "missing_object_has_no_cuboid"
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Dung"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f05",
+      "box_id": "5006",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f15",
+      "box_id": "5007",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f15",
+      "box_id": "5008",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5009",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5010",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5011",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f45",
+      "box_id": "5012",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f45",
+      "box_id": "5013",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f55",
+      "box_id": "5014",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
     }
   ],
   "snapshot_info": {
     "r1_L1_T.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_T.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L1_T.csv",
       "sha256": "d31e438e0a623acb8025728e304cee74bf29ab3f47ce102a754eb93dc1d17353",
       "cuboid_total": 101,
       "cuboid_trong_50m": 100
     },
     "r1_L1_K1.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L1_K1.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L1_K1.csv",
       "sha256": "e7147341d250e1a6b33dd3e1d2e3272c1bfab5266b01a9931eb6c8e1a81a4071",
       "cuboid_total": 98,
       "cuboid_trong_50m": 97
     },
     "r1_L2_T.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L2_T.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L2_T.csv",
       "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
       "cuboid_total": 46,
       "cuboid_trong_50m": 44
     },
     "r1_L2_K1.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/doi-chieu/r1_L2_K1_task52.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L2_K1.csv",
       "sha256": "2279e4ee8743a7eab6c9f97d5d78aef0016e9348a90a6c990ef24d91b310cf76",
       "cuboid_total": 46,
       "cuboid_trong_50m": 44
     },
     "r1_L3_T.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_T.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L3_T.csv",
       "sha256": "d7cf59d1b2a0c16491692801d64ae5952053b55733ce79766e9c99b217bbc690",
       "cuboid_total": 64,
       "cuboid_trong_50m": 62
     },
     "r1_L3_K1.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L3_K1.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L3_K1.csv",
       "sha256": "730c3a838e1236e301253fc652fb741217f7b190aeba6246003f819414fa5136",
       "cuboid_total": 63,
       "cuboid_trong_50m": 61
     },
     "r1_L4_T.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_T.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L4_T.csv",
       "sha256": "b9d08bc15526cd2123e9eb7864520fc45d7339a36ea15d4331543284b0987aa1",
       "cuboid_total": 86,
       "cuboid_trong_50m": 86
     },
     "r1_L4_K1.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L4_K1.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L4_K1.csv",
       "sha256": "a3ffa703daa5572fc2cf87c2b7affae2b4dbb1544f4705f1c373c809369d86e0",
       "cuboid_total": 85,
       "cuboid_trong_50m": 85
     },
     "r1_L5_T.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_T.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L5_T.csv",
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
       "cuboid_total": 75,
       "cuboid_trong_50m": 75
     },
     "r1_L5_K1.csv": {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/snapshots/r1_L5_K1.csv",
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r1_L5_K1.csv",
       "sha256": "88bfc95b446128c731101290889a8233d16ec609354f416fc6be0b6f4effa44d",
       "cuboid_total": 75,
       "cuboid_trong_50m": 75
     }
   },
   "cuboid_snapshot_trong_50m": 729,
-  "trang_thai": "evaluated_official_round1_audit",
+  "trang_thai": "evaluated_official_round1_audit_67_rows",
   "audit_cho_chot_nguon": [],
   "flags_sha256": "7217fc2e88836a9d960cc83f178c5076342e88e150203cf74953a4c9e56b159d",
-  "raw_evaluation_sha256": "9c197eef9952013761889a6f06702675d6157b69fff7d0fdbf6ed8265eefc404",
+  "raw_evaluation_sha256": "65a205dac194a4f6875e6805c4c4a253c8cbc372d1b313af37e0dd8156deafbd",
   "recall_exact": 0.4107142857142857,
   "precision_toi_thieu_exact": 0.14285714285714285,
-  "ghi_chu": "Official Hung audit: 58 rows, 56 comparable box errors. E3 beyond 50m and E5 with no cuboid are separate. Not a Gold assessment. L2 uses the archived 46-box reviewed input, not the combined 101-box root file."
+  "in_scope_including_E5": {
+    "TP": 23,
+    "FN_including_missing_object": 43,
+    "audit_errors": 66,
+    "coverage": 0.3484848484848485
+  },
+  "ghi_chu": "67 audit rows: 56 comparable box errors; 10 E5 without an input cuboid and one E3 beyond 50m reported separately. Root L2 K1 corrected to 46 boxes. Not Gold."
 }
