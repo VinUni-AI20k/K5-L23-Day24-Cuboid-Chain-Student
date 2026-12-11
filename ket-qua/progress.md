@@ -4,9 +4,11 @@
 
 - Đã dựng thêm 20 snapshot trên 24 frame từ bản tác giả và LiDAR cục bộ. Mỗi dòng có `provenance=mo_phong_lidar`.
 - Hai audit mô phỏng có 7 và 4 dòng. Đã lập guideline v1, phiếu đề xuất, báo cáo từng vòng, số đo script và cổng QC.
-- QC5 rút 60 hộp, sàng lọc 24 frame và ghi 231 ứng viên cần phân xử. Quyết định hiện tại là [Hold](decision.md).
+- QC5 rút 60 hộp và sàng lọc 24 frame bằng LiDAR. Đối chiếu ngoại tuyến sau đó xác minh 2 ca E5 Cyclist nặng ở L4 `s03f46` và `s03f47`, loại 3 ứng viên ở `s03f48` và còn 227 ứng viên chờ. Quyết định cho bộ K2 mô phỏng là [Rework](decision.md).
+- Đã đối chiếu ngoại tuyến 6/6 cờ E6 của L1 trên nhiều góc camera. Cả 6 ca chờ phân xử trên CVAT, ưu tiên #8024 và #8035. Xem [ghi chú L1](review_L1_r1_T.md).
 - Đã lập [báo cáo Gold](gold_report.md) với các trường chính thức chờ Coach, và [PDF 5 slide](present.pdf). Các lượt kiểm CVAT thực tế vẫn ở trạng thái ghi trong phần lịch sử bên dưới.
 - `labkit` đạt kiểm tra cấu trúc ở cả `round-1`, `qc` và `submit`. Đã đối chiếu ID của 60 mẫu với bản K2, 6 mã băm và số trang PDF.
+- Đối chiếu đầu nhánh với fork ngày 11/12/2026. T2, T3 và T4 chưa có commit mới chứa snapshot K1/K2 hoặc audit trực tiếp.
 
 ## Lịch sử trước khi mô phỏng
 

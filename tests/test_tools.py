@@ -164,7 +164,7 @@ class ToolTest(unittest.TestCase):
         pre = self.tmp / "push.csv"
         write(pre, [dict(car(1, 10), frame="s01f03"), dict(car(2, 20), frame="s01f04")])
         subprocess.run([sys.executable, SCRIPTS / "prelabel.py", "push", pre, "--host", "fake",
-                        "--user", "u", "--task", "1"], env=env, capture_output=True, text=True, check=True)
+                        "--user", "u", "--task", "1"], env=env, capture_output=True, encoding="utf-8", check=True)
         pushed = json.loads(state.read_text())
         self.assertEqual([(s["frame"], s["points"][0]) for s in pushed], [(1, 10.0), (2, 20.0)])
 
@@ -187,8 +187,9 @@ class ToolTest(unittest.TestCase):
             self.skipTest("matplotlib chưa cài")
         flags = self.tmp / "f.csv"
         flags.write_text("frame,box_id,ma_loi,luat\ns01f00,1,E2,R_DAY\n")
-        run(SCRIPTS / "bev_viz.py", flags, "--snapshot", self.snaps / "r1_L1_T.csv",
-            "--data-vf", self.tmp / "vf", "--out", self.tmp / "img")
+        subprocess.run([sys.executable, SCRIPTS / "bev_viz.py", flags, "--snapshot", self.snaps / "r1_L1_T.csv",
+                        "--data-vf", self.tmp / "vf", "--out", self.tmp / "img"],
+                       capture_output=True, encoding="utf-8", check=True)
         self.assertTrue((self.tmp / "img" / "s01f00_1.png").stat().st_size > 1000)
 
 

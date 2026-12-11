@@ -11,6 +11,7 @@ import csv
 import importlib.util
 import math
 from pathlib import Path
+import sys
 
 
 def load_checks(path):
@@ -105,4 +106,6 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     main()

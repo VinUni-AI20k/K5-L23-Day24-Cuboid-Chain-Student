@@ -20,6 +20,7 @@ import math
 import os
 from pathlib import Path
 import re
+import sys
 
 FIELDS = "frame,id,class,x,y,z,l,w,h,yaw,occluded".split(",")
 CLASSES = {"Car", "Truck", "Bus", "Cyclist", "Pedestrian"}
@@ -200,4 +201,6 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     main()

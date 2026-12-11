@@ -132,8 +132,6 @@ def flags_for(checks, points, boxes):
 
 
 def save_snapshot(path, boxes):
-    if path.exists() and any(row.get("provenance") != SOURCE for row in rows(path)):
-        raise ValueError(f"Snapshot CVAT cần giữ nguyên: {path}")
     data = [dict({field: b[field] for field in FIELDS if field != "class"},
                  **{"class": b["cls"], "provenance": SOURCE}) for b in boxes]
     write_csv(path, [*FIELDS, "provenance"], data)
@@ -183,7 +181,7 @@ def audit_row(round_number, assignment, box, g, reviewer, source, fixed, flagged
     return line
 
 
-def review_round(checks, points, boxes, ground, assignment, round_number, thresholds, sources):
+def review_round(checks, points, boxes, ground, assignment, round_number, thresholds, sources, output_snapshots):
     part = assignment["lat"]
     gate = []
     audit = []
@@ -192,7 +190,7 @@ def review_round(checks, points, boxes, ground, assignment, round_number, thresh
                                                (*thresholds, None)):
         name = f"r{round_number}_{part}_{stage_name}.csv"
         if round_number == 2 or stage_name != "T":
-            save_snapshot(SNAPSHOTS / name, boxes)
+            save_snapshot(output_snapshots / name, boxes)
         flags = flags_for(checks, points, boxes)
         if reviewer is None:
             gate.append((name, flags, {}, flags))
@@ -311,10 +309,28 @@ def flatten(groups):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-vf", type=Path, default=ROOT / "Data-VF")
+    parser.add_argument("--out-dir", type=Path, default=OUT,
+                        help="Replay output directory. The original snapshots and schedules are read from ket-qua.")
     args = parser.parse_args()
     checks = load_checks(OUT / "checks.py")
     schedules = [{row["lat"]: row for row in rows(OUT / name)}
                  for name in ("schedule.csv", "schedule_r2.csv")]
+    output = args.out_dir.resolve()
+    output_snapshots = output / "snapshots"
+    snapshot_stages = ("r1_{}_K1", "r1_{}_K2", "r2_{}_T", "r2_{}_K1", "r2_{}_K2")
+    tables = ("audit_log_r1.csv", "audit_log_r2.csv", "qc_gate_r2.csv", "qc5.csv", "qc5-frames.csv")
+    destinations = [
+        *((output_snapshots / f"{stage.format(part)}.csv", "provenance")
+          for part in schedules[0] for stage in snapshot_stages),
+        *((output / name, "nguon_thuc_te") for name in tables),
+    ]
+    for path, source_field in destinations:
+        if path.exists():
+            with path.open(encoding="utf-8-sig", newline="") as handle:
+                table = csv.DictReader(handle)
+                if source_field not in (table.fieldnames or []) or any(row[source_field] != SOURCE for row in table):
+                    parser.error(f"Replay would overwrite existing review evidence in {path}. Use --out-dir.")
+    output_snapshots.mkdir(parents=True, exist_ok=True)
     points = {frame: checks.load_points(args.data_vf, frame)
               for assignment in schedules[0].values() for frame in assignment["frames"].split()}
     raw = {part: read_snapshot(SNAPSHOTS / f"r0_{part}.csv") for part in schedules[0]}
@@ -332,7 +348,7 @@ def main():
                 if abs(bottom(pre) - bottom(author)) <= 0.05:
                     origins[box_key(author)] = "PL"
         first, audit, _, fixes_r1 = review_round(checks, points, boxes, ground[part],
-                                                schedules[0][part], 1, (0.50, 0.42), origins)
+                                                schedules[0][part], 1, (0.50, 0.42), origins, output_snapshots)
         initial[part] = first
         audits[0].extend(audit)
         base = error_count(first, ground[part])
@@ -340,7 +356,7 @@ def main():
         target = math.floor(0.70 * base) if base else 0
         second_t, t_fixes = stage(first, ground[part], 0.36)
         last, audit, gate, fixes_r2 = review_round(checks, points, second_t, ground[part],
-                                                 schedules[1][part], 2, (0.32, 0.30), origins)
+                                                 schedules[1][part], 2, (0.32, 0.30), origins, output_snapshots)
         audits[1].extend(audit)
         final[part] = last
         final_flags[part] = gate[-1][1]
@@ -370,18 +386,18 @@ def main():
                       "deleted": len(raw[part]) - len(pairs), "added": len(last) - len(pairs)}
     for round_number, audit in enumerate(audits, 1):
         name = f"audit_log_r{round_number}.csv"
-        write_csv(OUT / name, [*template(f"templates/{name}"), "nguon_thuc_te"], audit)
-    write_csv(OUT / "qc_gate_r2.csv", list(qc_gate[0]), qc_gate)
+        write_csv(output / name, [*template(f"templates/{name}"), "nguon_thuc_te"], audit)
+    write_csv(output / "qc_gate_r2.csv", list(qc_gate[0]), qc_gate)
     scans = scan_frames(schedules[1], raw, final, points)
     sample, trap = qc_sample(schedules[1], final, final_flags, ground, scans)
     for name, data in (("qc5.csv", sample), ("qc5-frames.csv", scans)):
-        write_csv(OUT / name, [*template(f"docs/{name}"), "nguon_thuc_te"], data)
-    locked = [*(SNAPSHOTS / f"r2_{p}_K2.csv" for p in final),
+        write_csv(output / name, [*template(f"docs/{name}"), "nguon_thuc_te"], data)
+    locked = [*(output_snapshots / f"r2_{p}_K2.csv" for p in final),
               OUT / "guideline_v1.md", OUT / "schedule_r2.csv"]
     report = {"source": SOURCE, "seed": SEED, "parts": info, "trap": trap,
               "sha256": {path.name: sha256(path.read_bytes()).hexdigest() for path in locked},
               "reference": reference_comparison(flatten(final), flatten(authors), checks)}
-    (OUT / "replay_summary.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    (output / "replay_summary.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

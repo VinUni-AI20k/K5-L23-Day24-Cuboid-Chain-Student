@@ -86,7 +86,9 @@ def main():
     scan = load_csv("qc5-frames.csv")
     n_scanned = sum(row["trang_thai"] == "quet_lidar" for row in scan)
     findings = sum(row["trang_thai"] == "cho_phan_xu" for row in scan)
-    near_candidates = sum(row["muc"] == "nang" for row in scan)
+    severe_omissions = [row for row in scan if row["trang_thai"] == "xac_minh"
+                        and row["ma_loi"] == "E5" and row["muc"] == "nang"]
+    decision = "Rework" if severe_omissions else "Hold"
     total = sum(part["boxes"] for part in parts.values())
     scope = sum(part["scope"] for part in parts.values())
     l1 = parts["L1"]
@@ -96,7 +98,7 @@ def main():
     fmt_saving = str(round(saving, 1)).replace(".", ",")
 
     with PdfPages(OUT / "present.pdf", metadata={"Title": "Day 24 · 999DoaHong · Mô phỏng LiDAR",
-                                               "Subject": "Báo cáo mô phỏng và quyết định QC5 Hold"}) as pdf:
+                                               "Subject": f"Báo cáo mô phỏng và quyết định QC5 {decision}"}) as pdf:
         fig, ax = slide(1, "Gói frame", "Từ pre-label đến lô 24 frame",
                         "Seed 24 chọn bốn đoạn, mỗi đoạn gồm sáu frame liên tiếp.",
                         "session.md · replay_summary.json")
@@ -150,16 +152,20 @@ def main():
         write(ax, .095, .253, "Đáy lệch −0,350 m theo 63 ô nền cục bộ. R_DAY không gắn cờ.", 14, MUTED)
         pdf.savefig(fig)
 
-        fig, ax = slide(5, "Nghiệm thu", "Hold · Chờ đối chiếu camera và Gold",
+        fig, ax = slide(5, "Nghiệm thu", f"{decision} · QC5 trên bộ K2 mô phỏng",
                         "Mẫu 60 hộp, chia 15 mỗi phần việc và dùng seed 24.",
                         "decision.md · qc5.csv · qc5-frames.csv · gold_report.md")
         stat(ax, .07, len(sample), "hộp chờ xác nhận")
         stat(ax, .37, n_scanned, "frame sàng lọc bằng LiDAR")
         stat(ax, .67, findings, "ứng viên E5 chờ phân xử")
         panel(ax, .07, .207, .86, .229, "#fdf4e7", "#efdcc1")
-        write(ax, .095, .373, f"Ưu tiên {near_candidates} ứng viên trong 30 m.", 18, AMBER, True)
-        write(ax, .095, .315, "Một E5 nặng được xác minh sẽ chuyển quyết định sang Rework.", 14, INK)
-        write(ax, .095, .263, "533 cặp ghép với bản tác giả cho F1 so mốc 1,000. F1 Gold chờ Coach.", 14, INK)
+        if severe_omissions:
+            cases = "  ·  ".join(f"{row['frame']} ({row['dist_m'].replace('.', ',')} m)" for row in severe_omissions)
+            write(ax, .095, .373, f"{len(severe_omissions)} ca E5 nặng xác minh bằng camera và LiDAR.", 18, AMBER, True)
+            write(ax, .095, .315, cases, 14, INK)
+        else:
+            write(ax, .095, .373, "Còn ca chờ phân xử bằng camera và LiDAR.", 18, AMBER, True)
+        write(ax, .095, .263, "533 cặp đối chiếu với bản tác giả. F1 Gold chờ Coach.", 14, INK)
         pdf.savefig(fig)
 
 

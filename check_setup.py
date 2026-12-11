@@ -97,6 +97,7 @@ def main():
         result = subprocess.run(
             [sys.executable, "-X", "utf8", str(ROOT / "scripts" / script), "--help"],
             capture_output=True, text=True, encoding="utf-8",
+            env={**os.environ, "PYTHONIOENCODING": "utf-8"},
         )
         if result.returncode:
             details = result.stderr.strip().splitlines()
@@ -122,4 +123,6 @@ def main():
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
     main()
