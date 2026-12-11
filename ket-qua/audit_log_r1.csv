@@ -42,12 +42,12 @@
 1,L2,s02f21,5585,Car,TB,TC,2,E2,chinh,co,PL,đáy hở 0.40 m trong khi điểm của vật nằm dưới đáy; hạ hộp 0.40 m
 1,L2,s02f42,5632,Pedestrian,TB,TC,2,E2,chinh,co,T,đáy hở 0.32 m; hạ hộp 0.32 m
 1,L2,s03f01,5606,Car,TB,TC,2,E6,chinh,co,T,chỉ 5/28 điểm gần hộp và không có điểm trong lòng hộp; hộp ma; đã xóa
-1,L2,s02f01,5575,Cyclist,TB,TC,2,E7,nhe,khong,PL,cờ nhầm: 151 điểm, cụm nằm gọn trong hộp (lệch tâm 0.19 m)
-1,L2,s03f01,5603,Cyclist,TB,TC,2,E2,nhe,khong,PL,cờ nhầm: 125 điểm đều trong hộp, tâm trùng hộp (0.05 m); mặt đường ngay quanh hộp ở -1.18 ≈ đáy hộp -1.23
-1,L2,s03f58,5630,Cyclist,TB,TC,2,E2,nhe,khong,T,cờ nhầm: 64 điểm trong hộp, tâm lệch 0.17 m; điểm thấp trong hộp -1.33 ≈ đáy hộp -1.38
+1,L2,s02f01,5575,Cyclist,TB,TC,2,E7,nhe,khong,PL,"cờ nhầm: 151 điểm, cụm nằm gọn trong hộp (lệch tâm 0.19 m)"
+1,L2,s03f01,5603,Cyclist,TB,TC,2,E2,nhe,khong,PL,"cờ nhầm: 125 điểm đều trong hộp, tâm trùng hộp (0.05 m); mặt đường ngay quanh hộp ở -1.18 ≈ đáy hộp -1.23"
+1,L2,s03f58,5630,Cyclist,TB,TC,2,E2,nhe,khong,T,"cờ nhầm: 64 điểm trong hộp, tâm lệch 0.17 m; điểm thấp trong hộp -1.33 ≈ đáy hộp -1.38"
 1,L2,s03f58,5638,Bus,TB,TC,2,E7,nhe,khong,T,cờ nhầm: Bus đáy đã chạm đường (hở 0.02 m); cụm điểm chính nằm trong hộp
 1,L2,s02f21,5581,Car,TB,TC,2,E7,nhe,khong,PL,chưa xử lý: cụm điểm chính ở mép sau hộp (u -2.25 đến -1.44); có thể vật bên cạnh hoặc hộp hơi ngắn; cần xem ảnh
-1,L2,s03f01,5599,Car,TB,TC,2,E7,nhe,khong,T,chưa xử lý: sau khi dời, cụm chính chỉ 137/843 điểm; các điểm khác có thể của vật bên cạnh; cần xem ảnh
+1,L2,s03f01,5599,Car,TB,TC,2,E7,nhe,khong,T,"chưa xử lý: sau khi dời, cụm chính chỉ 137/843 điểm; các điểm khác có thể của vật bên cạnh; cần xem ảnh"
 1,L2,s03f58,5638,Bus,TB,TC,2,E7,nhe,khong,T,chưa xử lý: cụm chính ở mép sau hộp (u -6.44 đến -5.69 so với nửa dài 6.35); có thể Bus dài hơn hộp; cần xem ảnh
 1,L1,s01f39,5645,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch -1.38 m theo chiều dài so với hộp; dời hộp theo cụm điểm
 1,L1,s01f39,5646,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +1.20 m; dời hộp
@@ -65,7 +65,7 @@
 1,L1,s01f39,5650,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm nằm trong hộp (lệch tâm 0.21 m)
 1,L1,s02f07,5666,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm nằm trong hộp
 1,L1,s03f15,5683,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm trong hộp
-1,L1,s03f18,5691,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 778 điểm tâm (-0.03,+0.07) nằm trong hộp
+1,L1,s03f18,5691,Cyclist,TA,TC,3,E7,nhe,khong,T,"cờ nhầm: cụm chính 778 điểm tâm (-0.03,+0.07) nằm trong hộp"
 1,L1,s02f07,5667,Bus,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 148 điểm ở đuôi Bus nằm trong hộp
 1,L1,s03f15,5682,Car,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 70/79 điểm nằm trong hộp
 1,L4,s01f48,30874,Cyclist,TD,TE,2,E2,chinh,co,T,day doi 0.52 m; cach xe 18.7 m; hạ đáy chạm mặt đường ở view Side
