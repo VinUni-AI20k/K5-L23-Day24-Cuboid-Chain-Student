@@ -137,18 +137,26 @@ $env:PYTHONUTF8=1; python ket-qua/checks.py ket-qua/snapshots/r2_L<n>_<luot>.csv
 
 Phần việc còn cờ phải sửa hết hoặc ghi lý do giữ lại. Chưa qua cổng thì không chuyền.
 
+Số "Cờ" là số cờ `checks.py` hiện tại (có `R_BUS`) còn trên snapshot đã nộp. "Đã sửa", "Giữ lại" lấy từ tệp cổng `ket-qua/flags_L<n>_r2_<luot>.csv` của người làm lượt đó. Đo ngày 12/12, trước khi có L1 và K1 của L4.
+
 | Phần việc | Lượt | Snapshot | Cờ | Đã sửa | Giữ lại | Lý do giữ lại |
 | --- | --- | --- | ---: | ---: | ---: | --- |
-| L1 | T | `r2_L1_T.csv` | … | … | … | … |
-| L1 | K1 | `r2_L1_K1.csv` | … | … | … | … |
-| L2 | T | `r2_L2_T.csv` | … | … | … | … |
-| L2 | K1 | `r2_L2_K1.csv` | … | … | … | … |
-| L3 | T | `r2_L3_T.csv` | … | … | … | … |
-| L3 | K1 | `r2_L3_K1.csv` | … | … | … | … |
-| L4 | T | `r2_L4_T.csv` | … | … | … | … |
-| L4 | K1 | `r2_L4_K1.csv` | … | … | … | … |
-| L5 | T | `r2_L5_T.csv` | … | … | … | … |
-| L5 | K1 | `r2_L5_K1.csv` | … | … | … | … |
+| L1 | T | `r2_L1_T.csv` | chưa nộp | | | |
+| L1 | K1 | `r2_L1_K1.csv` | chưa nộp | | | |
+| L2 | T | `r2_L2_T.csv` | 7 | 6 | 7 | Có số đo từng cờ: 4 xe LiDAR chỉ thấy một mặt (mặt hộp trùng mặt điểm, camera xác nhận), 1 người đang bước dài (tâm lệch < 0,1 m), 2 xe đạp có điểm thấp nhất ngang đáy hộp. Đã sửa (6 dòng): xóa 1 hộp ma, thu rộng 2 Bus theo `R_BUS` (hết luôn 1 cờ `R_LECH`), nâng cao 2 người phát hiện bằng soát tay |
+| L2 | K1 | `r2_L2_K1.csv` | 6 | — | — | Không có tệp cổng. 6 cờ còn lại trùng cờ đã giữ ở lượt T (hộp đã bị K1 sửa thì hết cờ) |
+| L3 | T | `r2_L3_T.csv` | 30 | — | — | Tệp cổng chỉ có danh sách cờ, không có cột `xu_ly`/`ly_do`. Đã sửa 3 Bus theo CR-L2-02 sau khi chạy cổng |
+| L3 | K1 | `r2_L3_K1.csv` | 22 | — | — | Tệp cổng chỉ có danh sách cờ. Lý do giữ nằm ở 21 dòng audit `da_sua = khong` (một câu mẫu cho nhiều cờ) |
+| L4 | T | `r2_L4_T.csv` | 13 | 3 | 12 | 10 cờ `R_LECH`: hộp ôm đủ thân xe, LiDAR chỉ thấy một mặt. Còn 1 cờ (`s02f35` 4749 E2) TD ghi là bỏ sót sau khi nộp |
+| L4 | K1 | `r2_L4_K1.csv` | chưa nộp | | | |
+| L5 | T | `r2_L5_T.csv` | 2 | 0 | 2 | Người đứng sát rào; xe gầm thấp (camera) |
+| L5 | K1 | `r2_L5_K1.csv` | 3 | 1 (thêm hộp E5) | 3 | Có xe đạp cạnh người; người đứng sát rào; xe gầm thấp |
+
+**Bộ v1 (`_K2`, T7):** `r2_L2_K2` còn 6 cờ, `r2_L5_K2` còn 3 cờ, đều là các cờ đã giữ có lý do ở lượt trước. Tệp cổng K2 chỉ có danh sách cờ. L1, L3, L4 chưa có K2.
+
+**Hai lỗi chuyền phát hiện nhờ so snapshot:**
+- K2 L2 bản đầu (PR #49) nạp `r2_L2_T` thay vì `r2_L2_K1`, làm mất 8 hộp K1 đã xoay và 2 hộp ma K1 đã xóa. TC làm lại từ `r2_L2_K1` (PR #56, #57); bản cuối khớp K1 52/52 hộp.
+- K1 L3 (`r2_L3_K1`) dựng từ bản `r2_L3_T` lúc 17:30, trước khi TC sửa 3 Bus lúc 17:42. Vì vậy 3 Bus quay lại độ rộng vòng 1 (3,09/3,09/2,29 m) và `R_BUS` gắn lại 4 cờ. K2 L3 cần sửa lại 3 Bus này.
 
 ## 9. Vòng 2 · số đo và so với vòng 1
 
@@ -158,13 +166,26 @@ Lệnh:
 $env:PYTHONUTF8=1; python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r2.csv --snapshots ket-qua/snapshots --schedule ket-qua/schedule_r2.csv --data-vf "DUONG_DAN_DATA_VF" --round 2 --flags-out ket-qua/flags_eval_r2.csv --out ket-qua/script_eval_r2.json
 ```
 
+Chạy trên 3 phần việc đã đủ `_T` và `_K1` (L2, L3, L5), lịch `schedule_r2.csv` lọc còn 3 dòng đó, luật hiện tại (có `R_BUS`). Giống vòng 1, chỉ đếm dòng audit `da_sua = co` (21/44 dòng).
+
+**Sửa ID audit L3:** 25 `box_id` trong audit lượt 2 của L3 là ID của bản `r2_L3_T` lúc 17:30 (không còn trên `main`). Bản 17:42 tạo lại toàn bộ hộp nên ID đổi, vị trí giữ nguyên. Mình ghép lại theo frame, lớp, vị trí: 8 dòng `da_sua = co` đều khớp đúng 0,00 m. Không sửa `audit_log_r2.csv`, chỉ dùng bản đã ghép khi đo.
+
 | Chỉ số | Vòng 1 (tử/mẫu) | Vòng 2 (tử/mẫu) | Ghi chú |
 | --- | --- | --- | --- |
-| Recall | …/… | …/… | |
-| Precision tối thiểu | …/… | …/… | |
-| Số cờ trên bộ v1 `r2_L*_K2.csv` (T7) | — | … | cờ còn lại sau cổng QC |
+| Recall | 70/98 = 0,714 | **0/20 = 0** | Vòng 1: luật sau chỉnh, 10 snapshot. Vòng 2: 20 dòng đối chiếu được (1 dòng E5 không có hộp) |
+| Precision tối thiểu | 70/256 = 0,273 | **0/68 = 0** | Cả hai cột đều tính `R_BUS` |
+| Hộp lỗi có bị gắn cờ (bất kỳ mã) | — | 8/18 hộp | L2 1/11, L3 7/7: luật trỏ đúng hộp nhưng sai mã |
+| Số cờ trên bộ v1 `r2_L*_K2.csv` (T7) | — | 9 (L2 6, L5 3) | cờ còn lại sau cổng QC, đều đã ghi lý do giữ |
 
-Khác biệt cần lưu ý khi so hai vòng: K1/K2 đổi chỗ, guideline v1 thay v0, luật đã chỉnh ở mục 7.
+Theo mã lỗi (vòng 2, có/khớp): E1 audit 8, cờ 2, khớp 0; E2 audit 1, cờ 17; E3 audit 2, cờ 14; E6 audit 6, cờ 3; E7 audit 3, cờ 28; E4 cờ 4. Không mã nào khớp.
+
+**Vì sao vòng 2 ra 0, và nên đọc thế nào:**
+- **Cổng QC làm recall về 0 theo cách đo.** Mọi cờ trên `_T` đã bị tác giả sửa hoặc giữ lại có lý do trước khi chuyền. Lỗi K1 tìm được sau đó là lỗi luật không bắt, nên recall vòng 2 đo phần luật bỏ sót chứ không so trực tiếp được với vòng 1. Cũng vì vậy 68 cờ còn lại là cờ đã được người xem và giữ, nên precision 0/68 là đúng nghĩa cờ nhầm.
+- **L2: 8/12 lỗi là hộp ngược đầu 180° (E1).** `R_NGUOC` và `R_TRUC` chỉ xét trục hộp so với trục cụm điểm, mà hộp xoay 180° vẫn song song cụm điểm. Lỗi thấy được bằng cách so hướng với các xe cùng làn (TD xác nhận bằng camera). Đây là luật nên thêm: hướng hộp lệch khoảng 180° so với trung vị hướng các xe trong cùng làn thì gắn E1.
+- **L2: 2 hộp ma (E6) không bị gắn cờ.** Cả 2 ở xa 28–36 m, có đủ điểm để qua `R_PTS` và không tràn quá 0,40.
+- **L3: luật trỏ đúng 7/7 hộp lỗi nhưng sai mã.** Ví dụ 4 hộp ma bị gắn E7/E3/E4/E2, còn 3 lỗi lệch tâm (E7) bị gắn E2 hoặc E6. Nếu chấm theo hộp, L3 đạt 7/7.
+
+Khác biệt cần lưu ý khi so hai vòng: K1/K2 đổi chỗ, guideline v1 thay v0, luật đã chỉnh ở mục 7, và vòng 2 có cổng QC trước khi chuyền.
 
 ## 10. Kết luận
 
@@ -174,4 +195,6 @@ Khác biệt cần lưu ý khi so hai vòng: K1/K2 đổi chỗ, guideline v1 th
 - Không nâng ngưỡng E7: lỗi E7 thật có tỷ lệ điểm ngoài thấp (11–19%) dù xe lệch tới 1,5 m. Ở K1 L1 đã bỏ qua 17 cờ E7 tỷ lệ thấp, và K2 tìm lại 11 lỗi thật trong số đó.
 - Theo CR-L2-02, phần lớn hộp Bus vòng 1 rộng quá: `R_BUS` gắn cờ 7/8 Bus trên bộ v0 cuối của L1, L4, trong đó 6 hộp rộng hơn cụm điểm 0,23–0,89 m. Tác giả vòng 2 cần thu rộng các hộp này về theo cụm điểm.
 - L3 K1 có 36 dòng cờ nhầm dùng chung một lý do mẫu, trong đó 4 cờ `R_BUS` vẫn là lỗi theo v1. Vòng 2 nên ghi số đo cho từng cờ giữ lại (như các tệp `flags_L*_r2_*.csv`).
-- (Bổ sung khi có số đo vòng 2.)
+- Vòng 2 (L2, L3, L5; chưa có L1 và K1 của L4): recall 0/20, precision tối thiểu 0/68. Đây là kết quả của cổng QC: cờ được xử lý trước khi chuyền, nên lỗi K1 tìm thấy là lỗi luật không bắt. Số cờ trên bộ v1 giảm còn 9 (L2 6, L5 3), tất cả có lý do giữ.
+- Lỗ hổng lớn nhất vòng 2 là hộp ngược đầu 180° (8/12 lỗi ở L2), cần luật so hướng với xe cùng làn. Ở L3, luật đã trỏ đúng hộp lỗi nhưng gắn sai mã, nên chấm theo mã thì chưa ghi nhận được.
+- So snapshot giữa các lượt bắt được 2 lỗi chuyền (K2 L2 nạp nhầm bản T; K1 L3 dựng từ bản T cũ nên mất 3 Bus đã sửa). Nên thêm vào quy trình: trước khi nộp, so số hộp và vị trí với snapshot của lượt trước.
