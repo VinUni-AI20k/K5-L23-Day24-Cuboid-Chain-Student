@@ -1,0 +1,17 @@
+frame,box_id,ma_loi,luat,xu_ly,ly_do
+s01f23,4690,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f23,4698,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f23,4700,E6,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f48,4721,E1,R_TRUC,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f48,4722,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f48,4729,E3,R_SIZE,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s01f48,4730,E6,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s02f03,4736,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s02f03,4740,E3,R_BUS,da_sua,"CR-L2-02: rong 2.98 -> 2.58 m theo cum diem p2-p98, doi tam ngang ve giua cum diem"
+s02f35,4742,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s02f35,4748,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s02f35,4749,E2,R_DAY,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s02f35,4749,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s03f13,4752,E7,R_LECH,giu,TD xem view Top/Side va camera: hop om du than xe; co do LiDAR chi thay mot mat xe nen tam cum diem lech ve phia cam bien
+s03f55,4773,E3,R_BUS,da_sua,"CR-L2-02: rong 3.31 -> 2.42 m theo cum diem p2-p98, doi tam ngang ve giua cum diem"
+s03f55,4774,E3,R_BUS,da_sua,"CR-L2-02: rong 3.21 -> 2.58 m theo cum diem p2-p98, doi tam ngang ve giua cum diem"
