@@ -186,6 +186,22 @@ def rule_lech(box, ctx):
     return ["E6"] if n_out > E6_SPILL * max(n_in, 1) else ["E7"]
 
 
+def rule_bus(box, ctx):
+    """E3 · Bus theo CR-L2-02 (guideline v1, [R-KT-1]): rộng hộp trong 2,4–2,9 m và lệch rộng cụm điểm
+    LiDAR (p2–p98 theo trục ngang của hộp) không quá 0,2 m. Đo cụm trong vành 0,6 m, chỉ khi có ≥ 30 điểm.
+    Giới hạn: cụm lẫn cây, cột sát thân xe thì rộng cụm bị đo lớn hơn thật."""
+    if box["cls"] != "Bus":
+        return []
+    if not 2.4 <= box["w"] <= 2.9:
+        return ["E3"]
+    u, v, _ = _object_points(box, ctx, 0.6)
+    v = v[abs(u) <= box["l"] / 2 + 0.3]
+    if len(v) < 30:
+        return []
+    lo, hi = np.percentile(v, [2, 98])
+    return ["E3"] if abs(box["w"] - (hi - lo)) > 0.2 else []
+
+
 def rule_truc(box, ctx):
     """E1 lệch hướng · Yaw lệch trục chính của cụm điểm > 30°.
     Chỉ xét khi cụm đủ dài (thấy được chiều dài xe), tránh báo nhầm khi chỉ thấy mặt trước/sau.
