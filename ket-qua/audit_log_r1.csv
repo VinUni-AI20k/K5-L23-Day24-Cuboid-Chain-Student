@@ -1,4 +1,4 @@
-round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+﻿round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
 1,L1,s05f09,4507,Car,TA,TB,2,E2,chinh,co,T,đáy cao hơn mặt đường ~0.95 m (đáy -0.98; mặt đường -1.95); camera cam01 thấy hộp nổi trên nóc xe
 1,L1,s05f40,4510,Car,TA,TB,2,E4,chinh,co,T,van thùng kín cao 2.37 m > 2.1 m nên là Truck theo R-RL-1; camera cam01 thấy đuôi van
 1,L1,s05f40,4510,Car,TA,TB,2,E3,nhe,co,T,rộng 2.31 m; cụm điểm LiDAR rộng ~1.93 m; thu về 2.00 m
@@ -30,6 +30,44 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L5,s05f46,1729,Car,TE,TA,2,E2,chinh,co,PL,đáy thấp hơn mặt đường 0.35 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
 1,L5,s05f46,1741,Car,TE,TA,2,E2,chinh,co,PL,đáy cao hơn mặt đường 0.42 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
 1,L5,s05f46,1747,Car,TE,TA,2,E4,chinh,co,T,"van xanh kín thùng cao 2,35 m > 2,1 m nên là Truck theo R-RL-1 (cùng loại với s05f40 4510 ở L1); đổi Car thành Truck"
+1,L2,s02f21,5577,Car,TB,TC,2,E2,chinh,co,PL,đáy hộp -1.62 trong khi mặt đường -1.93 và điểm thấp nhất trong hộp -1.84; nâng hộp 0.31 m
+1,L2,s02f21,5579,Car,TB,TC,2,E2,chinh,co,PL,đáy hộp -1.74; mặt đường -2.05; điểm thấp trong hộp -1.91; nâng 0.32 m
+1,L2,s02f21,5581,Car,TB,TC,2,E2,chinh,co,PL,đáy hộp -1.55; mặt đường -1.88; điểm thấp trong hộp -1.80; nâng 0.33 m
+1,L2,s02f21,5584,Car,TB,TC,2,E2,chinh,co,PL,đáy hộp -1.93; mặt đường -2.25; điểm thấp trong hộp -2.04; nâng 0.32 m
+1,L2,s02f21,5586,Cyclist,TB,TC,2,E2,chinh,co,PL,đáy hộp -1.44; mặt đường -1.76; điểm thấp trong hộp -1.54; nâng 0.32 m
+1,L2,s02f21,5639,Pedestrian,TB,TC,2,E2,chinh,co,T,đáy hộp -1.42; mặt đường -1.72; chân người -1.34; nâng 0.30 m
+1,L2,s02f01,5572,Car,TB,TC,2,E7,chinh,co,T,cụm 525 điểm lệch +1.25 m theo chiều dài so với hộp; dời hộp theo cụm điểm
+1,L2,s02f42,5592,Car,TB,TC,2,E7,chinh,co,T,cụm 187 điểm lệch +1.32 m; dời hộp
+1,L2,s03f01,5599,Car,TB,TC,2,E7,chinh,co,T,cụm 843 điểm lệch +0.67 m; dời hộp
+1,L2,s02f21,5585,Car,TB,TC,2,E2,chinh,co,PL,đáy hở 0.40 m trong khi điểm của vật nằm dưới đáy; hạ hộp 0.40 m
+1,L2,s02f42,5632,Pedestrian,TB,TC,2,E2,chinh,co,T,đáy hở 0.32 m; hạ hộp 0.32 m
+1,L2,s03f01,5606,Car,TB,TC,2,E6,chinh,co,T,chỉ 5/28 điểm gần hộp và không có điểm trong lòng hộp; hộp ma; đã xóa
+1,L2,s02f01,5575,Cyclist,TB,TC,2,E7,nhe,khong,PL,cờ nhầm: 151 điểm, cụm nằm gọn trong hộp (lệch tâm 0.19 m)
+1,L2,s03f01,5603,Cyclist,TB,TC,2,E2,nhe,khong,PL,cờ nhầm: 125 điểm đều trong hộp, tâm trùng hộp (0.05 m); mặt đường ngay quanh hộp ở -1.18 ≈ đáy hộp -1.23
+1,L2,s03f58,5630,Cyclist,TB,TC,2,E2,nhe,khong,T,cờ nhầm: 64 điểm trong hộp, tâm lệch 0.17 m; điểm thấp trong hộp -1.33 ≈ đáy hộp -1.38
+1,L2,s03f58,5638,Bus,TB,TC,2,E7,nhe,khong,T,cờ nhầm: Bus đáy đã chạm đường (hở 0.02 m); cụm điểm chính nằm trong hộp
+1,L2,s02f21,5581,Car,TB,TC,2,E7,nhe,khong,PL,chưa xử lý: cụm điểm chính ở mép sau hộp (u -2.25 đến -1.44); có thể vật bên cạnh hoặc hộp hơi ngắn; cần xem ảnh
+1,L2,s03f01,5599,Car,TB,TC,2,E7,nhe,khong,T,chưa xử lý: sau khi dời, cụm chính chỉ 137/843 điểm; các điểm khác có thể của vật bên cạnh; cần xem ảnh
+1,L2,s03f58,5638,Bus,TB,TC,2,E7,nhe,khong,T,chưa xử lý: cụm chính ở mép sau hộp (u -6.44 đến -5.69 so với nửa dài 6.35); có thể Bus dài hơn hộp; cần xem ảnh
+1,L1,s01f39,5645,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch -1.38 m theo chiều dài so với hộp; dời hộp theo cụm điểm
+1,L1,s01f39,5646,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +1.20 m; dời hộp
+1,L1,s02f07,5655,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +1.18 m; dời hộp
+1,L1,s02f07,5660,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +0.97 m; dời hộp
+1,L1,s03f18,5689,Car,TA,TC,3,E7,chinh,co,T,cụm chính tâm +0.56 m theo chiều dài; dời hộp
+1,L1,s03f18,5692,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +1.43 m; dời hộp
+1,L1,s03f18,5693,Car,TA,TC,3,E7,chinh,co,T,cụm chính tâm +0.33 m; dời hộp
+1,L1,s03f18,5705,Cyclist,TA,TC,3,E7,chinh,co,T,cụm chính lệch +0.56 m theo chiều rộng; dời hộp theo trục rộng
+1,L1,s05f09,5712,Car,TA,TC,3,E7,chinh,co,T,cụm chính tâm +1.07 m; dời hộp
+1,L1,s05f09,5715,Car,TA,TC,3,E7,chinh,co,T,cụm chính tâm +0.80 m; dời hộp
+1,L1,s05f09,5726,Car,TA,TC,3,E7,chinh,co,T,cụm điểm lệch +1.22 m; dời hộp
+1,L1,s03f15,5685,Car,TA,TC,3,E2,chinh,co,T,đáy hở 0.30 m với 9759 điểm trong vành; hạ hộp 0.30 m
+1,L1,s03f15,5677,Truck,TA,TC,3,E4,nhe,khong,T,cờ nhầm: Truck 5.19x1.88x1.99 m nằm sát ngưỡng Car của R-RL-1; 739 điểm nằm gọn trong hộp; không phải lỗi lớp
+1,L1,s01f39,5650,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm nằm trong hộp (lệch tâm 0.21 m)
+1,L1,s02f07,5666,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm nằm trong hộp
+1,L1,s03f15,5683,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm điểm trong hộp
+1,L1,s03f18,5691,Cyclist,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 778 điểm tâm (-0.03,+0.07) nằm trong hộp
+1,L1,s02f07,5667,Bus,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 148 điểm ở đuôi Bus nằm trong hộp
+1,L1,s03f15,5682,Car,TA,TC,3,E7,nhe,khong,T,cờ nhầm: cụm chính 70/79 điểm nằm trong hộp
 1,L4,s01f48,30874,Cyclist,TD,TE,2,E2,chinh,co,T,day doi 0.52 m; cach xe 18.7 m; hạ đáy chạm mặt đường ở view Side
 1,L4,s01f48,30874,Cyclist,TD,TE,2,E3,chinh,co,T,kich thuoc 1.56/0.70/1.30 -> 1.68/0.70/1.59; cach xe 18.7 m; chiều cao chỉnh theo cụm điểm
 1,L4,s01f48,30904,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 29.0 m; co script E3; camera không thấy vật, điểm LiDAR là cây và hàng rào
