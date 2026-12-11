@@ -56,7 +56,7 @@ Script này chỉ đọc snapshot, chạy lại R_SIZE và tạo ảnh/JSON ch�
 
 ## Ảnh hưởng tới precision và recall
 
-Giữ nguyên kết quả trên audit Hùng đã merge: **23 TP theo audit, 33 FN theo audit có cuboid, 161 cờ; precision tối thiểu 23/161 = 14,29%, recall 23/56 = 41,07%**. Một E5 chưa có cuboid và một E3 ngoài 50 m vẫn báo riêng.
+Giữ nguyên kết quả trên audit Hùng đã merge: **23 TP theo audit, 33 FN theo audit có cuboid, 161 cờ; precision tối thiểu 23/161 = 14,29%, recall 23/56 = 41,07%**. Audit hiện có 67 dòng; 10 E5 chưa có cuboid đầu vào và một E3 ngoài 50 m được báo riêng. Tỷ lệ bao phủ nếu tính cả E5 là 23/66 = 34,85%.
 
 FP tổng thể vẫn **chưa biết**, không ghi bằng 4 hoặc bằng 138. `FP_verified_min=4` chỉ là số kết luận FP của lượt đối chiếu này, chờ nhóm ký duyệt; 47 cờ còn chưa chốt. Không cộng 87 cờ có cơ sở giữ thành TP mới và không tính precision bằng 87/(87+4): đó không phải tập đối chiếu đầy đủ đã được nhóm duyệt. Sau khi nhóm xác nhận/bổ sung audit mới, chạy lại và ghi rõ phiên bản audit.
 

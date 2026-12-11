@@ -1,6 +1,6 @@
 {
   "member": "Trai",
-  "guideline_v1_status": "unchanged_from_v0_confirmed_by_user",
+  "guideline_v1_status": "group_selected_v1_directly_confirmed_by_Trai_2026_12_11",
   "round2_snapshots_for_Trai_roles": {
     "r2_L3_T.csv": true,
     "r2_L1_K1.csv": true,
@@ -39,15 +39,18 @@
   "round2_metrics": {
     "recall": null,
     "precision": null,
-    "personal_improvement": null
+    "personal_improvement": null,
+    "achievement_fraction_for_rubric": 0,
+    "reason": "R2 group audit empty and L3 K2 explicitly partial; cannot infer zero errors from retained snapshots."
   },
   "remaining_actions": [
-    "Hung performs independent K1 on saved r2_L3_T; Huong then performs K2; confirm disputed vegetation/fence occlusion and priority cases",
-    "Reconcile handoff/QC records for existing r2_L1_K1 and r2_L2_K2 using the relayed confirmation documented by Quang; do not overwrite these group snapshots during L3 work",
-    "Record actual reviewer audit errors and run QC gate before each handoff",
-    "Evaluate round2 only after complete T/K1 snapshots and actual group audit; compare the same personal metric"
+    "Trai: verify/resolve 19 local flags for R2 L1 K1 and six local flags for R2 L2 K2; current local gate files are untracked and pending_review, not published approvals",
+    "Trai/Hung/Huong: finish documented L3 priority checks; Hùng records actual K1 errors or a complete zero-error review record, not inferred from an empty audit",
+    "Hung aggregates real round2 audit and complete review notes; Trai then recomputes group precision/recall and personal E8 improvement",
+    "Hung completes L4 K2 and consolidates reports/slides; Huong leads QC5; Trai contributes script results and participates in assigned sample/frame review",
+    "Coach provides Gold assessment and exit ticket; each member submits the fork link according to class instructions"
   ],
-  "known_input_issue": "Main root L2 K1 combines two ID versions (101 boxes). Official R1 evaluation uses archived snapshots/doi-chieu/r1_L2_K1_task52.csv (46 boxes) in local measurement inputs, as documented in qc_input_manifest.json.",
+  "known_input_issue": "Historical L2 K1 101-box duplication has been corrected on main to 46 boxes; current R1 evaluation uses root snapshots directly.",
   "additional_snapshot_sources": {
     "snapshots/r1_L5_K2.csv": {
       "source": "ec3ff928100512b713c0c11a22282d462cf05f2d:ket-qua/snapshots/r1_L5_K2.csv",
@@ -55,12 +58,16 @@
     }
   },
   "round2_guideline": {
-    "status": "confirmed_unchanged_from_round1",
-    "path": "guideline_v0.md",
-    "sha256": "c1f5fe252439a1f89b1b1949f16ef74bd6dde397d29fe318995c6679a7813338",
+    "status": "confirmed_v1",
+    "path": "guideline_v1.md",
+    "sha256": "5b371b1e14fb83a03f778d91e7ef40052791560e4e376a6b1063e4930cdf28b0",
     "max_distance_m": 50,
-    "policy_changes": [],
-    "confirmation": "User confirmed the group keeps the same guideline for round 2."
+    "policy_changes": [
+      "DX-QUANG-01",
+      "DX-QUANG-02",
+      "DX-QUANG-03"
+    ],
+    "confirmation": "Trại trực tiếp xác nhận nhóm đã chốt v1 ngày 11/12/2026; thay xác nhận v0 trước đó."
   },
   "author_L3_round2": {
     "task_id": 53,
@@ -70,15 +77,16 @@
     "cuboids": 59,
     "frames": 6,
     "source_baseline": "snapshots/r1_L3_K2.csv",
-    "qc_gate": "qc_handoff/r2_L3_T/r2_L3_T_gate.json",
-    "qc_run_sha256": "eac3d734db38f445cdcffb8c5908df291978f587e037bcd56b4c8acfa69c67ee",
-    "status": "author_saved_exported_qc_ready_pending_independent_K1_K2",
+    "qc_gate": "qc_handoff/r2_L3_T_v1/r2_L3_T_gate.json",
+    "qc_run_sha256": "86fcff00972eef70a097b58396518b76c2ed79b72a3f14c5b157bff81b4c897b",
+    "status": "T_saved_exported_gate_synced_v1_K1_K2_files_present_review_partial",
     "handoff": "r2_L3_T_handoff.md",
     "K1": "Hung",
     "K2": "Huong",
     "independent_review_complete": false,
     "priority_cases": "r2_L3_T_review_evidence.json priority_for_K1",
-    "improvement_claim": null
+    "improvement_claim": null,
+    "K2_limit_source": "r2_L3_K2_handoff.md: copied K1, four cases checked, full-frame and other priority cases not yet checked"
   },
   "other_roles_remote_status": {
     "observed_main_commit": "3c4502c0a0174e509c251093d8f6b67bd28b82a5",
@@ -95,5 +103,17 @@
       "visually_revalidated_in_this_L3_work": false
     },
     "note": "Presence and relayed confirmation are recorded separately from direct CVAT work in this chat. Do not infer zero errors solely from identical CSVs."
+  },
+  "group_qc_measurement": {
+    "R1_audit_rows": 67,
+    "R1_TP": 23,
+    "R1_FN_box_audit": 33,
+    "R1_flags": 161,
+    "R1_missing_E5": 10,
+    "R2_T_K1_snapshots": 10,
+    "R2_flags": 72,
+    "R2_audit_rows": 0,
+    "quality_metrics_R2": null,
+    "source_main": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd"
   }
 }

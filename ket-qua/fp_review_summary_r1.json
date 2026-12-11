@@ -27,5 +27,8 @@
     "precision_min": 0.14285714285714285,
     "recall_audit": 0.4107142857142857
   },
-  "interpretation": "co_co_so_giu means evidence supports retaining the flag for a reviewer; it is not an official new audit TP. chua_du_co_so remains unresolved. Four co_nham findings are review conclusions on E3 and still await group sign-off. Do not compute whole-dataset precision from this triage as if it were Gold."
+  "interpretation": "co_co_so_giu means evidence supports retaining the flag for a reviewer; it is not an official new audit TP. chua_du_co_so remains unresolved. Four co_nham findings are review conclusions on E3 and still await group sign-off. Do not compute whole-dataset precision from this triage as if it were Gold.",
+  "current_audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+  "current_audit_rows": 67,
+  "missing_object_errors_reported_separately": 10
 }

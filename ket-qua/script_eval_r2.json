@@ -1,0 +1,251 @@
+{
+  "round": 2,
+  "main_commit": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd",
+  "trang_thai": "flags_only_pending_confirmed_group_audit",
+  "guideline": "guideline_v1.md",
+  "guideline_sha256": "335c020ab83d2947eb19f5b5b8aaad0005061a122baab49fb347efe02d289aa5",
+  "guideline_confirmation": "Trai directly confirmed the group selected v1 in this chat",
+  "profile": "conservative",
+  "max_distance_m": 50,
+  "snapshot_da_chay": [
+    "r2_L1_K1.csv",
+    "r2_L1_T.csv",
+    "r2_L2_K1.csv",
+    "r2_L2_T.csv",
+    "r2_L3_K1.csv",
+    "r2_L3_T.csv",
+    "r2_L4_K1.csv",
+    "r2_L4_T.csv",
+    "r2_L5_K1.csv",
+    "r2_L5_T.csv"
+  ],
+  "snapshot_info": {
+    "r2_L1_T.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L1_T.csv",
+      "sha256": "c7f60b2e1ed6d3f2096fbf3bce5ea4564709ece4bf9d8211298c17210cdbeef9",
+      "cuboid_total": 98,
+      "cuboid_trong_50m": 97
+    },
+    "r2_L1_K1.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L1_K1.csv",
+      "sha256": "c7f60b2e1ed6d3f2096fbf3bce5ea4564709ece4bf9d8211298c17210cdbeef9",
+      "cuboid_total": 98,
+      "cuboid_trong_50m": 97
+    },
+    "r2_L1_K2.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L1_K2.csv",
+      "sha256": "c7f60b2e1ed6d3f2096fbf3bce5ea4564709ece4bf9d8211298c17210cdbeef9",
+      "cuboid_total": 98,
+      "cuboid_trong_50m": 97
+    },
+    "r2_L2_T.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L2_T.csv",
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee",
+      "cuboid_total": 55,
+      "cuboid_trong_50m": 53
+    },
+    "r2_L2_K1.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L2_K1.csv",
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee",
+      "cuboid_total": 55,
+      "cuboid_trong_50m": 53
+    },
+    "r2_L2_K2.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L2_K2.csv",
+      "sha256": "31fc980535deeee4ceef73bc346b7dd0f61a0415449e7f6b54f93a7286a1d9ee",
+      "cuboid_total": 55,
+      "cuboid_trong_50m": 53
+    },
+    "r2_L3_T.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L3_T.csv",
+      "sha256": "7dc053a053929e048031faf2969bb3ad04ee93b0e9de7c56244f9225d285689e",
+      "cuboid_total": 59,
+      "cuboid_trong_50m": 59
+    },
+    "r2_L3_K1.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L3_K1.csv",
+      "sha256": "0f06e26abf9fdb203abaee969a209a04873eb24e192eb60f4848d6bfffb24e08",
+      "cuboid_total": 59,
+      "cuboid_trong_50m": 59
+    },
+    "r2_L3_K2.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L3_K2.csv",
+      "sha256": "0f06e26abf9fdb203abaee969a209a04873eb24e192eb60f4848d6bfffb24e08",
+      "cuboid_total": 59,
+      "cuboid_trong_50m": 59
+    },
+    "r2_L4_T.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L4_T.csv",
+      "sha256": "0b5e7c6d19b8614f7f22d214129c7a7e937b1ce8f265e2cf7c6992463bb76927",
+      "cuboid_total": 82,
+      "cuboid_trong_50m": 82
+    },
+    "r2_L4_K1.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L4_K1.csv",
+      "sha256": "12f1b8f3c4d2b8ab9e944ae6fccb6e692daf59903987b465bd888038af62c212",
+      "cuboid_total": 82,
+      "cuboid_trong_50m": 82
+    },
+    "r2_L5_T.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L5_T.csv",
+      "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+      "cuboid_total": 68,
+      "cuboid_trong_50m": 68
+    },
+    "r2_L5_K1.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L5_K1.csv",
+      "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+      "cuboid_total": 68,
+      "cuboid_trong_50m": 68
+    },
+    "r2_L5_K2.csv": {
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/snapshots/r2_L5_K2.csv",
+      "sha256": "e5b1f25434465785754ef38c66c4e82313bdb20dd57425c21326221ecd139517",
+      "cuboid_total": 68,
+      "cuboid_trong_50m": 68
+    }
+  },
+  "cuboid_snapshot_trong_50m": 718,
+  "co": 72,
+  "audit_rows": 0,
+  "audit_so_duoc": 0,
+  "TP": null,
+  "FP": null,
+  "FN": null,
+  "khop": null,
+  "recall": null,
+  "precision_toi_thieu": null,
+  "by_part": [
+    {
+      "lat": "L1",
+      "flags": 38,
+      "TP": null,
+      "FP": null,
+      "FN": null,
+      "precision": null,
+      "recall": null
+    },
+    {
+      "lat": "L2",
+      "flags": 12,
+      "TP": null,
+      "FP": null,
+      "FN": null,
+      "precision": null,
+      "recall": null
+    },
+    {
+      "lat": "L3",
+      "flags": 2,
+      "TP": null,
+      "FP": null,
+      "FN": null,
+      "precision": null,
+      "recall": null
+    },
+    {
+      "lat": "L4",
+      "flags": 16,
+      "TP": null,
+      "FP": null,
+      "FN": null,
+      "precision": null,
+      "recall": null
+    },
+    {
+      "lat": "L5",
+      "flags": 4,
+      "TP": null,
+      "FP": null,
+      "FN": null,
+      "precision": null,
+      "recall": null
+    }
+  ],
+  "flag_counts_by_code": {
+    "E2": 16,
+    "E3": 6,
+    "E6": 2,
+    "E8": 48
+  },
+  "raw_tool_summary": {
+    "snapshot_da_chay": [
+      "r2_L1_K1.csv",
+      "r2_L1_T.csv",
+      "r2_L2_K1.csv",
+      "r2_L2_T.csv",
+      "r2_L3_K1.csv",
+      "r2_L3_T.csv",
+      "r2_L4_K1.csv",
+      "r2_L4_T.csv",
+      "r2_L5_K1.csv",
+      "r2_L5_T.csv"
+    ],
+    "audit_so_duoc": 0,
+    "audit_ngoai_mau": {},
+    "co": 72,
+    "khop": 0,
+    "recall": null,
+    "precision_toi_thieu": 0.0,
+    "theo_ma_loi": {
+      "E2": {
+        "audit": 0,
+        "co": 16,
+        "khop": 0,
+        "recall": null,
+        "precision_toi_thieu": 0.0
+      },
+      "E3": {
+        "audit": 0,
+        "co": 6,
+        "khop": 0,
+        "recall": null,
+        "precision_toi_thieu": 0.0
+      },
+      "E6": {
+        "audit": 0,
+        "co": 2,
+        "khop": 0,
+        "recall": null,
+        "precision_toi_thieu": 0.0
+      },
+      "E8": {
+        "audit": 0,
+        "co": 48,
+        "khop": 0,
+        "recall": null,
+        "precision_toi_thieu": 0.0
+      }
+    },
+    "theo_luat": {
+      "R_DAY": {
+        "co": 16,
+        "khop": 0,
+        "precision_toi_thieu": 0.0
+      },
+      "R_OCCLUDED": {
+        "co": 48,
+        "khop": 0,
+        "precision_toi_thieu": 0.0
+      },
+      "R_PTS": {
+        "co": 2,
+        "khop": 0,
+        "precision_toi_thieu": 0.0
+      },
+      "R_SIZE": {
+        "co": 6,
+        "khop": 0,
+        "precision_toi_thieu": 0.0
+      }
+    }
+  },
+  "raw_tool_interpretation": "The raw tool counts zero matches and returns a 0 lower bound against an empty audit. These are not measured quality TP/FP/FN or precision. Top-level quality metrics remain null.",
+  "audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r2.csv",
+  "audit_sha256": "42858996515a54953120294c553323523afdcb0ec0e8c95ac2cb24f512af8ef4",
+  "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
+  "flags_sha256": "bac42e316b2fae9b7e0d7d7e7875178264c89f2ef3a620b26da6e4fb030b3e9d",
+  "raw_evaluation_local": "local/qc_r2_20261211/eval_raw.json",
+  "raw_evaluation_sha256": "81099e5aeb4038886149f62192692ce746888ccb88baf72d84931d027cfa59ba",
+  "comparison_note": "161 R1 versus 72 R2 flags across different box populations is not a measured error reduction or personal improvement."
+}

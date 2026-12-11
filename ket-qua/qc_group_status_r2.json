@@ -1,0 +1,82 @@
+{
+  "main_commit": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd",
+  "matrix": [
+    {
+      "lat": "L1",
+      "T": "Dung",
+      "K1": "Trai",
+      "K2": "Quang",
+      "T_file_present": true,
+      "K1_file_present": true,
+      "K2_file_present": true
+    },
+    {
+      "lat": "L2",
+      "T": "Quang",
+      "K1": "Huong",
+      "K2": "Trai",
+      "T_file_present": true,
+      "K1_file_present": true,
+      "K2_file_present": true
+    },
+    {
+      "lat": "L3",
+      "T": "Trai",
+      "K1": "Hung",
+      "K2": "Huong",
+      "T_file_present": true,
+      "K1_file_present": true,
+      "K2_file_present": true
+    },
+    {
+      "lat": "L4",
+      "T": "Huong",
+      "K1": "Dung",
+      "K2": "Hung",
+      "T_file_present": true,
+      "K1_file_present": true,
+      "K2_file_present": false
+    },
+    {
+      "lat": "L5",
+      "T": "Hung",
+      "K1": "Quang",
+      "K2": "Dung",
+      "T_file_present": true,
+      "K1_file_present": true,
+      "K2_file_present": true
+    }
+  ],
+  "T_K1_available": 10,
+  "T_K1_required": 10,
+  "K2_available": 4,
+  "K2_required": 5,
+  "audit_rows": 0,
+  "quality_evaluation_ready": false,
+  "reason": "Missing confirmed group audit or complete zero-error review records; some reviews explicitly partial",
+  "local_Trai_gates": {
+    "r2_L1_K1": {
+      "location": "local untracked files, not source main",
+      "flags": 19,
+      "pending": 19,
+      "status": "pending_review"
+    },
+    "r2_L2_K2": {
+      "location": "local untracked files, not source main",
+      "flags": 6,
+      "pending": 6,
+      "status": "pending_review"
+    }
+  },
+  "group_missing_submission_files": [
+    "snapshots/r2_L4_K2.csv",
+    "qc5.csv",
+    "qc5-frames.csv",
+    "decision.md or qc5.pdf",
+    "member_report_v1.md",
+    "gold_report.md",
+    "present.pdf"
+  ],
+  "guideline_selected_by_user": "v1",
+  "labels_and_audits_modified_by_refresh": false
+}

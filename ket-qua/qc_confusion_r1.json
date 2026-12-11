@@ -1,7 +1,7 @@
 {
   "reference": "official audit, not exhaustive Gold",
-  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
-  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
+  "audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "6e63d1fec5266f5b393144f9b6bc42f48eaed03a020a69e4d77029660ab7460c",
   "checks_sha256": "4abefdefba71ff2a5cd34c9936985a6f56c34f1ce4a7b5d3c6f6a862553b64ad",
   "profile": "conservative",
   "max_distance_m": 50,
@@ -98,21 +98,95 @@
       "frame": "s03f45",
       "box_id": "5067",
       "ma_loi": "E3",
-      "reason": "outside_50m"
+      "reason": "outside_50m",
+      "nguoi_kiem": "Hung"
     },
     {
       "snapshot": "r1_L4_K1.csv",
       "frame": "s04f25",
       "box_id": "missing_Cyclist_01",
       "ma_loi": "E5",
-      "reason": "missing_object_has_no_cuboid"
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Dung"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f05",
+      "box_id": "5006",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f15",
+      "box_id": "5007",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f15",
+      "box_id": "5008",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5009",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5010",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f25",
+      "box_id": "5011",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f45",
+      "box_id": "5012",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f45",
+      "box_id": "5013",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
+    },
+    {
+      "snapshot": "r1_L2_K1.csv",
+      "frame": "s02f55",
+      "box_id": "5014",
+      "ma_loi": "E5",
+      "reason": "missing_object_has_no_input_cuboid",
+      "nguoi_kiem": "Huong"
     }
   ],
   "in_scope_including_E5": {
     "TP": 23,
-    "FN_including_missing_object": 34,
-    "audit_errors": 57,
-    "coverage": 0.40350877192982454
+    "FN_including_missing_object": 43,
+    "audit_errors": 66,
+    "coverage": 0.3484848484848485
   },
   "review_status": "All 138 unmatched flags visually triaged in 83 scene/error cases. Four E3 flags on two targets judged FP; group sign-off pending; unresolved cases retained.",
   "visual_review_summary": "fp_review_summary_r1.json"

@@ -82,5 +82,10 @@
       "ma_loi": "E5",
       "so_loi": 9
     }
-  ]
+  ],
+  "audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "6e63d1fec5266f5b393144f9b6bc42f48eaed03a020a69e4d77029660ab7460c",
+  "audit_rows": 67,
+  "audit_status": "official_group_aggregation_merged",
+  "scope_note": "All 67 audit rows, without 50m filtering; not the 56-error QC recall denominator."
 }

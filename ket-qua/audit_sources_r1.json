@@ -1,28 +1,27 @@
 {
-  "main_commit": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e",
+  "main_commit": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd",
   "audit_path": "audit_log_r1.csv",
-  "audit_source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
-  "audit_sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
-  "audit_rows": 58,
+  "audit_source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+  "audit_sha256": "6e63d1fec5266f5b393144f9b6bc42f48eaed03a020a69e4d77029660ab7460c",
+  "audit_rows": 67,
   "audit_status": "official_group_aggregation_merged",
-  "audit_commit": "166c74c0dfda0e5246805dd446d40c1e935abf4c",
-  "audit_merge_pr": 14,
+  "audit_commit": "f44e1a2653269271cf87d3c3c94b642ed9473e91",
+  "audit_merge_pr": 20,
   "official_group_audit_owner": "Hung",
   "personal_audit_file": "audit_r1_Trai.csv",
   "sources": [
     {
-      "source": "a7740c42426a81a4cf06a5fba1bc53d66c19f16e:ket-qua/audit_log_r1.csv",
-      "rows": 58,
-      "sha256": "20874c06560c7cf2c23044714c42ed4745aa129b709abdc5732b06d95547bfdb",
-      "author": "hungcuday",
-      "commit": "166c74c0dfda0e5246805dd446d40c1e935abf4c",
-      "merge_pr": 14
+      "source": "d0d60c0500c539dd8bc8fd86e558ae636f6f87dd:ket-qua/audit_log_r1.csv",
+      "rows": 67,
+      "sha256": "6e63d1fec5266f5b393144f9b6bc42f48eaed03a020a69e4d77029660ab7460c",
+      "commit": "f44e1a2653269271cf87d3c3c94b642ed9473e91",
+      "merge_pr": 20
     }
   ],
   "validation": {
     "strict_csv": true,
     "fields": 13,
-    "rows": 58,
+    "rows": 67,
     "duplicate_measurement_keys": 0,
     "Trai_personal_rows_preserved": 8,
     "roles_match_schedule": true,
@@ -38,6 +37,11 @@
       "lat": "L1",
       "luot": "3",
       "rows": 8
+    },
+    {
+      "lat": "L2",
+      "luot": "3",
+      "rows": 9
     },
     {
       "lat": "L3",
@@ -62,9 +66,9 @@
   ],
   "source_attribution_counts": {
     "PL": 48,
-    "T": 10
+    "T": 19
   },
-  "normalization": "No edits to official audit fields, notes, IDs, sources or row order. Git bytes verified against checkout after CRLF/LF normalization.",
+  "normalization": "Official audit left unchanged. All source SHA values use exact Git blob bytes.",
   "previous_trial": {
     "path": "measurement_inputs/r1/audit_log_r1_trial.csv",
     "rows": 34,

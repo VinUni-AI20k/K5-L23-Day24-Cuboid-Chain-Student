@@ -58,3 +58,7 @@ Danh mục 59 ca, đường dẫn và hash camera/LiDAR xem `r2_L3_T_review_evid
 Hùng nhận đúng bản T này → kiểm/sửa thật → ghi audit K1 trên ID của bản T trước sửa → Save và xuất `r2_L3_K1.csv`. Hương tiếp tục K2 sau đó. Nếu ID đổi, giữ bảng nối có bằng chứng. Không biến bảng tự sửa của tác giả thành audit lỗi đã được người kiểm xác nhận.
 
 Chưa có audit K1 L3 vòng 2, nên **chưa tính tỷ lệ E8 cải thiện hoặc Precision/Recall vòng 2**. Việc số cờ script giảm từ 9 trên đầu vào K2 xuống 1 trên bản T không phải số đo giảm lỗi thật. Hai lượt kiểm khác của Trại (`r2_L1_K1`, `r2_L2_K2`) không được thực hiện lại trong lượt này. Khi đồng bộ Git đã thấy các file đó trên main; báo cáo Quang ghi nhận xác nhận giữ nguyên do Quang chuyển lại. Giữ rõ nguồn xác nhận này, không tự kết luận hai lượt chưa làm chỉ vì hồ sơ Trại cũ chưa cập nhật.
+
+## Cập nhật 11/12/2026 · guideline v1 và trạng thái nhóm
+
+Trại đã trực tiếp xác nhận nhóm chốt v1. Đã chạy lại cổng trên cùng CSV T và cùng dữ liệu, đối chiếu cùng hình học s03f35 #5464; giữ E3 có lý do. Cổng hiện hành: `qc_handoff/r2_L3_T_v1/`, ready_to_handoff, 0 cờ chưa giải trình. Bản v0 phía trên giữ lịch sử, không dùng làm xác nhận v1. Main hiện có K1 và K2 L3; hồ sơ `r2_L3_K2_handoff.md` ghi rõ K2 mới kiểm một phần, nên các mục chưa kiểm vẫn cần hoàn tất. Việc còn lại xem `kiem-tra-hoan-thanh-Trai.md`.
