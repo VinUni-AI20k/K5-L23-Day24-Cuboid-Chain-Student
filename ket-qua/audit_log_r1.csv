@@ -6,3 +6,27 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s02f07,4497,Bus,TA,TB,2,E3,chinh,co,T,rộng 3.87 m; xe buýt thật ~2.5 m; yaw lệch ~3.6 độ làm hộp phình ngang; thu về 2.50 m và xoay theo mặt đầu xe
 1,L1,s01f39,,Pedestrian,TA,TB,2,E5,chinh,co,PL,người đứng sát phải hộp 4381 (x -11.18 y -29.97; ~32 m) chưa có hộp; camera cam01 thấy người đứng; đã thêm
 1,L1,s01f39,,Pedestrian,TA,TB,2,E5,chinh,co,PL,người đứng sát phải hộp 4381 (x -10.65 y -29.80; ~32 m) chưa có hộp; camera cam01 thấy người đứng; đã thêm
+1,L5,s01f45,1630,Cyclist,TE,TA,2,E2,nhe,co,PL,đáy cao hơn mặt đường 0.32 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s01f45,1742,Car,TE,TA,2,E2,nang,co,T,đáy thấp hơn mặt đường 1.31 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s01f45,1742,Car,TE,TA,2,E4,chinh,co,T,"van trắng ở ~35 m, dài 6,1 m, cao 2,75 m > 5,3/2,1 m nên là Truck theo R-RL-1; đổi Car thành Truck"
+1,L5,s01f45,1742,Car,TE,TA,2,E8,chinh,co,T,van bị xe trắng gần phía trước che phần lớn thân; bật occluded
+1,L5,s02f34,1645,Car,TE,TA,2,E2,chinh,co,PL,đáy cao hơn mặt đường 0.40 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s02f34,1646,Car,TE,TA,2,E2,nhe,co,T,đáy cao hơn mặt đường 0.33 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s02f34,1657,Car,TE,TA,2,E6,chinh,co,PL,"camera cam01 thấy vỉa hè và bụi cây, không có xe; xóa hộp"
+1,L5,s02f34,1658,Car,TE,TA,2,E2,nhe,co,PL,đáy cao hơn mặt đường 0.31 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s02f34,1659,Car,TE,TA,2,E2,nang,co,PL,đáy cao hơn mặt đường 0.65 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s04f24,1666,Car,TE,TA,2,E2,nhe,co,PL,đáy cao hơn mặt đường 0.32 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s04f24,1744,Car,TE,TA,2,E3,chinh,co,T,"cao chỉ 1,0 m cho xe con ở ~46 m, camera cam01 thấy xe con thấp nhất ~1,5 m; nâng chiều cao lên 1,5 m giữ đáy"
+1,L5,s04f57,1692,Car,TE,TA,2,E2,nhe,co,PL,đáy cao hơn mặt đường 0.31 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s04f57,1693,Car,TE,TA,2,E2,chinh,co,PL,đáy cao hơn mặt đường 0.36 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f15,,Truck,TE,TA,2,E5,chinh,co,PL,"xe tải dài ~11 m ở phía sau bên phải, cách ~39 m, chưa có hộp (pre-label không ra hộp Truck); đã thêm, rộng 2,9 m theo cụm điểm LiDAR"
+1,L5,s05f15,1705,Car,TE,TA,2,E2,nang,co,PL,đáy thấp hơn mặt đường 0.67 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f15,1710,Car,TE,TA,2,E2,nang,co,PL,đáy cao hơn mặt đường 0.51 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f15,1712,Car,TE,TA,2,E2,chinh,co,PL,đáy cao hơn mặt đường 0.45 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f15,1714,Car,TE,TA,2,E2,nang,co,T,đáy cao hơn mặt đường 0.57 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f15,1746,Bus,TE,TA,2,E4,chinh,co,T,"hộp Bus dài 4,6 m (Bus phải trên 10 m theo R-RL-1); camera cam03 thấy ô tô con; đổi Bus thành Car"
+1,L5,s05f15,1746,Bus,TE,TA,2,E3,nhe,co,T,"rộng 2,54 m nhưng cụm điểm LiDAR rộng ~1,9 m; thu về 2,0 m"
+1,L5,s05f15,1746,Bus,TE,TA,2,E2,chinh,co,T,"đáy cao hơn mặt đường 0,43 m (đo từ điểm LiDAR); hạ đáy về mặt đường"
+1,L5,s05f46,1729,Car,TE,TA,2,E2,chinh,co,PL,đáy thấp hơn mặt đường 0.35 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f46,1741,Car,TE,TA,2,E2,chinh,co,PL,đáy cao hơn mặt đường 0.42 m (đo từ điểm LiDAR quanh hộp); hạ/nâng đáy về mặt đường
+1,L5,s05f46,1747,Car,TE,TA,2,E4,chinh,co,T,"van xanh kín thùng cao 2,35 m > 2,1 m nên là Truck theo R-RL-1 (cùng loại với s05f40 4510 ở L1); đổi Car thành Truck"
