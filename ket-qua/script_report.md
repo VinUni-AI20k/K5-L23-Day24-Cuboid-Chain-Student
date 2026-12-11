@@ -113,7 +113,7 @@ Kết quả: 6/6 lỗi cố ý bị gắn cờ, 0 cờ trên 4 hộp đúng. Khi
 | `R_LECH` | Tỷ lệ điểm ngoài/điểm trong > `E6_SPILL` = 0,40 thì gắn **E6** thay E7 | Cả 11 lỗi E7 thật có tỷ lệ ≤ 0,38; 19/31 hộp ma bị luật gắn cờ có tỷ lệ > 0,40. Sau khi đổi: E6 recall 1/41 → 20/41, precision 20/30; E7 precision 11/97 → 11/69, recall giữ 11/11 |
 | `R_LECH` | Giữ `E7_RATIO` = 0,10 (không nâng lên 0,25 như dự định) | Nâng lên 0,15 thì chỉ còn 7/17 cờ khớp audit, lên 0,25 còn 3/17: lỗi E7 thật hay có tỷ lệ thấp (11–19%) dù xe lệch tới 1,5 m |
 | `R_LOP` | Bỏ nhánh "Truck ≤ 5,3 × 2,1 × 2,0 m" | CR-L2-01 (guideline v1): xe tải nhỏ có thùng vẫn là Truck. Nhánh này chỉ gắn 2 cờ vòng 1, cả 2 nhầm; ở L2 có xe tải nhỏ dài 3,1 m (s03f01) nên không đặt được ngưỡng dài thay thế. E4 precision 4/6 → 4/4, recall giữ 4/4 |
-| `R_DAY` | Không đổi | Precision 19/22, recall 19/21. Guideline v1 bản chốt giữ nguyên [R-DAY-1] (đề xuất "chưa kết luận khi mặt đường dao động" chưa được duyệt) |
+| `R_DAY` | Chưa đổi | Precision 19/22, recall 19/21. Đề xuất của TC "mặt đường không ổn định thì ghi chưa kết luận" chưa có CR `da_duyet` nên không nằm trong `guideline_v1.md`; chỉ thêm điều kiện độ lệch chuẩn nếu CR đó được duyệt. |
 | `R_BUS` (mới) | Thêm luật theo CR-L2-02 | Guideline v1 chốt luật Bus mới. Chạy trên 6 snapshot ở mục 2 ra 17 cờ, chỉ 2 khớp audit (L1 4497 rộng 3,87 m; L5 1746 rộng 2,54 m nhưng cụm ~1,85 m), vì vòng 1 kiểm theo v0 nên chưa ai coi rộng Bus là lỗi. Trên bộ v0 cuối (`r1_L1_K2`, `r1_L4_K2`) luật còn gắn cờ 7/8 Bus: 6 hộp rộng hơn cụm điểm 0,23–0,89 m (hộp 2,67–3,31 m, cụm 2,29–2,58 m); 1 hộp (L1 s02f07 5565) hẹp hơn cụm 0,22 m vì cụm lẫn cây và cột phía sau xe. Không tính `R_BUS` vào số trước/sau ở trên |
 
 ## 8. Vòng 2 · cổng QC
