@@ -1,7 +1,7 @@
 # Báo cáo script · nhóm Shrimp (L3) · Day 24
 
 - Người giữ script: TB
-- Tệp: `ket-qua/checks.py` (8 luật: 3 luật mẫu + 5 luật mới)
+- Tệp: `ket-qua/checks.py` (9 luật: 3 luật mẫu + 6 luật mới; `R_BUS` thêm sau khi chốt guideline v1)
 - Đo bằng: `scripts/script_eval.py` trên snapshot `_T` (dòng audit lượt 2) và `_K1` (dòng audit lượt 3) của mọi phần việc trong lịch. Không đo trên `_K2`.
 - Precision ở đây là **cận dưới**: cờ không có dòng audit có thể là lỗi người kiểm cũng bỏ sót. Cờ nhầm nêu ở mục 5 đã đối chiếu số đo cụm điểm và ảnh camera trên máy local (không đưa ảnh vào repo).
 - **Phạm vi bản này:** L1, L4, L5 (đủ T, K1, K2 trên `main`). L2 còn thiếu `r1_L2_K2`, L3 còn thiếu `r1_L3_K1` và `r1_L3_K2`; sẽ chạy lại cả 5 phần việc khi đủ.
@@ -17,6 +17,7 @@
 | `R_PTS` (mẫu) | E6 | Ít điểm LiDAR trong hộp | < 5 điểm | Vật bị che hoặc ở xa cũng ít điểm, cần xem camera |
 | `R_LOP` | E4 | Lớp không khớp kích thước theo [R-RL-1] | Car dài > 5,83 m hoặc cao > 2,31 m; Bus dài < 9 m; Pedestrian ngang > 1,2 m; Cyclist ngang < 1,0 m. Vòng 1 có thêm nhánh Truck ≤ 5,3 × 2,1 × 2,0 m, đã bỏ sau CR-L2-01 (mục 7) | Trùng một phần với `R_SIZE` (cùng hộp, khác mã); không phân biệt được xe tải nhỏ với Car (cần camera) |
 | `R_LECH` | E7, E6 | Điểm của vật nằm sát ngoài mép hộp (vành 0,6 m, Pedestrian 0,3 m), bỏ điểm nền và điểm thuộc hộp khác | điểm ngoài ≥ 10 và > `E7_RATIO` (0,10) × điểm trong. Từ vòng 2: tỷ lệ > `E6_SPILL` (0,40) thì gắn E6 thay E7 (mục 7) | Vật không có hộp đứng sát (cột, tường, người) gây cờ nhầm; hộp quá nhỏ (E3) hoặc sai yaw (E1) cũng bị gắn cờ |
+| `R_BUS` (từ vòng 2) | E3 | Bus theo CR-L2-02 ([R-KT-1], guideline v1) | rộng hộp ngoài 2,4–2,9 m, hoặc lệch rộng cụm điểm (p2–p98 theo trục ngang, vành 0,6 m, ≥ 30 điểm) > 0,2 m | Cụm lẫn cây, cột sát thân xe thì đo rộng hơn thật; xe chỉ thấy một mặt bên thì đo hẹp hơn thật |
 | `R_TRUC` | E1 lệch hướng | Yaw so với trục chính (PCA) của cụm điểm | lệch > 30°, cần ≥ 30 điểm, cụm thuôn (λ1 ≥ 4λ2), độ dài cụm ≥ 0,6 × l | Không bắt được ngược đầu 180°; bỏ qua khi chỉ thấy mặt trước/sau |
 | `R_NGUOC` | E1 ngược đầu | Ngược chiều với ≥ 2 xe cùng làn (song song ≤ 20°, lệch ngang ≤ 1,5 m, trong 15 m) đang cùng chiều nhau | lệch chiều > 150° | Recall thấp: xe đứng một mình hoặc làn chỉ có 2 xe không xét được |
 | `R_TRUNG` | E6 hộp trùng | Hai hộp chồng nhau | BEV-IoU > 0,3; chỉ gắn cờ hộp ít điểm hơn | Hai vật thật sát nhau (người đứng cạnh xe đạp) có thể chồng hộp |
@@ -112,7 +113,8 @@ Kết quả: 6/6 lỗi cố ý bị gắn cờ, 0 cờ trên 4 hộp đúng. Khi
 | `R_LECH` | Tỷ lệ điểm ngoài/điểm trong > `E6_SPILL` = 0,40 thì gắn **E6** thay E7 | Cả 11 lỗi E7 thật có tỷ lệ ≤ 0,38; 19/31 hộp ma bị luật gắn cờ có tỷ lệ > 0,40. Sau khi đổi: E6 recall 1/41 → 20/41, precision 20/30; E7 precision 11/97 → 11/69, recall giữ 11/11 |
 | `R_LECH` | Giữ `E7_RATIO` = 0,10 (không nâng lên 0,25 như dự định) | Nâng lên 0,15 thì chỉ còn 7/17 cờ khớp audit, lên 0,25 còn 3/17: lỗi E7 thật hay có tỷ lệ thấp (11–19%) dù xe lệch tới 1,5 m |
 | `R_LOP` | Bỏ nhánh "Truck ≤ 5,3 × 2,1 × 2,0 m" | CR-L2-01 (guideline v1): xe tải nhỏ có thùng vẫn là Truck. Nhánh này chỉ gắn 2 cờ vòng 1, cả 2 nhầm; ở L2 có xe tải nhỏ dài 3,1 m (s03f01) nên không đặt được ngưỡng dài thay thế. E4 precision 4/6 → 4/4, recall giữ 4/4 |
-| `R_DAY` | Chưa đổi | Precision 19/22, recall 19/21. Guideline v1 thêm "mặt đường không ổn định thì ghi chưa kết luận"; chờ chốt v1 rồi mới thêm điều kiện độ lệch chuẩn |
+| `R_DAY` | Không đổi | Precision 19/22, recall 19/21. Guideline v1 bản chốt giữ nguyên [R-DAY-1] (đề xuất "chưa kết luận khi mặt đường dao động" chưa được duyệt) |
+| `R_BUS` (mới) | Thêm luật theo CR-L2-02 | Guideline v1 chốt luật Bus mới. Chạy trên 6 snapshot ở mục 2 ra 17 cờ, chỉ 2 khớp audit (L1 4497 rộng 3,87 m; L5 1746 rộng 2,54 m nhưng cụm ~1,85 m), vì vòng 1 kiểm theo v0 nên chưa ai coi rộng Bus là lỗi. Trên bộ v0 cuối (`r1_L1_K2`, `r1_L4_K2`) luật còn gắn cờ 7/8 Bus: 6 hộp rộng hơn cụm điểm 0,23–0,89 m (hộp 2,67–3,31 m, cụm 2,29–2,58 m); 1 hộp (L1 s02f07 5565) hẹp hơn cụm 0,22 m vì cụm lẫn cây và cột phía sau xe. Không tính `R_BUS` vào số trước/sau ở trên |
 
 ## 8. Vòng 2 · cổng QC
 
@@ -159,4 +161,5 @@ Khác biệt cần lưu ý khi so hai vòng: K1/K2 đổi chỗ, guideline v1 th
 - `R_DAY` là luật đáng tin nhất: bắt 19/21 lỗi E2, 19/22 cờ đúng.
 - `R_LECH` bắt đủ 11/11 lỗi E7 nhưng chỉ 11/97 cờ đúng mã. 31 cờ khác rơi đúng vào hộp ma (E6). Sau khi tách theo tỷ lệ 0,40, tổng recall lên 58/86 = 0,674 và precision lên 58/138 = 0,420.
 - Không nâng ngưỡng E7: lỗi E7 thật có tỷ lệ điểm ngoài thấp (11–19%) dù xe lệch tới 1,5 m. Ở K1 L1 đã bỏ qua 17 cờ E7 tỷ lệ thấp, và K2 tìm lại 11 lỗi thật trong số đó.
+- Theo CR-L2-02, phần lớn hộp Bus vòng 1 rộng quá: `R_BUS` gắn cờ 7/8 Bus trên bộ v0 cuối của L1, L4, trong đó 6 hộp rộng hơn cụm điểm 0,23–0,89 m. Tác giả vòng 2 cần thu rộng các hộp này về theo cụm điểm.
 - (Bổ sung khi có L2, L3 và số đo vòng 2.)
