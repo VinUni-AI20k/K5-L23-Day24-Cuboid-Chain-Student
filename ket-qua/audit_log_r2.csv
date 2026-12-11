@@ -14,3 +14,32 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s03f24,6259,Car,TB,TD,2,E6,chinh,co,T,"TD xem camera: không thấy xe -> hộp ma, đã xóa hộp; đã xóa hộp; cach xe 36.3 m",khong
 2,L2,s03f58,6265,Car,TB,TD,2,E1,nang,co,PL,"TD xem camera: thấy đèn hậu đỏ ở đầu hộp cũ -> ngược đầu, đã xoay 180°; ngược đầu: xoay 180°; cach xe 39.8 m",khong
 2,L2,s03f58,6267,Bus,TB,TD,2,E1,nang,co,T,"TD xem camera: thấy đèn hậu đỏ ở đầu hộp cũ -> ngược đầu, đã xoay 180°; ngược đầu: xoay 179°; cach xe 22.9 m",khong
+2,L3,s04f14,5794,Car,TC,TE,2,E6,chinh,co,PL,"K1 TE xem camera và view Top/Side: không thấy vật, hộp ma, đã xóa hộp",khong
+2,L3,s05f26,5844,Car,TC,TE,2,E6,chinh,co,T,"K1 TE xem camera và view Top/Side: không thấy vật, hộp ma, đã xóa hộp",khong
+2,L3,s05f26,5847,Cyclist,TC,TE,2,E6,chinh,co,T,"K1 TE xem camera và view Top/Side: không thấy vật, hộp ma, đã xóa hộp; vòng 1 (K2 TE) đã giữ hộp này, vòng 2 xem lại camera và đổi kết luận",khong
+2,L3,s05f26,5857,Cyclist,TC,TE,2,E6,chinh,co,T,"K1 TE xem camera và view Top/Side: không thấy vật, hộp ma, đã xóa hộp; vòng 1 (K2 TE) đã giữ hộp này, vòng 2 xem lại camera và đổi kết luận",khong
+2,L3,s05f02,5833,Cyclist,TC,TE,2,E2,nhe,co,PL,"hạ đáy 0,20 m chạm mặt đường ở view Side",khong
+2,L3,s05f02,5833,Cyclist,TC,TE,2,E7,nhe,co,PL,"dời tâm 0,32 m vào giữa cụm điểm",khong
+2,L3,s05f43,5870,Car,TC,TE,2,E7,chinh,co,T,"dời tâm 0,54 m vào giữa cụm điểm",khong
+2,L3,s05f43,5884,Car,TC,TE,2,E7,chinh,co,T,"dời tâm 1,18 m vào giữa cụm điểm (bản T đã dời 1,48 m so với vòng 1)",khong
+2,L3,s04f14,5792,Car,TC,TE,2,E7,nhe,khong,T,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s04f14,5793,Cyclist,TC,TE,2,E7,nhe,khong,PL,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s04f29,5800,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s04f29,5805,Car,TC,TE,2,E7,nhe,khong,T,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s04f29,5809,Bus,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_BUS): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f02,5828,Car,TC,TE,2,E7,nhe,khong,PL,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f02,5829,Truck,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_SIZE): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5840,Car,TC,TE,2,E6,nhe,khong,T,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5846,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5852,Truck,TC,TE,2,E7,nhe,khong,T,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5854,Bus,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_BUS): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5860,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f26,5855,Bus,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_BUS): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5867,Car,TC,TE,2,E1,nhe,khong,PL,"cờ nhầm (R_NGUOC): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5870,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5872,Truck,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5874,Car,TC,TE,2,E7,nhe,khong,PL,"cờ nhầm (R_LECH): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5880,Truck,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_SIZE): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
+2,L3,s05f43,5883,Bus,TC,TE,2,E3,nhe,khong,T,"cờ nhầm (R_SIZE): K1 xem camera, giữ lớp và kích thước như kết luận K2 vòng 1",co
+2,L3,s05f43,5883,Bus,TC,TE,2,E4,nhe,khong,T,"cờ nhầm (R_LOP): K1 xem camera, giữ lớp và kích thước như kết luận K2 vòng 1",co
+2,L3,s05f43,5884,Car,TC,TE,2,E2,nhe,khong,T,"cờ nhầm (R_DAY): K1 xem camera và view Side/Top, hộp khớp cụm điểm",co
