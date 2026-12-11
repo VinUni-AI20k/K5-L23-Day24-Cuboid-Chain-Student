@@ -1,0 +1,14 @@
+frame,box_id,ma_loi,luat,xu_ly,ly_do
+s02f01,6217,E7,R_LECH,giu,"TB xem camera: xe ngược chiều, LiDAR chỉ thấy đầu xe; mặt trước hộp đặt trùng mặt điểm gần cảm biến, nên tâm cụm điểm luôn lệch về phía cảm biến. Vòng 1 K1 dời tâm hộp vào tâm cụm làm đầu hộp thò 0,9-1,3 m"
+s02f21,6226,E7,R_LECH,giu,"TB xem camera: xe cùng chiều cách 23 m, LiDAR chỉ thấy đuôi xe; hộp ôm đủ thân xe trong ảnh"
+s02f42,6236,E7,R_LECH,giu,"TB xem camera: xe ngược chiều, LiDAR chỉ thấy đầu xe; mặt trước hộp đặt trùng mặt điểm gần cảm biến, nên tâm cụm điểm luôn lệch về phía cảm biến. Vòng 1 K1 dời tâm hộp vào tâm cụm làm đầu hộp thò 0,9-1,3 m"
+s02f42,6239,E7,R_LECH,giu,"TB xem camera: người đang bước dài, chân vung ra ngoài hộp; tâm cụm lệch < 0,1 m"
+s03f01,6244,E7,R_LECH,giu,"TB xem camera: xe ngược chiều, LiDAR chỉ thấy đầu xe; mặt trước hộp đặt trùng mặt điểm gần cảm biến, nên tâm cụm điểm luôn lệch về phía cảm biến. Vòng 1 K1 dời tâm hộp vào tâm cụm làm đầu hộp thò 0,9-1,3 m"
+s03f01,6248,E2,R_DAY,giu,"Điểm thấp nhất trong hộp -1,22 ngang đáy hộp -1,23; mặt đường quanh hộp -1,18. K1 vòng 1 (TC) đã ghi cờ nhầm"
+s03f58,6266,E2,R_DAY,giu,"Điểm thấp nhất trong hộp -1,33 ngang đáy hộp -1,38. K1 vòng 1 (TC) đã ghi cờ nhầm"
+s02f01,5482,E6,R_LECH,da_sua,"ID trong r1_L2_K2. TB xem camera trên CVAT: không có người đi xe đạp, chỉ bụi cây sau hàng rào (124 điểm, tỷ lệ ngoài/trong 0,53); đã xoá hộp"
+s02f01,5483,E3,R_BUS,da_sua,"ID trong r1_L2_K2. CR-L2-02: rộng 2,84 -> 2,63 m theo cụm điểm (p0,5-p99,5), dời tâm ngang 0,035 m"
+s03f58,5530,E3,R_BUS,da_sua,"ID trong r1_L2_K2. CR-L2-02: rộng 3,44 -> 2,79 m theo phần thân cao hơn 0 m (không lẫn xe con đỗ sát)"
+s03f58,5530,E7,R_LECH,da_sua,ID trong r1_L2_K2. Hết cờ sau khi thu rộng: điểm ngoài hộp là xe con đỗ sát thân Bus
+s02f42,5501,E3,soat_tay,da_sua,"ID trong r1_L2_K2. Ảnh cam07: đầu người nằm ngoài hộp; cao 1,50 -> 1,78 m theo điểm LiDAR, giữ đáy"
+s02f21,5496,E3,soat_tay,da_sua,"ID trong r1_L2_K2. Điểm LiDAR cao hơn đỉnh hộp 0,20 m; cao 1,51 -> 1,71 m, giữ đáy"
