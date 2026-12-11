@@ -1,0 +1,8 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s05f09,4507,Car,TA,TB,2,E2,chinh,co,T,đáy cao hơn mặt đường ~0.95 m (đáy -0.98; mặt đường -1.95); camera cam01 thấy hộp nổi trên nóc xe
+1,L1,s05f40,4510,Car,TA,TB,2,E4,chinh,co,T,van thùng kín cao 2.37 m > 2.1 m nên là Truck theo R-RL-1; camera cam01 thấy đuôi van
+1,L1,s05f40,4510,Car,TA,TB,2,E3,nhe,co,T,rộng 2.31 m; cụm điểm LiDAR rộng ~1.93 m; thu về 2.00 m
+1,L1,s05f09,4506,Truck,TA,TB,2,E3,chinh,co,T,xe ben; rộng 3.19 m; cụm điểm LiDAR rộng ~2.48 m; thu về 2.50 m
+1,L1,s02f07,4497,Bus,TA,TB,2,E3,chinh,co,T,rộng 3.87 m; xe buýt thật ~2.5 m; yaw lệch ~3.6 độ làm hộp phình ngang; thu về 2.50 m và xoay theo mặt đầu xe
+1,L1,s01f39,,Pedestrian,TA,TB,2,E5,chinh,co,PL,người đứng sát phải hộp 4381 (x -11.18 y -29.97; ~32 m) chưa có hộp; camera cam01 thấy người đứng; đã thêm
+1,L1,s01f39,,Pedestrian,TA,TB,2,E5,chinh,co,PL,người đứng sát phải hộp 4381 (x -10.65 y -29.80; ~32 m) chưa có hộp; camera cam01 thấy người đứng; đã thêm
