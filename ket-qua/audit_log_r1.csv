@@ -101,3 +101,16 @@
 1,L4,s03f55,31261,Cyclist,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 14.1 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
 1,L4,s03f55,31262,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 11.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
 1,L4,s03f55,31263,Car,TD,TE,2,E6,chinh,co,T,xoa hop (K1 TE); cach xe 15.8 m; co script E7; camera không thấy vật, điểm LiDAR là cây và hàng rào
+1,L4,s01f23,1768,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (phải-trước 21 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s01f23,1769,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (phải-sau 7 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s01f23,1770,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (phải-sau 13 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s01f23,1771,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (phải-sau 16 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s01f48,1788,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (giữa-trước 37 m, chỉ 15 điểm LiDAR), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s02f03,1805,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (trái-sau 33 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s02f03,1808,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (trái-sau 21 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s03f13,1835,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (giữa-trước 29 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s03f13,1839,Car,TD,TA,3,E6,chinh,co,PL,"hộp ma (giữa-sau 19 m), camera không thấy xe; pre-label sinh ra, T và K1 đều bỏ lọt; xóa"
+1,L4,s01f48,1780,Cyclist,TD,TA,3,E2,chinh,co,K1,"đáy hộp -1,14 cao hơn mặt đường -1,65 là 0,51 m (T để đúng -1,66, K1 nâng lên); hạ đáy về mặt đường, cao 1,60 thành 1,80 theo cụm điểm"
+1,L4,s01f48,1784,Truck,TD,TA,3,E2,chinh,co,PL,"đáy hộp -1,14 cao hơn mặt đường 0,74 m (đáy giữ nguyên từ pre-label); hạ đáy về -1,88"
+1,L4,s01f48,1784,Truck,TD,TA,3,E3,chinh,co,T,"cao 1,95 m thấp hơn thân xe tải thực tế; nâng lên 2,50 m theo cụm điểm"
+1,L4,s03f13,1829,Car,TD,TA,3,E3,chinh,co,PL,"van kín cao 2,05 m nhưng hộp cao 1,53 m; nâng cao lên 2,05 m, giữ Car vì trong ngưỡng R-RL-1"
