@@ -1,4 +1,4 @@
-# Tiến độ Day 24 · 10/12/2026
+# Tiến độ Day 24 · 11/12/2026
 
 ## Đã có
 
@@ -7,6 +7,7 @@
 - Đề xuất guideline v0 của T1; nhóm chưa ghi nhận phê duyệt cuối.
 - Sprint script sáu luật và báo cáo QC hiện có trong `checks.py` và `script_report.md`.
 - Danh sách 453 cờ tự động theo snapshot/frame/ID đã gom vào `flags_r1_precheck.csv`; mọi dòng đều đánh dấu chưa xác nhận thủ công.
+- Lần fetch GitHub ngày 11/12 chưa thấy snapshot K1/K2, audit hoặc vòng 2 mới từ các nhánh thành viên.
 
 ## Snapshot tác giả vòng 1
 
@@ -51,3 +52,11 @@ Cờ script là gợi ý để kiểm trên đúng snapshot/frame/ID. Không dù
 | K2 · vòng 2 | L4 | Chờ K1 vòng 2 của Núi |
 
 CVAT 2.83 của Phong hiện đã chạy ở cổng 8080; task 107 có đúng sáu frame L1. Đối chiếu chỉ đọc cho thấy live task có 72 shape so với 142 hàng trong `r1_L1_T.csv`: 71 ID trùng, 1 shape mới và 1 shape thay đổi. Bản live được giữ riêng trong `local/`; chưa xác định đây là lượt K1 hay một bản đang làm dở, nên chưa xuất thành snapshot K1 và không ghi đè snapshot T. CVAT trên máy Trường (URL cổng 8094 trong ghi chú bàn giao L3) không truy cập được từ phiên này; task L4 trên máy Long cũng chưa được kiểm tra trực tiếp. Lượt L4 K1 vì vậy chưa hoàn tất trên CVAT của Long. Mosaic ngoại tuyến chỉ dùng để chuẩn bị rà, không đưa ảnh vào fork.
+
+## Kết quả checkpoint · 11/12/2026
+
+- `round-1`: còn thiếu `audit_log_r1.csv` và 8 snapshot K1/K2 của L1–L4.
+- `qc`: còn thiếu guideline v1, `audit_log_r2.csv`, 12 snapshot vòng 2, hai bảng QC5 và `decision.md` hoặc `qc5.pdf`.
+- `submit`: ngoài các mục trên, còn thiếu `cr_form.csv`, hai báo cáo thành viên, `gold_report.md` và `present.pdf`.
+
+Các checkpoint chỉ kiểm tra cấu trúc hồ sơ. Không tạo file rỗng thay cho lượt kiểm, quyết định QC5 hoặc số liệu Gold chưa có bằng chứng.
