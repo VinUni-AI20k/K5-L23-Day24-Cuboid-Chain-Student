@@ -1,0 +1,4 @@
+frame,box_id,ma_loi,luat,xu_ly,ly_do
+s01f45,6360,E7,R_LECH,giu,"Hộp Pedestrian TB vừa thêm (E5): tâm cụm điểm lệch 0,04-0,06 m; 21 điểm ngoài hộp ở cao ~0,55 m là ghi đông, yên xe đạp đỗ sát người"
+s04f24,6324,E7,R_LECH,giu,"Đồng ý lý do của TE (hộp 2030 ở r2_L5_T): người đứng sát rào, điểm rào nằm trong vành quanh hộp"
+s05f46,6355,E3,R_SIZE,giu,"TB đo lại hộp 2061 ở r2_L5_T: điểm cao nhất 1,05 m trên nền, hộp cao 1,15 m; xe gầm thấp, kích thước đúng"
