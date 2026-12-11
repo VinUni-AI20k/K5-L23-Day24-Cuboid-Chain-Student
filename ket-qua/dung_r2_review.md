@@ -26,3 +26,42 @@
 ## Nguồn quyết định trong chat
 
 Chat 6b1a0e9e-e694-83ec-b7be-ed809a818507: user turn 88b41cca-0b77-45bb-9f59-8d49a9fe34b1 xác nhận giữ nguyên L1; user turn 13a8325e-aef0-409d-a81d-9c43cdb12fdc ghi nhận L5. L4 dựa trên quyết định giu trong local repository của Hương, không dựa trên đề xuất có điều kiện của trợ lý trong chat. Nội dung quan sát của Hương được dẫn nguồn, không nhận là quan sát mới của Dũng.
+
+## Cập nhật sau khi hoàn thành vòng 2
+
+- Snapshot r2_L5_K2.csv đã được tích hợp vào main.
+- Snapshot r2_L4_K1.csv và hồ sơ QC cá nhân đã được merge.
+- Audit tổng hợp vòng 2 hiện có 8 bản ghi của Hùng.
+- Trong đó, 7 lỗi thuộc lượt K2 L4 khớp với 7 cảnh báo
+  đã xuất hiện tại lượt K1 L4 của Dũng.
+
+| Frame | Box ID | Mã lỗi được K2 ghi nhận |
+| --- | --- | --- |
+| s04f05 | 4823 | E2 |
+| s04f05 | 4828 | E2 |
+| s04f05 | 4847 | E8 |
+| s04f15 | 4861 | E8 |
+| s04f15 | 4873 | E6 |
+| s04f25 | 4890 | E2 |
+| s04f55 | 4939 | E2 |
+
+Kết quả đối chiếu:
+
+- 7/8 cảnh báo K1 L4 khớp lỗi do K2 ghi nhận.
+- Tỷ lệ lỗi bỏ lọt: 7/82 cuboid, tương đương
+  0,85 lỗi/10 cuboid.
+- Cảnh báo E2 bổ sung của box 4873 không có bản ghi
+  lỗi E2 tương ứng trong audit K2.
+- Không kết luận các cảnh báo còn lại là false positive
+  khi chưa có đủ bằng chứng xác minh.
+- Giữ nguyên audit cá nhân vì các lỗi trên được xác
+  nhận và ghi nhận bởi Hùng tại lượt K2.
+
+Nguồn đối chiếu:
+- audit_log_r2.csv
+- member_report_v1.md
+- dung_r2_qc_review.csv
+
+Thông tin về trạng thái main trong phần nhật ký ban đầu
+là trạng thái tại thời điểm lập hồ sơ, đã được thay thế
+bằng trạng thái cập nhật ở mục này.
