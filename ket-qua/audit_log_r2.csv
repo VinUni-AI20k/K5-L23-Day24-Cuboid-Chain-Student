@@ -59,6 +59,25 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L3,s05f26,2139,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 3,09 m > 2,9; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 9.88/2.90/3.10; cach xe 34.4 m",co
 2,L3,s05f26,2170,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 3,09 m > 2,9; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 9.88/2.90/3.10; cach xe 37.3 m",co
 2,L3,s05f43,2168,Bus,TC,TD,3,E3,chinh,co,K1,"rộng 2,29 m < 2,4; CR-L2-02: rộng Bus theo cụm điểm p2-p98 (2,4-2,9 m); TC đã chỉnh ở r2_L3_T commit 494b8c0 (17:42) nhưng K1 dựng từ bản T 17:30 nên mang rộng cũ; lead yêu cầu sửa ở K2; kích thước -> 5.00/2.40/2.57; cach xe 43.7 m",co
+2,L1,s03f18,6197,Car,TA,TB,3,E1,nang,co,PL,"cam06: đầu xe (đèn, biển số) ở phía ngược hướng hộp; xoay 177° -> 357°; cách 42,7 m; hộp giữ nguyên từ pre-label",khong
+2,L1,s03f18,6195,Car,TA,TB,3,E4,nang,co,PL,"cam06: không có xe, chỉ có 2 người đi bộ cạnh rào; cụm 1,45 × 0,87 m cao 1,75 m; xóa Car, thêm 2 Pedestrian; hộp giữ nguyên từ pre-label",khong
+2,L1,s03f18,,Pedestrian,TA,TB,3,E5,nang,co,T,"người áo đen đứng ở vạch qua đường (cam07), tâm (-15,20; -13,92) cách 20,6 m, 80 điểm cao 1,79 m, không thuộc hộp nào",khong
+2,L1,s01f39,,Pedestrian,TA,TB,3,E5,chinh,co,T,"người áo sáng đứng cạnh người đi xe đạp 6143 dưới gốc cây (cam01), tâm (-10,87; -29,86) cách 31,6 m, cao 1,62 m",khong
+2,L1,s02f07,6160,Cyclist,TA,TB,3,E7,chinh,co,T,"hộp chỉ chứa 3 điểm; cụm 34 điểm của người đi xe đạp lệch 0,76 m; dời tâm",co
+2,L1,s03f18,6201,Cyclist,TA,TB,3,E7,chinh,co,T,"hộp lệch 0,46 m ngang so với cụm 621 điểm của người đi xe máy; dời tâm",co
+2,L1,s01f39,6137,Car,TA,TB,3,E3,chinh,co,T,"cao 1,16 m thấp hơn điểm LiDAR (cao ~1,34 m), dài 5,73 m so với cụm 4,14 m; sửa 4,95 × 1,86 × 1,40",co
+2,L1,s03f15,6176,Car,TA,TB,3,E3,chinh,co,T,"xe van trắng rộng 2,42 m, dài 5,87 m; sửa 5,30 × 2,00, dời tâm 0,20 m",co
+2,L1,s03f15,6180,Pedestrian,TA,TB,3,E3,chinh,co,T,"cao 2,30 m, điểm LiDAR chỉ tới 1,77 m trên đáy; sửa 1,80 m giữ đáy",co
+2,L1,s05f09,6221,Car,TA,TB,3,E3,chinh,co,PL,"sedan đen dài 2,86 m (cam06 thấy xe dài gấp rưỡi hộp); sửa 4,80 m, dời tâm 0,97 m; chiều dài giữ từ pre-label",co
+2,L1,s05f09,6224,Car,TA,TB,3,E3,chinh,co,T,"cao 2,62 m, đáy thấp hơn mặt đường 0,17 m; sửa đáy -1,99, cao 2,00",co
+2,L1,s05f09,6225,Truck,TA,TB,3,E3,chinh,co,T,"xe tải ben rộng 3,50 m; sửa 2,55 m",co
+2,L1,s01f39,6143,Cyclist,TA,TB,3,E6,nhe,khong,,"cờ nhầm (R_LECH): người đi xe giữa đám đông, điểm ngoài là người và cây bên cạnh",co
+2,L1,s02f07,6165,Bus,TA,TB,3,E7,nhe,khong,,cờ nhầm (R_LECH): điểm ngoài là hàng rào cây sát hông Bus,co
+2,L1,s02f07,6165,Bus,TA,TB,3,E3,nhe,khong,,"cờ nhầm (R_BUS): rộng 2,90 m trong 2,4–2,9 m; bề rộng cụm lẫn hàng rào cây",co
+2,L1,s03f18,6187,Cyclist,TA,TB,3,E7,nhe,khong,,"cờ nhầm (R_LECH): điểm ngoài là tường bảng quảng cáo phía sau, tâm người lệch < 0,1 m",co
+2,L1,s05f09,6206,Car,TA,TB,3,E7,nhe,khong,,"cờ nhầm (R_LECH): tỷ lệ 0,11 sát ngưỡng, tâm lệch < 0,3 m",co
+2,L1,s05f40,6232,Bus,TA,TB,3,E7,nhe,khong,,"cờ nhầm (R_LECH): Bus sát xe ego, điểm ngoài là vật bên cạnh",co
+2,L1,s05f40,6233,Car,TA,TB,3,E4,nhe,khong,,"cờ nhầm (R_LOP): xe van chở khách cao 2,30 m, giữ Car",co
 2,L4,s01f48,5022,Car,TD,TE,3,E1,nang,co,PL,"ngược đầu từ pre-label (yaw 1.46 rad giữ nguyên qua r1 và T/K1 vòng 2); K2 TE xoay 180° tay trên CVAT cho khớp hướng xe trên camera (1.46 -> 4.63 rad); cach xe 37.3 m",khong
 2,L4,s02f03,5032,Car,TD,TE,3,E7,chinh,co,K1,"K1 dời tâm 0,90 m về phía xe theo cụm điểm (chỉ thấy mặt gần), hộp lệch khỏi thân xe; K2 TE kéo hộp lại cho khớp xe trên camera và view Top, dời tâm 0,73 m; cach xe 17.6 m",khong
 2,L4,s02f35,5043,Car,TD,TE,3,E2,chinh,co,PL,"hộp 4749 ở bản T; TD đã báo đáy lệch, K1 chưa sửa; nền quanh hộp khoảng -1,75 m, đáy K1 -1,38 m (lệch 0,37 m); K2 TE hạ đáy 0,19 m (còn lệch khoảng 0,18 m); checks.py vẫn cắm E2 sau khi sửa vì 33 điểm nhiễu ở z khoảng -13 m kéo mức nền ước lượng xuống -13,18 m, cần lọc điểm thấp bất thường trong R_DAY; cach xe 29.7 m",co
