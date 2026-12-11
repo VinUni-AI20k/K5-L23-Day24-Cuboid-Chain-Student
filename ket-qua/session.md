@@ -6,3 +6,4 @@
 - Thứ tự bí danh khi sinh lịch: TA TB TC TD TE
 - Lệnh sinh lịch: `python scripts/session.py local/frames.txt TA TB TC TD TE --out ket-qua/schedule.csv`
 - CVAT: 2.84.1, SDK 2.84.0, `http://localhost:8080` (dùng `localhost`, không dùng 127.0.0.1)
+- Task CVAT theo máy từng người (ID chỉ có nghĩa trên máy đó): L1 TA task 35; L2 K1 (TC) task 69; L3 TC task 68; L5 TE task 22. L2 (TB), L4 (TD) và K1 L1 (TB) chưa ghi ID
