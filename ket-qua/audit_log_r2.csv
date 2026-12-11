@@ -1,0 +1,4 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L5,s01f45,,Pedestrian,TE,TB,2,E5,nang,co,T,"người áo hồng đứng sát cụm xe đạp vàng (cam07), tâm (-13,51; -9,76) cách 16,8 m; 65 điểm, cao 1,64 m trên nền -1,16, không thuộc hộp nào; không ngồi trên xe nên gán Pedestrian theo [R-RL-1]; thêm hộp 6360 trong r2_L5_K1",khong
+2,L5,s04f24,2030,Pedestrian,TE,TB,2,E7,nhe,khong,T,"cờ nhầm: người đứng sát rào, điểm rào nằm trong vành quanh hộp; tâm cụm nằm trong hộp",co
+2,L5,s05f46,2061,Car,TE,TB,2,E3,nhe,khong,T,"cờ nhầm: xe gầm thấp, điểm cao nhất 1,05 m trên nền, hộp cao 1,15 m",co
