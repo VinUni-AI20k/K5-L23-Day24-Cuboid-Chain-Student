@@ -1,5 +1,15 @@
 # Tiến độ Day 24 · 11/12/2026
 
+## Cập nhật · Hồ sơ mô phỏng
+
+- Đã dựng thêm 20 snapshot trên 24 frame từ bản tác giả và LiDAR cục bộ. Mỗi dòng có `provenance=mo_phong_lidar`.
+- Hai audit mô phỏng có 7 và 4 dòng. Đã lập guideline v1, phiếu đề xuất, báo cáo từng vòng, số đo script và cổng QC.
+- QC5 rút 60 hộp, sàng lọc 24 frame và ghi 231 ứng viên cần phân xử. Quyết định hiện tại là [Hold](decision.md).
+- Đã lập [báo cáo Gold](gold_report.md) với các trường chính thức chờ Coach, và [PDF 5 slide](present.pdf). Các lượt kiểm CVAT thực tế vẫn ở trạng thái ghi trong phần lịch sử bên dưới.
+- `labkit` đạt kiểm tra cấu trúc ở cả `round-1`, `qc` và `submit`. Đã đối chiếu ID của 60 mẫu với bản K2, 6 mã băm và số trang PDF.
+
+## Lịch sử trước khi mô phỏng
+
 ## Đã có
 
 - Lịch 4 người, 4 phần việc, 24 frame và lịch đổi K1/K2 vòng 2.

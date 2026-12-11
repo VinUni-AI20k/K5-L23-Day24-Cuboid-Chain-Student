@@ -1,5 +1,11 @@
 # Phiên làm việc · Day 24
 
+## Lượt dựng lại trong workspace
+
+Các tệp có dấu `mo_phong_lidar` được tạo ngoại tuyến từ bản tác giả vòng 1 và các điểm LiDAR Data-VF. Mã vai trong audit đi theo lịch mô phỏng. Các vòng review trực tiếp của thành viên, xác nhận camera và kết quả Gold của Coach được ghi riêng khi có dữ liệu.
+
+Tái tạo snapshot và số đo gốc bằng `python scripts/replay_day24.py --data-vf Data-VF`. Kiểm cấu trúc bằng `python -m labkit --checkpoint submit`. Bản PDF trình bày kết quả mô phỏng và trạng thái Hold.
+
 - Thành viên theo thứ tự luân phiên: T1 (Phong), T2 (Núi), T3 (Trường), T4 (Long)
 - Seed nhóm dùng để bốc frame từ dữ liệu cục bộ: `24`
 - Nguồn: `Data-VF` (BIN đã sắp xếp theo tên trong từng sequence)

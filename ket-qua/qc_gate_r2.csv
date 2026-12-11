@@ -1,0 +1,13 @@
+snapshot,co_truoc,co_xu_ly_buoc_ke,co_moi_buoc_ke,co_giu,hop_sua_buoc_ke,ly_do_giu,nguon_thuc_te
+r2_L1_T.csv,13,0,0,13,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L1_K1.csv,13,0,0,13,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L1_K2.csv,13,0,0,13,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L2_T.csv,25,0,0,25,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L2_K1.csv,25,0,0,25,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L2_K2.csv,25,0,0,25,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L3_T.csv,99,0,0,99,1,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L3_K1.csv,99,0,0,99,1,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L3_K2.csv,99,0,0,99,0,Cần đối chiếu camera/Side hoặc cờ còn lệch với mặt nền cục bộ.,mo_phong_lidar
+r2_L4_T.csv,0,0,0,0,0,,mo_phong_lidar
+r2_L4_K1.csv,0,0,0,0,0,,mo_phong_lidar
+r2_L4_K2.csv,0,0,0,0,0,,mo_phong_lidar

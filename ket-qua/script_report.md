@@ -1,5 +1,33 @@
 # Báo cáo sprint script · Day 24 · T3
 
+## Đo trên audit LiDAR mô phỏng
+
+Công cụ `script_eval.py` chạy đủ 8 snapshot T/K1 mỗi vòng. Đối chiếu cùng frame, ID và mã lỗi trên snapshot trước sửa. Audit dùng mặt phẳng nền cục bộ và ngưỡng E2 >0,30 m. Trong phép đo này, audit chỉ có các ca E2 đủ căn cứ hình học.
+
+| Vòng | Audit đối chiếu được | Cờ duy nhất | Khớp | Recall | Precision tối thiểu |
+| --- | ---: | ---: | ---: | --- | --- |
+| 1 | 7 | 274 | 3 | 3/7 = 42,86% | 3/274 = 1,09% |
+| 2 | 4 | 274 | 2 | 2/4 = 50,00% | 2/274 = 0,73% |
+
+| Luật | Vòng 1 khớp/cờ | Vòng 2 khớp/cờ | Diễn giải |
+| --- | ---: | ---: | --- |
+| R_DAY | 3/222 | 2/222 | Precision tối thiểu lần lượt 1,35% và 0,90%. Đây là luật có ca khớp audit. |
+| R_SIZE | 0/4 | 0/4 | Chờ xác nhận kích thước trên vật. |
+| R_PTS | 0/14 | 0/14 | Cờ ít điểm, cần xem camera. |
+| R_DUPLICATE | 0/0 | 0/0 | Precision `null` ở cả hai vòng. |
+| R_HEADING | 0/16 | 0/16 | Trục LiDAR cần đối chiếu đầu đuôi trên camera. |
+| R_CENTER | 0/18 | 0/18 | So biên điểm với vật ở Top. |
+
+Recall theo mã khác E2 là `null` vì chưa có audit có thể đối chiếu. Các cờ chưa khớp gồm cả ca ngoài phạm vi audit. Tỷ lệ trên đo mức khớp với nhật ký mô phỏng, còn precision thực tế cần rà độc lập trên CVAT.
+
+- **Ca bắt được:** L3 s01f45 #162 có sai lệch đáy −0,672 m theo 53 ô nền. K1 vòng 1 dịch z và giữ 277/281 điểm thân.
+- **Ca bỏ sót:** L3 s01f47 #248 ở vòng 2 lệch −0,350 m theo 63 ô nền. Cổng ước lượng nền vành rộng không gắn cờ và K1 mô phỏng đã căn z từ phép đo cục bộ.
+- **Cờ chờ phân xử:** L1 s04f12 #8003 chỉ có 4 điểm LiDAR trong hộp. Dùng camera để xác nhận có xe thật và phạm vi che khuất.
+
+Đầu vào và tử số mẫu số chi tiết ở [vòng 1](script_eval_r1.json) và [vòng 2](script_eval_r2.json). [Cổng gắn cờ vòng 2](qc_gate_r2.csv) ghi số cờ ở cả 12 snapshot. Bản K2 cuối có 137 cờ. Thiếu vật E5 được rà qua [nhật ký frame](qc5-frames.csv).
+
+## Báo cáo gốc trước khi mô phỏng
+
 Chạy sáu luật trên snapshot r0 và bản T vòng 1 của cả L1–L4, đối chiếu các luật gốc với starter ở các trường hợp đã so sánh và kiểm đường chạy chính thức của `script_eval.py` bằng ca tổng hợp. Code chạy với NumPy và đọc LiDAR từ Data-VF cục bộ.
 
 ## Luật kiểm

@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu,nguon_thuc_te
+QC001,L1,s04f12,7987,Car,32.41,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC002,L1,s04f12,7991,Car,47.35,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC003,L1,s04f12,8007,Cyclist,34.68,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC004,L1,s04f13,8013,Car,30.77,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC005,L1,s04f13,8022,Car,23.12,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.364 m, nền -1.551 m, lệch +0.187 m; 47 ô nền, RMS 0.005 m; cờ E6/R_PTS; chờ camera/CVAT.",mo_phong_lidar
+QC006,L1,s04f13,8027,Car,36.50,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E1/R_HEADING; chờ camera/CVAT.,mo_phong_lidar
+QC007,L1,s04f14,8056,Car,49.49,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC008,L1,s04f16,8089,Car,15.71,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC009,L1,s04f16,8090,Car,10.16,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.616 m, nền -1.800 m, lệch +0.184 m; 58 ô nền, RMS 0.007 m; cờ E7/R_CENTER; chờ camera/CVAT.",mo_phong_lidar
+QC010,L1,s04f16,8096,Car,42.96,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC011,L1,s04f16,8099,Cyclist,17.40,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.690 m, nền -1.696 m, lệch +0.006 m; 47 ô nền, RMS 0.004 m; chờ camera/CVAT.",mo_phong_lidar
+QC012,L1,s04f16,8101,Car,21.72,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC013,L1,s04f16,8102,Car,10.79,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC014,L1,s04f16,8103,Car,22.46,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.599 m, nền -1.849 m, lệch +0.250 m; 54 ô nền, RMS 0.020 m; cờ E6/R_PTS; chờ camera/CVAT.",mo_phong_lidar
+QC015,L1,s04f17,8109,Car,6.86,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC016,L2,s02f10,6057,Cyclist,15.42,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.457 m, nền -1.623 m, lệch +0.167 m; 50 ô nền, RMS 0.003 m; chờ camera/CVAT.",mo_phong_lidar
+QC017,L2,s02f10,6217,Bus,18.51,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC018,L2,s02f10,6218,Bus,40.23,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC019,L2,s02f11,6087,Car,29.27,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC020,L2,s02f11,6224,Cyclist,13.81,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC021,L2,s02f12,6102,Car,11.75,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.642 m, nền -1.796 m, lệch +0.153 m; 55 ô nền, RMS 0.016 m; chờ camera/CVAT.",mo_phong_lidar
+QC022,L2,s02f14,6160,Car,15.19,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC023,L2,s02f14,6183,Cyclist,35.75,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC024,L2,s02f14,6233,Car,41.84,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC025,L2,s02f15,6188,Car,25.41,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC026,L2,s02f15,6189,Car,6.35,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC027,L2,s02f15,6190,Car,9.64,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC028,L2,s02f15,6193,Car,4.12,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC029,L2,s02f15,6194,Car,17.92,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.688 m, nền -1.744 m, lệch +0.056 m; 58 ô nền, RMS 0.020 m; chờ camera/CVAT.",mo_phong_lidar
+QC030,L2,s02f15,6196,Car,27.89,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC031,L3,s01f42,25,Cyclist,38.59,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC032,L3,s01f42,30,Pedestrian,48.96,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC033,L3,s01f42,41,Cyclist,19.38,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC034,L3,s01f43,45,Car,18.57,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC035,L3,s01f43,53,Pedestrian,18.23,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC036,L3,s01f43,56,Cyclist,21.41,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC037,L3,s01f43,66,Cyclist,13.06,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC038,L3,s01f43,68,Cyclist,14.29,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC039,L3,s01f43,73,Car,22.55,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC040,L3,s01f43,77,Car,19.67,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC041,L3,s01f44,87,Cyclist,23.94,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC042,L3,s01f45,159,Car,12.53,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; cờ E2/R_DAY; chờ camera/CVAT.,mo_phong_lidar
+QC043,L3,s01f46,177,Cyclist,20.88,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC044,L3,s01f47,211,Car,16.22,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC045,L3,s01f47,216,Cyclist,15.46,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC046,L4,s03f43,718,Car,36.93,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC047,L4,s03f43,726,Car,19.10,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC048,L4,s03f44,768,Cyclist,12.67,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.765 m, nền -1.729 m, lệch -0.036 m; 34 ô nền, RMS 0.016 m; chờ camera/CVAT.",mo_phong_lidar
+QC049,L4,s03f45,792,Cyclist,8.34,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.820 m, nền -1.741 m, lệch -0.078 m; 62 ô nền, RMS 0.014 m; chờ camera/CVAT.",mo_phong_lidar
+QC050,L4,s03f46,827,Car,14.15,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC051,L4,s03f46,829,Car,4.41,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC052,L4,s03f47,865,Car,6.94,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC053,L4,s03f47,866,Car,9.10,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.730 m, nền -1.757 m, lệch +0.026 m; 63 ô nền, RMS 0.006 m; chờ camera/CVAT.",mo_phong_lidar
+QC054,L4,s03f47,870,Car,21.65,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC055,L4,s03f48,904,Car,14.03,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.732 m, nền -1.755 m, lệch +0.023 m; 56 ô nền, RMS 0.041 m; chờ camera/CVAT.",mo_phong_lidar
+QC056,L4,s03f48,905,Car,14.86,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
+QC057,L4,s03f48,906,Car,9.25,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.726 m, nền -1.756 m, lệch +0.030 m; 66 ô nền, RMS 0.006 m; chờ camera/CVAT.",mo_phong_lidar
+QC058,L4,s03f48,907,Car,15.05,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.585 m, nền -1.701 m, lệch +0.116 m; 57 ô nền, RMS 0.007 m; chờ camera/CVAT.",mo_phong_lidar
+QC059,L4,s03f48,909,Cyclist,8.88,cho_xac_nhan,,,R-999DOAHONG-04,yes,"Mô phỏng LiDAR; R-999DOAHONG-04: đáy -1.768 m, nền -1.700 m, lệch -0.068 m; 51 ô nền, RMS 0.043 m; chờ camera/CVAT.",mo_phong_lidar
+QC060,L4,s03f48,946,Cyclist,13.70,cho_xac_nhan,,,R-999DOAHONG-04,yes,Mô phỏng LiDAR; không đủ ô nền đạt tiêu chí đo; chờ camera/CVAT.,mo_phong_lidar
