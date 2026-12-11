@@ -12,6 +12,8 @@
 
 ## Audit L2
 
+Audit cá nhân vòng 2 đã bàn giao tại `audit_log_r2_Quang.csv` và `audit_r2_Quang.md`. CSV hiện có header, chưa có dòng lỗi được xác nhận đủ căn cứ. Các cờ còn mở và giới hạn kiểm được ghi riêng trong biên bản để Hùng tổng hợp.
+
 Bản tổng hợp đã có 9 E5 của L2 K2 do Hương ghi: 3 nặng, 6 chính, đều đã sửa. L2 K1 không có dòng lỗi vì Trại ghi nhận không phát hiện lỗi. Không cần thêm dòng trùng vào audit chung.
 
 ## Việc nhóm tiếp nhận
