@@ -7,3 +7,8 @@
 - Lệnh sinh lịch: `python scripts/session.py local/frames.txt TA TB TC TD TE --out ket-qua/schedule.csv`
 - CVAT: 2.84.1, SDK 2.84.0, `http://localhost:8080` (dùng `localhost`, không dùng 127.0.0.1)
 - Task CVAT theo máy từng người (ID chỉ có nghĩa trên máy đó): L1 TA task 35; L2 K1 (TC) task 69; L3 TC task 68; L5 TE task 22. L2 (TB), L4 (TD) và K1 L1 (TB) chưa ghi ID
+
+## Ghi chú chốt vòng 1 (Lead)
+
+- K2 của L2 (`r1_L2_K2.csv`, TD, 55 hộp) và K1 của L3 (`r1_L3_K1.csv`, TD, 104 hộp) được gộp **không có dòng audit** và không có hộp nào thay đổi so với nguồn. `checks.py` báo 37 cờ trên K1 của L3 (R_DAY 12, R_LECH 12, R_BUS 4, R_SIZE 5, R_LOP 3, R_NGUOC 1), chưa có cờ nào được ghi là nhầm hay là lỗi thật.
+- Quyết định của Lead: giữ nguyên hai snapshot, không yêu cầu bổ sung audit. Hai lượt này được báo là **chưa có audit** trong `audit_log_r1.csv`; `script_eval` và QC5 phải tính theo đó, không suy ra recall từ hai lượt này.
